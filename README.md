@@ -8,6 +8,24 @@ INCB 통제 물질을 대상으로, 여러 공개 데이터베이스의 기록�
 
 ---
 
+## 보고서를 생성하려면 — 먼저 읽을 곳
+
+보고서는 **`solar-pro-4`** 가 **`reasoning_effort: max`** 로 작성한다.
+그 모델에게 줄 지시는 전부 **[`skill/SKILL.md`](skill/SKILL.md)** 에 있다.
+
+| 파일 | 역할 |
+|---|---|
+| [`skill/SKILL.md`](skill/SKILL.md) | **여기서 시작.** 모델·추론 수준, 보고서 구조, 절마다 단어 예산, 지켜야 할 규칙 |
+| [`skill/FINDINGS.md`](skill/FINDINGS.md) | 보고서에 들어갈 **모든 숫자와 결론 9개(C1–C9)**. 다시 계산하지 않는다 |
+| [`skill/STYLE.md`](skill/STYLE.md) | 문체 규칙. 문장이 어색하면 **보고서가 아니라 이 파일을 고쳐서** 다시 생성한다 |
+| [`skill/FIGURES.md`](skill/FIGURES.md) | 그림 9장의 배치 위치와 확정된 캡션 |
+| [`skill/SOURCES.md`](skill/SOURCES.md) | DB 인용 의무, 검증된 외부 출처 3건, 안전 문구 |
+
+재현성 기준: 두 번 돌리면 **표현은 달라져도 `FINDINGS.md` 의 C1–C9 는 달라지면 안 된다.**
+어긋나면 파일이 아니라 그 실행이 틀린 것이다.
+
+---
+
 ## 지금 어디까지 왔나
 
 | 단계 | 내용 | 상태 |
@@ -21,7 +39,9 @@ INCB 통제 물질을 대상으로, 여러 공개 데이터베이스의 기록�
 | 6 | 커버리지 교차표 + 그림 4장 | 완료 |
 | 7 | **격자 전수 계산** — 오피오이드 73 × 진정제 61 = 4,453쌍 | 완료 |
 | 8 | 가산점 — 정신질환(MeSH F03) · 개인별 부작용 차이(ClinPGx) | 완료 |
-| 9 | 최종 근거표 → `skill/` → Solar Pro 4 보고서 | 진행 |
+| 9a | 최종 근거표 230행 (논문 357편) + 공통 유전자 **방향 판정** | 완료 |
+| 9b | `skill/` 5개 문서 — 모델 지시·숫자·문체·그림·출처 | 완료 |
+| 10 | Solar Pro 4 로 보고서 생성 | 남음 |
 
 **지금까지 나온 중심 결과.** 공통 노드가 1개라도 있는 쌍은 유전자 층에서 160쌍(3.6%),
 질환 층에서 587쌍(13.2%)이다. 그리고 공통 유전자는 거의 전부 **약동학**이다
@@ -64,7 +84,15 @@ experiment/                   계산한 것 (DB에 적혀 있지 않은 값)
   build_grid_figures.py       격자 결과 그림 4장
   build_psychiatric.py        가산점 ① 정신질환 (MeSH F03)
   build_pharmacogenomics.py   가산점 ② 개인별 부작용 차이 (ClinPGx)
-  attempt_log.md              시도·실수·배운 점·개선 기록 (43항목)
+  build_evidence_table.py     최종 근거표 (행마다 출처·원문·PMID·수집일)
+  check_direction.py          공통 유전자의 방향 판정 (기질 / 조절자)
+  attempt_log.md              시도·실수·배운 점·개선 기록 (47항목)
+skill/                        보고서를 쓸 모델이 읽는 지시 (영문)
+  SKILL.md                    진입점 — 모델·구조·단어 예산·금지 규칙
+  FINDINGS.md                 숫자와 결론 C1–C9 (재현성의 기준)
+  STYLE.md                    문체 규칙 (보고서 대신 여기를 고친다)
+  FIGURES.md                  그림 9장 배치와 확정 캡션
+  SOURCES.md                  DB 인용 의무 · 외부 출처 3건 · 안전 문구
 .cache/ctd/                   CTD 원본 (저장소에 넣지 않음, MANIFEST.tsv에 해시)
 ```
 
@@ -96,6 +124,8 @@ python experiment/build_controls.py            # 7b 약 20초
 python experiment/build_grid_figures.py        # 7c 약 30초
 python experiment/build_psychiatric.py         # 8a 약 20초
 python experiment/build_pharmacogenomics.py    # 8b 약 20초
+python experiment/build_evidence_table.py      # 9a 약 20초 (최종 근거표 230행)
+python experiment/check_direction.py           # 9b 약 20초 (공통 유전자 방향 판정)
 ```
 
 4a→4b→4c 순서를 지켜야 한다. 역검증 없이 추출하면 약어 충돌로 거짓 연결

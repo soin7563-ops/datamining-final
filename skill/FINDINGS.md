@@ -1,0 +1,412 @@
+# FINDINGS — the numbers and claims the report must contain
+
+Every value here was computed by the scripts in this repository and checked against
+the raw records. **Take them from here. Do not recompute them, and do not round
+them differently.**
+
+The grading note says a regenerated report may differ in wording but must not
+differ in conclusion. The claims marked **[C1]–[C9]** are those conclusions. If a
+generated report contradicts one of them, the run is wrong.
+
+---
+
+## 0. The nine conclusions
+
+- **[C1]** Joining ten public databases on identifiers yields an evidence network
+  in which a shared node between an opioid and a sedative appears at the gene level
+  in 3.6% of pairs and at the outcome level in 13.2%.
+- **[C2]** Almost every shared gene is pharmacokinetic. CYP3A4 is shared by 128
+  pairs; the only pharmacodynamic gene shared by any pair is KCNH2, in 4.
+- **[C3]** The reason is structural, not a data gap. Opioids act at OPRM1 and
+  benzodiazepines at GABRA1, so convergence on one outcome through different
+  receptors leaves no shared gene node.
+- **[C4]** The two pre-registered controls invert on the two levels, confirming
+  [C3] from a direction fixed before any result was seen.
+- **[C5]** Under the rule fixed before the grid was computed, the selected
+  combination is **fentanyl × midazolam**, and its mechanism rests on CYP3A4.
+- **[C6]** Counting shared nodes is blind to direction. 37 of 241 shared-gene cases
+  are discordant, and the selected pair's second shared gene, ABCB1, is one of them.
+- **[C7]** Node count is not evidence volume. 968 of phenobarbital's 1,225 human
+  genes come from a single microarray paper.
+- **[C8]** The outcome layer is not mainly neurological. 353 of 563 disease nodes
+  are neither psychiatric (MeSH F03) nor nervous-system (C10).
+- **[C9]** The gene with the most pharmacogenomic annotation, OPRM1, is one this
+  method structurally cannot see as a shared node.
+
+---
+
+## 1. Scope
+
+| | |
+|---|---:|
+| INCB cross-reference table, rows | 373 |
+| Unique compounds after normalisation | **320** |
+| Non-compound rows (plants/mixtures 4, CPS statistical codes 25, computed codes 4) | 33 |
+| INCB Green List (1971 Convention) | 174 |
+| INCB Yellow List (1961 Convention) | 145 |
+| Listed in both | 1 |
+| Mapped into CTD, accepted after back-verification | **223** |
+| Excluded (unmatched 74, conflict 13, back-check failed 8, unconfirmed 2) | 97 |
+
+---
+
+## 2. Databases and coverage (Table 1)
+
+Ten databases, 320 compounds, 2,670 logged queries over 105.6 minutes.
+
+| Database | Compounds with a record | % |
+|---|---:|---:|
+| ChEMBL | 251 | 78.4 |
+| PubChem BioAssay | 213 | 66.6 |
+| DrugBank | 185 | 57.8 |
+| KEGG COMPOUND | 180 | 56.2 |
+| KEGG DRUG | 165 | 51.6 |
+| CTD (disease) | 127 | 39.7 |
+| ClinicalTrials.gov | 115 | 35.9 |
+| CTD (gene) | 94 | 29.4 |
+| ClinPGx | 88 | 27.5 |
+| iLINCS | 22 | 6.9 |
+
+- **4 compounds appear in no database at all.** 140 appear in five or more.
+- KEGG COMPOUND and KEGG DRUG are kept apart deliberately: COMPOUND carries
+  metabolic-pathway context, DRUG carries target and metabolism annotation. They are
+  almost inverse by substance family — nitazenes 82% / 18%, synthetic cannabinoids
+  83% / 6%, synthetic cathinones 90% / 10%, barbiturates 50% / 100%,
+  benzodiazepines 38% / 85%.
+
+### Four labels, never collapsed
+
+| Label | Meaning |
+|---|---|
+| integer / ID | queried, record exists |
+| `0` | queried, no record |
+| `ID?` | identifier not resolved |
+| `FAIL` | request failed |
+
+This mattered. Four UniChem failures were retried and **three of the four turned out
+to hold real records**; recording them as `0` would have been wrong.
+
+### Coverage is not evenly distributed (Fig. 2)
+
+CTD inclusion by family: benzodiazepines 97%, barbiturates 90%, synthetic cathinones
+79%, synthetic cannabinoids 71%, fentanyl analogues 59%, **nitazenes 27%**. Newer
+substances are emptier. Nitazenes are registered in KEGG COMPOUND (82%) and almost
+nowhere else — chemically catalogued, biologically undocumented.
+
+---
+
+## 3. Linking (Table 2)
+
+| Join | Identifier used | Result |
+|---|---|---|
+| INCB → PubChem | CAS, then CID | 320 / 320 |
+| PubChem → ChEMBL, DrugBank | InChIKey via UniChem | 251 / 185 |
+| INCB → CTD chemical | CID → CAS → exact name, then reverse-verified | 223 accepted / 97 rejected |
+| CTD → MeSH disease tree | DiseaseID | 5,075 / 5,075, none unresolved |
+| CTD ↔ ClinPGx gene | NCBI GeneID published by ClinPGx | 73 / 73 |
+
+### Name matching failed three times, and each failure is instructive
+
+| Failure | What happened | Cost if undetected |
+|---|---|---|
+| Prefix mismatch | CTD's dictionary writes `MESH:D009020`, its interaction file writes `D009020` | Zero rows kept; the conclusion would have been "controlled substances are absent from CTD" |
+| Acronym collision | `PMA` matched Phenylmercuric Acetate, `DET` matched DEET, `DOC` matched Docetaxel, and four more | **17,489 false rows**; an organomercury dataset would have been reported as a designer amphetamine |
+| Pharmacopoeia tags | KEGG DRUG writes `Fentanyl (JAN/USP/INN)` | 8 of 320 matched instead of 165 |
+
+Each was caught the same way: a number that contradicted prior knowledge. Rare new
+substances cannot have more gene records than morphine.
+
+### Where identifier matching was the weaker choice
+
+iLINCS leaves its `cid` field empty for every one of our compounds and fills
+`pubChemID` only partly. Diazepam returns **23 records by name, 0 by `cid`, 11 by
+`pubChemID`**. The rule "join on identifiers, not names" holds only when the
+database has populated its identifier fields.
+
+### The ClinPGx bridge, stated honestly
+
+ClinPGx gene records publish cross-references, including `NCBI Gene: 1576` and
+`Comparative Toxicogenomics Database: 1576` for CYP3A4 — the same value CTD uses.
+All 73 genes carry an NCBI Gene id.
+
+**The cross-reference did not beat symbol matching.** There were **0** genes where
+the identifiers matched and the symbols did not. Its value is that the join could be
+verified, not that it joined more.
+
+It did reveal something else: ClinPGx fills its **CTD-specific** cross-reference for
+only 65 of 73 genes, and 4 of the 8 missing ones — ANKS1B, CACNA1E, NECTIN4, NGF —
+are present in our CTD data under their NCBI id. The cross-reference named after the
+target database was less complete than the shared identifier.
+
+---
+
+## 4. What the CTD extraction contains
+
+| | |
+|---|---:|
+| Chemical–gene rows scanned | 3,201,495 |
+| Kept for our compounds | 35,733 |
+| Chemical–disease rows scanned | 9,961,115 |
+| Kept | 100,033 (4,971 with direct evidence) |
+| False gene rows removed by back-verification | 17,489 |
+| **Human rows among the 35,733** | **5,842 (16.3%)** |
+
+Human action types: increases/decreases expression 4,200 (72%), reaction 1,345,
+activity 585, **binding 318 (5.4%)**, metabolic processing 162. Most of this network
+is expression evidence, not binding evidence, and the report must not describe it as
+binding.
+
+Co-treatment records across all 320 compounds, after requiring exactly two bracketed
+chemicals: **19 rows, 7 pairs**. Only cocaine × heroin has human records. The
+database almost never records combinations, which is why shared-node inference is
+needed and why it is hard to validate.
+
+---
+
+## 5. The grid (Fig. 4, Fig. 5, Fig. 6)
+
+Axes are an explicit roster, one compound per line, in `experiment/grid_axes.csv`,
+with five borderline compounds listed as excluded with reasons. **73 opioids × 61
+sedatives = 4,453 pairs, all computed, all reported.** Compounds with no evidence are
+kept in the axes, because the distribution is itself a result.
+
+| Pairs with at least one shared node | | |
+|---|---:|---:|
+| Gene level | 160 | 3.6% |
+| Outcome (disease) level | 587 | 13.2% |
+| Both levels | 102 | 2.3% |
+| **Neither** | **3,808** | 85.5% |
+
+### Shared genes, by how many pairs carry them
+
+| Pharmacokinetic | | Other | |
+|---|---:|---|---:|
+| CYP3A4 | 128 | CXCL8 | 12 |
+| CYP3A5 | 8 | CASP3 | 10 |
+| CYP2D6 | 6 | MAPK1 | 8 |
+| ABCB1 | 6 | MAPK3 | 8 |
+| SLC22A2, CES2 | 5 | RELA | 4 |
+| UGT1A1 | 4 | | |
+
+**Pharmacodynamic: KCNH2 only, 4 pairs.** KCNH2 is a cardiac channel, not a CNS
+target. No pair in the grid shares a receptor. This is [C2] and [C3].
+
+### The pre-registered controls (Fig. 4)
+
+| Pair | Role | Gene Jaccard | Disease Jaccard |
+|---|---|---:|---:|
+| Diazepam × flunitrazepam | positive control — same target (GABA-A) | **0.2273** | 0.1096 |
+| Fentanyl × midazolam | selected pair — different targets, same outcome | 0.1000 | **0.2761** |
+| Phenobarbital × THC | bias control — no known relation, both heavily studied | 0.0697 | 0.1122 |
+
+The controls were fixed before any result was seen. They invert: shared targets show
+up as shared genes, shared outcomes reached by different targets do not. This is [C4].
+
+### Hub removal, and what it costs (Fig. 6)
+
+The top 24 disease nodes by how many axis compounds carry them include **respiratory
+insufficiency (6th, 22 compounds), coma (7th, 21), apnea (15th, 15) and hypoxia
+(17th, 14)** — exactly the outcomes that make this combination dangerous. Frequent is
+not the same as uninformative. **19 of the 24 hub nodes are shared by the selected
+pair.** Both filtered and unfiltered counts are reported.
+
+Sensitivity: removing the top 12 leaves 397 pairs with a shared disease node, the top
+24 leaves 307, the top 48 leaves 231.
+
+---
+
+## 6. The selected combination (Table 3, Table 4)
+
+The rule was written and committed **before** the grid was computed; git history
+shows the order (`adf6e01` and `4824186` precede `3966f89`).
+
+| Filter | Pairs remaining |
+|---|---:|
+| All pairs | 4,453 |
+| C1 — both sides have ≥5 human genes and ≥5 disease nodes | 80 |
+| C2 — a shared disease node survives hub removal | 67 |
+| C3 — at least one shared node has independent PubMed support | 67 |
+| C4 — at least one shared gene is classified pharmacokinetic or pharmacodynamic | **50** |
+
+Ranked by disease-level Jaccard, the first is **FENTANYL × MIDAZOLAM** (0.2761).
+
+| | Fentanyl | Midazolam | Shared |
+|---|---:|---:|---:|
+| Human gene nodes | 14 | 8 | 2 |
+| Disease nodes (marker/mechanism) | 91 | 80 | 37 |
+| Shared disease nodes surviving hub removal | | | 18 |
+| …of those, with independent PubMed support | | | 17 |
+
+Shared genes: **CYP3A4** and **ABCB1**.
+
+### Why synergy is plausible — and where the argument stops
+
+**CYP3A4 supports it.** Both compounds are substrates, by direct records:
+
+| Compound | Record | Support |
+|---|---|---|
+| Fentanyl | "CYP3A4 protein results in increased metabolism of Fentanyl" | PMID 11811955 |
+| Midazolam | "CYP3A4 protein results in increased hydroxylation of Midazolam" | 19 PMIDs |
+| Midazolam | "CYP3A4 protein results in increased metabolism of Midazolam" | 16 PMIDs |
+
+Two substrates competing for one enzyme is a pharmacokinetic mechanism by which
+co-exposure raises concentrations of both beyond what either dose predicts. Midazolam
+is the FDA's designated sensitive index substrate for CYP3A, which is independent
+confirmation that this enzyme governs its clearance (see `SOURCES.md`).
+
+**ABCB1 does not support it.** The two sides are not symmetric:
+
+| Compound | Record | Role |
+|---|---|---|
+| Fentanyl | "ABCB1 protein results in increased transport of Fentanyl" (PMID 29669042) | substrate |
+| Midazolam | "Midazolam results in increased expression of ABCB1 protein" (PMID 8632764) | inducer |
+
+An inducer raising efflux of a substrate would **lower** exposure. Counted as a
+shared node these look like competitors; read as sentences they point in opposite
+directions. The report states this. This is [C6].
+
+### Direction across the whole grid
+
+| Shared-gene cases (160 pairs, 241 cases) | |
+|---|---:|
+| Concordant — both substrates, or both modulators | 138 |
+| **Discordant** — one substrate, one modulator | **37** |
+| Undetermined — only nested sentences, subject unknown | 66 |
+
+**20 of the 160 pairs** carry at least one discordant shared gene, and the pattern is
+systematic rather than scattered: the opioid is the substrate and the sedative the
+modulator in almost every case (CYP3A4 in 12 pairs; UGT1A1, CYP2D6 and ABCB1 in 4
+each). The known enzyme-inducing behaviour of sedatives appears in the data.
+
+### Evidence quality of the selected pair
+
+| | Fentanyl | Midazolam | Phenobarbital (bias control) |
+|---|---:|---:|---:|
+| Human genes | 14 | 8 | 1,225 |
+| Distinct papers | 11 | 59 | 104 |
+| Share of nodes from its single most productive paper | 36% | 25% | **79%** |
+
+The bias control's 183-gene overlap with THC rests on one microarray study,
+PMID 19159669. This is [C7]. The selected pair's evidence is distributed.
+
+**Robustness.** Applying a concentration ceiling (which was deliberately *not* added
+to the pre-registered rule, because changing a gate after seeing results is what the
+pre-registration exists to prevent) leaves the top three pairs unchanged at every
+threshold:
+
+| Ceiling | none | <0.90 | <0.80 | <0.70 | <0.50 |
+|---|---:|---:|---:|---:|---:|
+| Pairs passing C1–C4 | 50 | 45 | 38 | 30 | 18 |
+| Rank 1–3 | unchanged at every threshold | | | | |
+
+A 0.70 ceiling eliminates every phenobarbital pair, which is evidence that the
+measure detects the bias it was meant to detect.
+
+### The final evidence table (Table 4)
+
+230 rows for this pair — 110 gene, 105 disease, 15 variant — citing **357 distinct
+papers**, each row carrying its identifier, species, relation type, raw CTD sentence,
+PubMed ids with URLs, source record and retrieval date.
+`experiment/table_final_evidence.csv`.
+
+**99 of the 110 gene rows are nested statements** whose grammatical subject is a
+third chemical, with our compound as the transported object or the probe substrate.
+This is why the raw sentence is kept rather than a summarised action type. Across all
+axis compounds the figure is 501 of 2,173 rows (23.1%); it is far higher for this pair
+because midazolam is the standard CYP3A probe and so appears in hundreds of
+third-party interaction studies.
+
+---
+
+## 7. Psychiatric association (Fig. 7)
+
+Classified by **MeSH tree number** from CTD's own disease vocabulary, not by keywords
+in the disease name. F03 is mental disorders, C10 nervous-system diseases. All 5,075
+referenced disease nodes resolved in the vocabulary; none was left unclassified.
+
+| Among the 563 disease nodes the axis compounds carry | |
+|---|---:|
+| F03 — mental disorders | 61 |
+| C10 — nervous-system diseases | 167 |
+| In both trees | 18 |
+| **In neither** | **353** |
+
+The trees overlap, so they are never summed. **353 of 563 — more than half — are
+neither.** The outcome layer is largely systemic: cardiovascular, respiratory,
+gastrointestinal. This is [C8], and it corrects the project's own framing: "neurotoxicity
+evidence network" was narrower than the data.
+
+**29 of the 61 psychiatric nodes are recorded for opioids and sedatives alike**, and
+**350 of the 4,453 pairs** share at least one. Most shared: substance withdrawal
+syndrome (12 opioids, 21 sedatives), disorders of excessive somnolence (6, 12),
+substance-related disorders (12, 6), amnesia (4, 13), cognition disorders (5, 9).
+
+The selected pair shares five: amnesia, cognition disorders, delirium, psychotic
+disorders, substance withdrawal syndrome.
+
+---
+
+## 8. Individual variation in adverse effects (Fig. 8)
+
+From ClinPGx clinical annotations, which give variant → gene → drug → evidence level.
+
+| | |
+|---|---:|
+| Axis compounds with a ClinPGx entry | 65 (28 opioid, 37 sedative) |
+| Clinical annotations | 351 |
+| Genes | 73 |
+| CPIC guideline annotations | 17, across 11 compounds |
+| Genes with a CPIC guideline | 6 — CYP2B6, CYP2C19, CYP2C9, CYP2D6, CYP3A5, HLA-B |
+| Genes ClinPGx adds that CTD did not give us | 9 — ADRB2, ANKK1, BDNF-AS, CYP2A7P1, HLA-B, HTR3B, MTHFR, SULT1A4, WBP2NL |
+
+**Of the 160 pairs with a shared gene, 11 have variant annotations on that gene for
+both compounds.** Fentanyl × midazolam leads again, on CYP3A4: six fentanyl variants
+with a best evidence level of **2A** (including rs2242480 and rs2740574) against two
+midazolam variants at level 3 (rs12721627, rs35599367). The enzyme the two drugs
+compete for is an enzyme whose activity differs between people.
+
+### The gene the method cannot see
+
+Genes with variant annotations, by number of axis compounds: **OPRM1 11**, ABCB1 8,
+CYP3A4 7, COMT 7, CYP2D6 7, CYP3A5 6, CYP2C19 6, OPRD1 5, UGT2B7 5.
+
+**OPRM1 ranks first and never appears as a shared node in the grid.** Neither do
+OPRD1, OPRK1 or COMT. They are opioid-side genes, so an opioid × sedative pair cannot
+share them. An independent database, reached through a different kind of evidence,
+reproduces the structural limit found in §5. This is [C9], and the 2021 CPIC guideline
+covers exactly these genes — CYP2D6, OPRM1 and COMT — for opioid therapy.
+
+---
+
+## 9. Limits (Table 5)
+
+| Limit | Magnitude |
+|---|---|
+| Most pairs have no evidence at all | 3,808 of 4,453 |
+| Coverage is biased by substance age | nitazenes 27% vs benzodiazepines 97% |
+| Human records are a minority of CTD rows | 5,842 of 35,733 (16.3%) |
+| Binding evidence is rare | 318 of 5,842 human rows (5.4%) |
+| Node count is not evidence volume | phenobarbital: 968 of 1,225 genes from one paper |
+| Shared nodes are direction-blind | 37 of 241 cases discordant |
+| 23% of gene rows have a third chemical as subject | 501 of 2,173 |
+| The hub filter removes the clinically central nodes | respiratory insufficiency, coma, apnea, hypoxia all in the top 24 |
+| Combinations are almost never recorded | 19 co-treatment rows across 320 compounds |
+| Four databases are queried by name only | ClinicalTrials.gov, KEGG, iLINCS, ClinPGx |
+| Four compounds appear in no database | 4 of 320 |
+| Axis classification is a human judgement | documented per compound in `grid_axes.csv` |
+| Compounds without a CTD mapping are outside the grid | 97 of 320 |
+
+---
+
+## 10. Things that are true and must not be overstated
+
+- The combination is **what the databases record**, not a clinical finding, and not
+  a new discovery — fentanyl × midazolam is a recognised interaction. That is the
+  point: the method was tested against a combination whose answer is known.
+- The ClinPGx cross-reference **confirmed** the symbol match; it did not beat it.
+- The phenobarbital → ABCB1 induction direction is what **CTD records**; the FDA's
+  table of substrates, inhibitors and inducers lists carbamazepine, phenytoin and
+  rifampin as strong CYP3A inducers and does **not** list phenobarbital, so the
+  report must not attribute that classification to the FDA.
+- "Independent PubMed support" means the two sides cite different papers. It does
+  not mean the two papers are independent experiments.

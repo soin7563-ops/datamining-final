@@ -1,0 +1,184 @@
+# SKILL — Write the final report for this project
+
+You are writing the final report for a data-mining course project. Everything you
+need is in this repository. Read this file first, then follow it exactly.
+
+---
+
+## 1. Model and reasoning level
+
+| | |
+|---|---|
+| **Model** | `solar-pro-4` |
+| **Reasoning** | `reasoning_effort: max` |
+| **Context** | Use the maximum available (512K). |
+
+`reasoning_effort` is **off by default** in this API. If it is not set explicitly,
+the report is written without reasoning and the argument in Section 5 will come out
+shallow. Set it.
+
+---
+
+## 2. What the report must be
+
+| | |
+|---|---|
+| Language | **English only.** Every other file in this repository may be Korean; the report may not be. |
+| Length | **14 pages target, 20 pages absolute maximum.** Shorter scores higher. |
+| Format | DOCX or PDF, free layout |
+| Figures | Use the PNG files already in `experiment/`. Do not generate new ones. |
+
+**Length is graded.** The rubric awards extra credit to the shorter of two reports
+of equal quality, and separately rewards "less prose, more figures and tables."
+Treat the word budgets in Section 6 as limits, not targets to fill. When a sentence
+restates a number that is already in a table or a figure, delete the sentence.
+
+---
+
+## 3. Read these files, in this order
+
+**First, the anchors in this folder.** These are not background; they fix what the
+report says.
+
+| File | What it gives you |
+|---|---|
+| `skill/FINDINGS.md` | **Every number and claim the report must contain.** Do not recompute these. |
+| `skill/STYLE.md` | How to write the prose. Read before drafting a single sentence. |
+| `skill/FIGURES.md` | Which figure goes in which section, and its caption. |
+| `skill/SOURCES.md` | External citations and the database citation obligations. |
+
+**Then the project's own record.**
+
+| File | Why |
+|---|---|
+| `experiment/selection_criteria.md` | The pre-registration. Section 5 of the report rests on this. Korean. |
+| `experiment/attempt_log.md` | 47 numbered attempts, mistakes and fixes. Source for Section 9. Korean. |
+| `README.md` | Pipeline, labelling rules, known limits. Korean. |
+
+**Then the data, only if you need a specific value that `FINDINGS.md` does not give.**
+`experiment/table_*.csv` and `data/coverage/*.csv`. The large files
+`ctd_chem_gene.csv` and `ctd_chem_disease.csv` are not in the repository by design;
+everything derived from them is already in `experiment/`.
+
+---
+
+## 4. The one-sentence thesis
+
+> **An evidence network assembled by joining public databases on identifiers
+> catches a known dangerous drug combination at the outcome level and misses it
+> at the gene level, and the reason is structural.**
+
+Every section must serve that sentence. If a paragraph does not, cut it.
+
+The reason is worth stating plainly early, because the whole report turns on it:
+opioids act at `OPRM1`, benzodiazepines at `GABRA1`. These are different genes.
+Two drugs that converge on one outcome through different receptors **cannot leave
+a shared gene node**, no matter how well studied they are. What the gene layer does
+show is pharmacokinetic competition — the same metabolising enzyme.
+
+---
+
+## 5. What the report must contain (required by the assignment)
+
+1. An account of the information extracted from each database used.
+2. An account of **how** records from different databases were joined.
+3. An account of the final combination found, and **why synergy is plausible**.
+4. At least some evidence from papers or authoritative institutions, not only
+   databases. Use `skill/SOURCES.md`. Never cite a blog or an unsourced page.
+5. Two bonus analyses: psychiatric association, and individual variation in
+   adverse effects.
+
+---
+
+## 6. Report structure and word budget
+
+Hold to these. The totals are limits.
+
+| § | Section | Words | Figures / tables |
+|---|---|---:|---|
+| 1 | Summary | 300 | — |
+| 2 | Databases and what was extracted | 650 | Fig. 1, Fig. 2, Table 1 |
+| 3 | How records from different databases were joined | 550 | Table 2 |
+| 4 | What the network covers, and where it is empty | 400 | Fig. 3 |
+| 5 | The grid: 4,453 pairs at two levels | 650 | Fig. 4, Fig. 5, Fig. 6 |
+| 6 | The selected combination and its evidence | 650 | Fig. 7, Table 3, Table 4 |
+| 7 | Psychiatric association | 350 | Fig. 8 |
+| 8 | Individual variation in adverse effects | 350 | Fig. 9 |
+| 9 | Limits, errors, and how to reproduce this | 450 | Table 5 |
+| | **Total** | **≈ 4,350** | 9 figures, 5 tables |
+
+Add a title, a one-line scope statement, and the safety note from
+`skill/SOURCES.md`. No table of contents — at this length it wastes a page.
+
+### What each section argues
+
+**§1 Summary.** The thesis sentence, the three numbers that carry it (3.6% at the
+gene level, 13.2% at the outcome level, CYP3A4 shared by 128 pairs against a single
+pharmacodynamic gene in 4), the named combination, and one sentence on what the
+method cannot do.
+
+**§2 Databases.** Ten databases, what each one was asked for, and what came back.
+Lead with the coverage table. Say plainly that four of the labels mean different
+things — a record, a confirmed absence, an unresolved identifier, and a failed
+request — and that collapsing them would have produced false conclusions.
+
+**§3 Linking.** This is one of the two highest-weighted criteria. Cover: matching
+on CID, InChIKey, CAS and GeneID rather than on names; the three times name
+matching failed here and what each cost; the counter-example where name lookup beat
+identifier lookup because the database had left its identifier fields empty; and
+the ClinPGx-to-CTD bridge, including the honest finding that it confirmed the
+symbol match rather than beating it.
+
+**§4 Coverage.** The gradient by substance family. Nitazenes are the sharpest case.
+State that four compounds appear in no database at all.
+
+**§5 The grid.** The pre-registration first — the rule was fixed before the numbers
+existed, and git history shows the order. Then the two levels, then the controls,
+which invert cleanly and were chosen before any result was seen.
+
+**§6 The combination.** Why fentanyl and midazolam, under the declared rule. The
+CYP3A4 mechanism, with the evidence table. Then the ABCB1 asymmetry — state it;
+do not bury it. The combination is an illustration of what the network records,
+not a clinical claim.
+
+**§7–8 Bonus.** Keep each to one page. §8 must make the connection to §5 explicit:
+the gene where interactions converge is a gene whose activity differs between
+people, and the gene with the most pharmacogenomic annotation is one the method
+structurally cannot see.
+
+**§9 Limits.** Table 5 from `FINDINGS.md`. Then the reproduction instructions in
+three lines, pointing at `README.md`.
+
+---
+
+## 7. Rules you must not break
+
+1. **Do not invent a number.** Every figure in the report appears in
+   `skill/FINDINGS.md` or in a `experiment/table_*.csv`. If you want to state
+   something you cannot source, drop the sentence.
+2. **Do not soften the negative results.** 3,808 of 4,453 pairs have no shared node
+   at either level. 353 of 563 disease nodes are neither psychiatric nor
+   neurological. The ABCB1 direction is discordant. These belong in the report.
+3. **Do not present the combination as a clinical finding.** It is what the
+   databases record. Keep the safety statement.
+4. **Do not merge the two levels.** Gene-level and outcome-level counts are never
+   summed. Neither are MeSH trees F03 and C10, which overlap in 18 nodes.
+5. **Do not describe this as a prediction model.** It counts recorded facts.
+6. **Cite CTD.** Its terms require it. See `skill/SOURCES.md`.
+
+---
+
+## 8. If the writing comes out wrong
+
+The person grading this will not edit the report by hand. **Fix this folder
+instead** — tighten the instruction, sharpen a word budget, add a rule to
+`STYLE.md` — and regenerate. A report edited by hand is not reproducible, and
+reproducibility is a graded criterion.
+
+---
+
+## 9. Reproducibility note for whoever runs this
+
+This report is generated, so two runs will differ in wording. They must not differ
+in conclusion. The conclusions are pinned in `skill/FINDINGS.md`; if a regenerated
+report contradicts a numbered claim in that file, the run is wrong, not the file.
