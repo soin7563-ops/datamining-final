@@ -1,0 +1,4 @@
+﻿role,name_a,name_b,genes_a,genes_b,shared_genes,jaccard_gene,disease_a,disease_b,shared_disease,jaccard_disease,max_gene_conc,max_disease_conc,rationale
+positive_control,DIAZEPAM,FLUNITRAZEPAM,37,17,10,0.2273,137,25,16,0.1096,0.3784,0.16,둘 다 벤조디아제핀 — GABA-A 라는 같은 표적을 공유한다
+bias_control,PHENOBARBITAL,TETRAHYDRO-CANNABINOL,1225,1616,185,0.0697,163,65,23,0.1122,0.7902,0.1077,약리학적 관계가 알려져 있지 않은데 양쪽 다 연구량이 매우 많다
+selected_pair,FENTANYL,MIDAZOLAM,14,8,2,0.1,91,80,37,0.2761,0.3571,0.0659,사전 선언한 규칙이 격자에서 지목한 쌍 (비교용으로 함께 싣는다)
