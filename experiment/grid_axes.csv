@@ -1,0 +1,140 @@
+compound_id,name_inn,axis,subclass,note
+C148,3-METHYLFENTANYL,opioid,fentanyl_analogue,
+C197,ACETYLFENTANYL,opioid,fentanyl_analogue,
+C086,ACETYLMETHADOL,opioid,methadol,
+C187,AH-7921,opioid,synthetic_opioid,
+C135,ALFENTANIL,opioid,fentanyl_analogue,
+C154,ALPHA-METHYLFENTANYL,opioid,fentanyl_analogue,
+C185,ALPHAPRODINE,opioid,prodine,
+C153,BETA-HYDROXY-3-METHYLFENTANYL,opioid,fentanyl_analogue,
+C152,BETA-HYDROXYFENTANYL,opioid,fentanyl_analogue,
+C146,BEZITRAMIDE,opioid,diphenylpropylamine,
+C308,BRORPHINE,opioid,synthetic_opioid,benzimidazolone mu agonist
+C201,BUPRENORPHINE,opioid,morphinan,partial mu agonist - not a full agonist
+C200,BUTYRFENTANYL,opioid,fentanyl_analogue,
+C150,CARFENTANIL,opioid,fentanyl_analogue,
+C207,CODEINE,opioid,morphinan,prodrug - CYP2D6 to morphine
+C251,CROTONYLFENTANYL,opioid,fentanyl_analogue,
+C303,CYCLOPROPYLFENTANYL,opioid,fentanyl_analogue,
+C223,DESOMORPHINE,opioid,morphinan,
+C178,DEXTROMORAMIDE,opioid,diphenylpropylamine,
+C083,DEXTROPROPOXYPHENE,opioid,methadol,
+C068,DIETHYLTHIAMBUTENE,opioid,thiambutene,
+C124,DIFENOXIN,opioid,phenylpiperidine,peripherally acting - antidiarrhoeal
+C209,DIHYDROCODEINE,opioid,morphinan,
+C184,DIHYDROETORPHINE,opioid,oripavine,
+C221,DIHYDROMORPHINE,opioid,morphinan,
+C102,DIMENOXADOL,opioid,other_synthetic,
+C094,DIPHENOXYLATE,opioid,phenylpiperidine,peripherally acting - antidiarrhoeal
+C092,DIPIPANONE,opioid,diphenylpropylamine,
+C236,DROTEBANOL,opioid,morphinan,
+C309,ETAZENE,opioid,nitazene,
+C218,ETHYLMORPHINE,opioid,morphinan,
+C093,ETONITAZENE,opioid,nitazene,
+C202,ETORPHINE,opioid,oripavine,veterinary - very high potency
+C027,FENTANYL,opioid,fentanyl_analogue,
+C259,FURANYLFENTANYL,opioid,fentanyl_analogue,
+C232,HEROIN,opioid,morphinan,prodrug - deacetylated to morphine
+C210,HYDROCODONE,opioid,morphinan,
+C211,HYDROMORPHONE,opioid,morphinan,
+C079,ISOMETHADONE,opioid,methadone,
+C307,ISOTONITAZENE,opioid,nitazene,
+C084,KETOBEMIDONE,opioid,phenylpiperidine,
+C222,LEVOMETHORPHAN2,opioid,morphinan,trailing digit is an INCB footnote marker
+C250,LEVOMORAMIDE,opioid,diphenylpropylamine,
+C219,LEVORPHANOL2,opioid,morphinan,trailing digit is an INCB footnote marker
+C193,METAZOCINE,opioid,benzomorphan,
+C040,METHADONE,opioid,methadone,
+C275,METONITAZENE,opioid,nitazene,
+C220,METOPON,opioid,morphinan,
+C214,MORPHINE,opioid,morphinan,
+C145,MPPP,opioid,phenylpiperidine,
+C237,NICOCODINE,opioid,morphinan,
+C227,NICOMORPHINE,opioid,morphinan,
+C098,NORACYMETHADOL,opioid,methadol,
+C243,NORCODEINE,opioid,morphinan,
+C234,NORLEVORPHANOL,opioid,morphinan,
+C082,NORMETHADONE,opioid,methadone,
+C233,NORMORPHINE,opioid,morphinan,
+C136,OCFENTANIL,opioid,fentanyl_analogue,
+C212,OXYCODONE,opioid,morphinan,
+C213,OXYMORPHONE,opioid,morphinan,
+C156,PARA-FLUOROFENTANYL,opioid,fentanyl_analogue,
+C191,PENTAZOCINE,opioid,benzomorphan,mixed agonist-antagonist - kappa agonist
+C037,PETHIDINE,opioid,phenylpiperidine,
+C097,PHENAZOCINE,opioid,benzomorphan,
+C090,PHENOPERIDINE,opioid,phenylpiperidine,
+C216,PHOLCODINE,opioid,morphinan,antitussive - very weak analgesia
+C106,PIMINODINE,opioid,phenylpiperidine,
+C074,PIRITRAMIDE,opioid,diphenylpropylamine,
+C111,PROPIRAM,opioid,other_synthetic,partial mu agonist
+C137,REMIFENTANIL,opioid,fentanyl_analogue,
+C132,SUFENTANIL,opioid,fentanyl_analogue,
+C114,TILIDINE,opioid,other_synthetic,prodrug - nortilidine is the active form
+C179,TRIMEPERIDINE,opioid,phenylpiperidine,
+C005,ALPRAZOLAM,sedative,benzodiazepine,
+C008,BROMAZEPAM,sedative,benzodiazepine,
+C009,BROTIZOLAM,sedative,benzodiazepine,thienotriazolodiazepine
+C129,CAMAZEPAM,sedative,benzodiazepine,
+C013,CHLORDIAZEPOXIDE,sedative,benzodiazepine,
+C014,CLOBAZAM,sedative,benzodiazepine,1-5 benzodiazepine
+C015,CLONAZEPAM,sedative,benzodiazepine,
+C256,clonazolam,sedative,benzodiazepine,designer benzodiazepine
+C017,CLOTIAZEPAM,sedative,benzodiazepine,thienodiazepine
+C018,CLOXAZOLAM,sedative,benzodiazepine,
+C103,DELORAZEPAM,sedative,benzodiazepine,
+C022,DIAZEPAM,sedative,benzodiazepine,
+C172,"diclazepam, chlorodiazepam",sedative,benzodiazepine,designer benzodiazepine
+C023,ESTAZOLAM,sedative,benzodiazepine,
+C025,ETHYL LOFLAZEPATE,sedative,benzodiazepine,
+C026,ETIZOLAM,sedative,benzodiazepine,thienodiazepine
+C248,flualprazolam,sedative,benzodiazepine,designer benzodiazepine
+C265,flubromazolam,sedative,benzodiazepine,designer benzodiazepine
+C028,FLUDIAZEPAM,sedative,benzodiazepine,
+C029,FLUNITRAZEPAM,sedative,benzodiazepine,
+C030,FLURAZEPAM,sedative,benzodiazepine,
+C118,HALAZEPAM,sedative,benzodiazepine,
+C032,HALOXAZOLAM,sedative,benzodiazepine,
+C123,KETAZOLAM,sedative,benzodiazepine,
+C204,LOPRAZOLAM,sedative,benzodiazepine,
+C034,LORAZEPAM,sedative,benzodiazepine,
+C091,LORMETAZEPAM,sedative,benzodiazepine,
+C036,MEDAZEPAM,sedative,benzodiazepine,
+C043,MIDAZOLAM,sedative,benzodiazepine,
+C044,NIMETAZEPAM,sedative,benzodiazepine,
+C045,NITRAZEPAM,sedative,benzodiazepine,
+C019,NORDAZEPAM,sedative,benzodiazepine,active metabolite of diazepam
+C046,OXAZEPAM,sedative,benzodiazepine,active metabolite of diazepam
+C047,OXAZOLAM,sedative,benzodiazepine,
+C130,"phenazepam, fenazepam",sedative,benzodiazepine,
+C131,PINAZEPAM,sedative,benzodiazepine,
+C053,PRAZEPAM,sedative,benzodiazepine,
+C056,TEMAZEPAM,sedative,benzodiazepine,active metabolite of diazepam
+C109,TETRAZEPAM,sedative,benzodiazepine,muscle relaxant indication
+C057,TRIAZOLAM,sedative,benzodiazepine,
+C062,ALLOBARBITAL,sedative,barbiturate,
+C006,AMOBARBITAL,sedative,barbiturate,
+C007,BARBITAL,sedative,barbiturate,
+C011,BUTALBITAL,sedative,barbiturate,
+C067,butobarbital,sedative,barbiturate,
+C061,CYCLOBARBITAL,sedative,barbiturate,
+C069,METHYLPHENOBARBITAL,sedative,barbiturate,
+C051,PHENOBARBITAL,sedative,barbiturate,
+C010,SECBUTABARBITAL,sedative,barbiturate,
+C055,SECOBARBITAL,sedative,barbiturate,
+C170,VINYLBITAL,sedative,barbiturate,
+C058,ZOLPIDEM,sedative,z_drug,imidazopyridine - GABA-A alpha1 selective
+C012,CARISOPRODOL,sedative,other_depressant,carbamate - metabolised to meprobamate
+C206,ETHCHLORVYNOL,sedative,other_depressant,
+C024,ETHINAMATE,sedative,other_depressant,
+C085,gamma-HYDROXYBUTIRIC ACID,sedative,other_depressant,GHB - GABA-B agonist not GABA-A
+C031,GLUTETHIMIDE,sedative,other_depressant,piperidinedione
+C075,MECLOQUALONE,sedative,other_depressant,quinazolinone
+C038,MEPROBAMATE,sedative,other_depressant,carbamate
+C065,METHAQUALONE,sedative,other_depressant,quinazolinone
+C042,METHYPRYLON,sedative,other_depressant,piperidinedione
+C120,PETHIDINE INTERMEDIATE B,excluded,-,synthetic precursor - not a receptor ligand
+C231,ORIPAVINE,excluded,-,opium alkaloid used as a manufacturing intermediate
+C217,THEBAINE,excluded,-,opium alkaloid - convulsant not analgesic
+C194,LEFETAMINE,excluded,-,weak mu activity but stimulant-class structure - borderline
+C128,ZIPEPROL,excluded,-,non-opioid antitussive with CNS effects
