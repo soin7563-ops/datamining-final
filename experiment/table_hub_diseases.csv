@@ -1,0 +1,564 @@
+﻿rank,DiseaseID,DiseaseName,n_axis_compounds,is_hub_at_24
+1,MESH:D013375,Substance Withdrawal Syndrome,33,1
+2,MESH:D012640,Seizures,24,1
+3,MESH:D009325,Nausea,23,1
+4,MESH:D006212,Hallucinations,22,1
+5,MESH:D007022,Hypotension,22,1
+6,MESH:D012131,Respiratory Insufficiency,22,1
+7,MESH:D003128,Coma,21,1
+8,MESH:D004244,Dizziness,21,1
+9,MESH:D001919,Bradycardia,20,1
+10,MESH:D006970,Disorders of Excessive Somnolence,18,1
+11,MESH:D014839,Vomiting,18,1
+12,MESH:D019966,Substance-Related Disorders,18,1
+13,MESH:D000647,Amnesia,17,1
+14,MESH:D001259,Ataxia,17,1
+15,MESH:D001049,Apnea,15,1
+16,MESH:D003221,Confusion,15,1
+17,MESH:D000860,Hypoxia,14,1
+18,MESH:D002375,Catalepsy,14,1
+19,MESH:D003072,Cognition Disorders,14,1
+20,MESH:D003693,Delirium,14,1
+21,MESH:D006930,Hyperalgesia,14,1
+22,MESH:D009207,Myoclonus,14,1
+23,MESH:D062787,Drug Overdose,14,1
+24,MESH:D006261,Headache,13,1
+25,MESH:D006948,Hyperkinesis,13,0
+26,MESH:D011297,Prenatal Exposure Delayed Effects,13,0
+27,MESH:D011605,"Psychoses, Substance-Induced",13,0
+28,MESH:D064420,Drug-Related Side Effects and Adverse Reactions,13,0
+29,MESH:D006323,Heart Arrest,12,0
+30,MESH:D008569,Memory Disorders,12,0
+31,MESH:D011537,Pruritus,12,0
+32,MESH:D010146,Pain,11,0
+33,MESH:D012893,Sleep Wake Disorders,11,0
+34,MESH:D013610,Tachycardia,11,0
+35,MESH:D016055,Urinary Retention,11,0
+36,MESH:D006973,Hypertension,10,0
+37,MESH:D007859,Learning Disabilities,10,0
+38,MESH:D020250,Postoperative Nausea and Vomiting,10,0
+39,MESH:D002493,Central Nervous System Diseases,9,0
+40,MESH:D003866,Depressive Disorder,9,0
+41,MESH:D011595,Psychomotor Agitation,9,0
+42,MESH:D013009,Somnambulism,9,0
+43,MESH:D001008,Anxiety Disorders,8,0
+44,MESH:D004421,Dystonia,8,0
+45,MESH:D005334,Fever,8,0
+46,MESH:D009069,Movement Disorders,8,0
+47,MESH:D009127,Muscle Rigidity,8,0
+48,MESH:D009336,Necrosis,8,0
+49,MESH:D010149,Postoperative Pain,8,0
+50,MESH:D011183,Postoperative Complications,8,0
+51,MESH:D011596,Psychomotor Disorders,8,0
+52,MESH:D013035,Spasm,8,0
+53,MESH:D013064,Speech Disorders,8,0
+54,MESH:D014202,Tremor,8,0
+55,MESH:D014717,Vertigo,8,0
+56,MESH:D056486,Chemical and Drug Induced Liver Injury,8,0
+57,MESH:D058186,Acute Kidney Injury,8,0
+58,MESH:D001145,"Arrhythmias, Cardiac",7,0
+59,MESH:D001523,Mental Disorders,7,0
+60,MESH:D003248,Constipation,7,0
+61,MESH:D004409,"Dyskinesia, Drug-Induced",7,0
+62,MESH:D005221,Fatigue,7,0
+63,MESH:D006529,Hepatomegaly,7,0
+64,MESH:D007035,Hypothermia,7,0
+65,MESH:D007674,Kidney Diseases,7,0
+66,MESH:D008133,Long QT Syndrome,7,0
+67,MESH:D009293,Opioid-Related Disorders,7,0
+68,MESH:D009357,Neonatal Abstinence Syndrome,7,0
+69,MESH:D009759,"Nystagmus, Pathologic",7,0
+70,MESH:D014474,Unconsciousness,7,0
+71,MESH:D053609,Lethargy,7,0
+72,MESH:D001927,Brain Diseases,6,0
+73,MESH:D006935,Hypercapnia,6,0
+74,MESH:D009135,Muscular Diseases,6,0
+75,MESH:D010243,Paralysis,6,0
+76,MESH:D010259,Paranoid Disorders,6,0
+77,MESH:D012021,"Reflex, Abnormal",6,0
+78,MESH:D012206,Rhabdomyolysis,6,0
+79,MESH:D016171,Torsades de Pointes,6,0
+80,MESH:D019954,Neurobehavioral Manifestations,6,0
+81,MESH:D020324,"Amnesia, Anterograde",6,0
+82,MESH:D051437,Renal Insufficiency,6,0
+83,MESH:D053608,Stupor,6,0
+84,MESH:D000142,"Acidosis, Respiratory",5,0
+85,MESH:D001281,Atrial Fibrillation,5,0
+86,MESH:D001714,Bipolar Disorder,5,0
+87,MESH:D003490,Cyanosis,5,0
+88,MESH:D004172,Diplopia,5,0
+89,MESH:D004342,Drug Hypersensitivity,5,0
+90,MESH:D004487,Edema,5,0
+91,MESH:D004830,"Epilepsy, Tonic-Clonic",5,0
+92,MESH:D007008,Hypokalemia,5,0
+93,MESH:D007319,Sleep Initiation and Maintenance Disorders,5,0
+94,MESH:D007565,Jaundice,5,0
+95,MESH:D014549,Urinary Incontinence,5,0
+96,MESH:D015819,"Substance Abuse, Intravenous",5,0
+97,MESH:D015877,Miosis,5,0
+98,MESH:D017202,Myocardial Ischemia,5,0
+99,MESH:D056784,Leukoencephalopathies,5,0
+100,MESH:D000014,"Abnormalities, Drug-Induced",4,0
+101,MESH:D001929,Brain Edema,4,0
+102,MESH:D002295,"Carcinoma, Transitional Cell",4,0
+103,MESH:D002389,Catatonia,4,0
+104,MESH:D002779,Cholestasis,4,0
+105,MESH:D003875,Drug Eruptions,4,0
+106,MESH:D004401,Dysarthria,4,0
+107,MESH:D004417,Dyspnea,4,0
+108,MESH:D005076,Exanthema,4,0
+109,MESH:D005355,Fibrosis,4,0
+110,MESH:D006606,Hiccup,4,0
+111,MESH:D007024,"Hypotension, Orthostatic",4,0
+112,MESH:D007172,Erectile Dysfunction,4,0
+113,MESH:D007680,Kidney Neoplasms,4,0
+114,MESH:D008114,"Liver Neoplasms, Experimental",4,0
+115,MESH:D009203,Myocardial Infarction,4,0
+116,MESH:D009395,"Nephritis, Interstitial",4,0
+117,MESH:D009422,Nervous System Diseases,4,0
+118,MESH:D009459,Neuroleptic Malignant Syndrome,4,0
+119,MESH:D009461,Neurologic Manifestations,4,0
+120,MESH:D010291,Paresis,4,0
+121,MESH:D010292,Paresthesia,4,0
+122,MESH:D010302,"Parkinson Disease, Secondary",4,0
+123,MESH:D010554,Personality Disorders,4,0
+124,MESH:D011618,Psychotic Disorders,4,0
+125,MESH:D011654,Pulmonary Edema,4,0
+126,MESH:D011681,Pupil Disorders,4,0
+127,MESH:D012120,Respiration Disorders,4,0
+128,MESH:D013226,Status Epilepticus,4,0
+129,MESH:D013262,Stevens-Johnson Syndrome,4,0
+130,MESH:D013575,Syncope,4,0
+131,MESH:D013924,Thrombophlebitis,4,0
+132,MESH:D014786,Vision Disorders,4,0
+133,MESH:D014987,Xerostomia,4,0
+134,MESH:D015431,Weight Loss,4,0
+135,MESH:D015746,Abdominal Pain,4,0
+136,MESH:D015835,Ocular Motility Disorders,4,0
+137,MESH:D015878,Mydriasis,4,0
+138,MESH:D017114,"Liver Failure, Acute",4,0
+139,MESH:D018908,Muscle Weakness,4,0
+140,MESH:D019586,Intracranial Hypertension,4,0
+141,MESH:D019970,Cocaine-Related Disorders,4,0
+142,MESH:D020521,Stroke,4,0
+143,MESH:D055191,Delayed Emergence from Anesthesia,4,0
+144,MESH:D000855,Anorexia,3,0
+145,MESH:D001264,Athetosis,3,0
+146,MESH:D001480,Basal Ganglia Diseases,3,0
+147,MESH:D001749,Urinary Bladder Neoplasms,3,0
+148,MESH:D002524,Cerebellar Ataxia,3,0
+149,MESH:D003244,Consciousness Disorders,3,0
+150,MESH:D004213,Dissociative Disorders,3,0
+151,MESH:D004827,Epilepsy,3,0
+152,MESH:D004831,"Epilepsies, Myoclonic",3,0
+153,MESH:D005094,Exophthalmos,3,0
+154,MESH:D005099,Exotropia,3,0
+155,MESH:D005317,Fetal Growth Retardation,3,0
+156,MESH:D005767,Gastrointestinal Diseases,3,0
+157,MESH:D006099,Granuloma,3,0
+158,MESH:D006331,Heart Diseases,3,0
+159,MESH:D006501,Hepatic Encephalopathy,3,0
+160,MESH:D006965,Hyperplasia,3,0
+161,MESH:D007040,Hypoventilation,3,0
+162,MESH:D007232,"Infant, Newborn, Diseases",3,0
+163,MESH:D007511,Ischemia,3,0
+164,MESH:D008113,Liver Neoplasms,3,0
+165,MESH:D009122,Muscle Hypertonia,3,0
+166,MESH:D009123,Muscle Hypotonia,3,0
+167,MESH:D009436,Neural Tube Defects,3,0
+168,MESH:D009846,Oliguria,3,0
+169,MESH:D010198,Pancytopenia,3,0
+170,MESH:D010523,Peripheral Nervous System Diseases,3,0
+171,MESH:D010689,Phlebitis,3,0
+172,MESH:D012735,"Sexual Dysfunction, Physiological",3,0
+173,MESH:D012804,Sick Sinus Syndrome,3,0
+174,MESH:D013118,Spinal Cord Diseases,3,0
+175,MESH:D013921,Thrombocytopenia,3,0
+176,MESH:D013927,Thrombosis,3,0
+177,MESH:D014555,Urination Disorders,3,0
+178,MESH:D014581,Urticaria,3,0
+179,MESH:D014652,Vascular Diseases,3,0
+180,MESH:D014693,Ventricular Fibrillation,3,0
+181,MESH:D018248,"Adenoma, Liver Cell",3,0
+182,MESH:D018476,Hypokinesia,3,0
+183,MESH:D018487,"Ventricular Dysfunction, Left",3,0
+184,MESH:D020181,"Sleep Apnea, Obstructive",3,0
+185,MESH:D020230,Serotonin Syndrome,3,0
+186,MESH:D020258,Neurotoxicity Syndromes,3,0
+187,MESH:D020300,Intracranial Hemorrhages,3,0
+188,MESH:D046628,Sphincter of Oddi Dysfunction,3,0
+189,MESH:D054138,"Sinus Arrest, Cardiac",3,0
+190,MESH:D054537,Atrioventricular Block,3,0
+191,MESH:D000038,Abscess,2,0
+192,MESH:D000236,Adenoma,2,0
+193,MESH:D000402,Airway Obstruction,2,0
+194,MESH:D000648,"Amnesia, Retrograde",2,0
+195,MESH:D000707,Anaphylaxis,2,0
+196,MESH:D000741,"Anemia, Aplastic",2,0
+197,MESH:D000743,"Anemia, Hemolytic",2,0
+198,MESH:D000799,Angioedema,2,0
+199,MESH:D001037,Aphasia,2,0
+200,MESH:D001342,Autonomic Nervous System Diseases,2,0
+201,MESH:D001649,Bile Duct Diseases,2,0
+202,MESH:D001778,Blood Coagulation Disorders,2,0
+203,MESH:D001851,"Bone Diseases, Metabolic",2,0
+204,MESH:D002037,Bundle-Branch Block,2,0
+205,MESH:D002194,Capgras Syndrome,2,0
+206,MESH:D002277,Carcinoma,2,0
+207,MESH:D002526,Cerebellar Diseases,2,0
+208,MESH:D002543,Cerebral Hemorrhage,2,0
+209,MESH:D002653,Child Behavior Disorders,2,0
+210,MESH:D002658,Developmental Disabilities,2,0
+211,MESH:D002780,"Cholestasis, Intrahepatic",2,0
+212,MESH:D002819,Chorea,2,0
+213,MESH:D002972,Cleft Palate,2,0
+214,MESH:D003731,Dental Caries,2,0
+215,MESH:D003967,Diarrhea,2,0
+216,MESH:D004195,"Disease Models, Animal",2,0
+217,MESH:D004211,Disseminated Intravascular Coagulation,2,0
+218,MESH:D004310,Double Outlet Right Ventricle,2,0
+219,MESH:D004415,Dyspepsia,2,0
+220,MESH:D004802,Eosinophilia,2,0
+221,MESH:D004890,Erythema,2,0
+222,MESH:D005234,Fatty Liver,2,0
+223,MESH:D005242,Fecal Incontinence,2,0
+224,MESH:D005313,Fetal Death,2,0
+225,MESH:D005316,Fetal Distress,2,0
+226,MESH:D005494,Folic Acid Deficiency,2,0
+227,MESH:D005879,Tourette Syndrome,2,0
+228,MESH:D006029,Glycosuria,2,0
+229,MESH:D006330,"Heart Defects, Congenital",2,0
+230,MESH:D006417,Hematuria,2,0
+231,MESH:D006528,"Carcinoma, Hepatocellular",2,0
+232,MESH:D006556,Heroin Dependence,2,0
+233,MESH:D006849,Hydrocephalus,2,0
+234,MESH:D006943,Hyperglycemia,2,0
+235,MESH:D006966,Hyperprolactinemia,2,0
+236,MESH:D006984,Hypertrophy,2,0
+237,MESH:D006996,Hypocalcemia,2,0
+238,MESH:D007046,Hysteria,2,0
+239,MESH:D007174,"Disruptive, Impulse Control, and Conduct Disorders",2,0
+240,MESH:D007177,Inappropriate ADH Syndrome,2,0
+241,MESH:D007235,"Infant, Premature, Diseases",2,0
+242,MESH:D007249,Inflammation,2,0
+243,MESH:D007414,Intestinal Neoplasms,2,0
+244,MESH:D007681,Kidney Papillary Necrosis,2,0
+245,MESH:D007683,"Kidney Tubular Necrosis, Acute",2,0
+246,MESH:D007794,"Lameness, Animal",2,0
+247,MESH:D007826,Laryngismus,2,0
+248,MESH:D008107,Liver Diseases,2,0
+249,MESH:D008175,Lung Neoplasms,2,0
+250,MESH:D009120,Muscle Cramp,2,0
+251,MESH:D009128,Muscle Spasticity,2,0
+252,MESH:D009202,Cardiomyopathies,2,0
+253,MESH:D010842,Pica,2,0
+254,MESH:D011015,"Pneumonia, Aspiration",2,0
+255,MESH:D011041,Poisoning,2,0
+256,MESH:D011141,Polyuria,2,0
+257,MESH:D011248,Pregnancy Complications,2,0
+258,MESH:D011507,Proteinuria,2,0
+259,MESH:D011655,Pulmonary Embolism,2,0
+260,MESH:D012019,Reflex Sympathetic Dystrophy,2,0
+261,MESH:D012140,Respiratory Tract Diseases,2,0
+262,MESH:D012164,Retinal Diseases,2,0
+263,MESH:D012678,Sensation Disorders,2,0
+264,MESH:D012871,Skin Diseases,2,0
+265,MESH:D012891,Sleep Apnea Syndromes,2,0
+266,MESH:D012913,Snoring,2,0
+267,MESH:D013616,"Tachycardia, Sinus",2,0
+268,MESH:D013964,Thyroid Neoplasms,2,0
+269,MESH:D014103,Torticollis,2,0
+270,MESH:D014188,Transposition of Great Vessels,2,0
+271,MESH:D014313,Trismus,2,0
+272,MESH:D014806,Vitamin B 12 Deficiency,2,0
+273,MESH:D015430,Weight Gain,2,0
+274,MESH:D015812,"Glaucoma, Angle-Closure",2,0
+275,MESH:D016388,Tooth Loss,2,0
+276,MESH:D016584,Panic Disorder,2,0
+277,MESH:D016757,"Death, Sudden, Cardiac",2,0
+278,MESH:D017109,"Akathisia, Drug-Induced",2,0
+279,MESH:D017180,"Tachycardia, Ventricular",2,0
+280,MESH:D018197,Hepatoblastoma,2,0
+281,MESH:D018677,Tooth Injuries,2,0
+282,MESH:D018879,Ventricular Premature Complexes,2,0
+283,MESH:D019957,Motor Skills Disorders,2,0
+284,MESH:D019964,Mood Disorders,2,0
+285,MESH:D020018,"Sexual Dysfunctions, Psychological",2,0
+286,MESH:D020182,"Sleep Apnea, Central",2,0
+287,MESH:D020246,Venous Thrombosis,2,0
+288,MESH:D020301,"Vasospasm, Intracranial",2,0
+289,MESH:D020336,"Paraparesis, Spastic",2,0
+290,MESH:D020426,Sciatic Neuropathy,2,0
+291,MESH:D020820,Dyskinesias,2,0
+292,MESH:D020964,Embryo Loss,2,0
+293,MESH:D058926,Intraoperative Awareness,2,0
+294,MESH:C535402,Galactorrhea-Hyperprolactinemia,1,0
+295,MESH:C535803,succinic semialdehyde dehydrogenase deficiency,1,0
+296,MESH:C572845,"Thyroid cancer, follicular",1,0
+297,MESH:D000015,"Abnormalities, Multiple",1,0
+298,MESH:D000037,Abruptio Placentae,1,0
+299,MESH:D000077260,Sleepiness,1,0
+300,MESH:D000083682,Opiate Overdose,1,0
+301,MESH:D000099061,OEIS Complex,1,0
+302,MESH:D000138,Acidosis,1,0
+303,MESH:D000219,Adams-Stokes Syndrome,1,0
+304,MESH:D000230,Adenocarcinoma,1,0
+305,MESH:D000231,"Adenocarcinoma, Papillary",1,0
+306,MESH:D000307,Adrenal Gland Diseases,1,0
+307,MESH:D000309,Adrenal Insufficiency,1,0
+308,MESH:D000379,Agoraphobia,1,0
+309,MESH:D000380,Agranulocytosis,1,0
+310,MESH:D000505,Alopecia,1,0
+311,MESH:D000532,Altitude Sickness,1,0
+312,MESH:D000550,Amblyopia,1,0
+313,MESH:D000686,Amyloidosis,1,0
+314,MESH:D000740,Anemia,1,0
+315,MESH:D000747,"Anemia, Hypochromic",1,0
+316,MESH:D000749,"Anemia, Megaloblastic",1,0
+317,MESH:D000757,Anencephaly,1,0
+318,MESH:D000782,Aneuploidy,1,0
+319,MESH:D000783,Aneurysm,1,0
+320,MESH:D001002,Anuria,1,0
+321,MESH:D001068,Feeding and Eating Disorders,1,0
+322,MESH:D001146,"Arrhythmia, Sinus",1,0
+323,MESH:D001157,Arterial Occlusive Diseases,1,0
+324,MESH:D001237,Asphyxia,1,0
+325,MESH:D001249,Asthma,1,0
+326,MESH:D001284,Atrophy,1,0
+327,MESH:D001416,Back Pain,1,0
+328,MESH:D001660,Biliary Tract Diseases,1,0
+329,MESH:D001745,Urinary Bladder Diseases,1,0
+330,MESH:D001764,Blepharospasm,1,0
+331,MESH:D001766,Blindness,1,0
+332,MESH:D001768,Blister,1,0
+333,MESH:D001930,Brain Injuries,1,0
+334,MESH:D001986,Bronchial Spasm,1,0
+335,MESH:D002032,Bulimia,1,0
+336,MESH:D002114,Calcinosis,1,0
+337,MESH:D002286,"Carcinoma, Ehrlich Tumor",1,0
+338,MESH:D002292,"Carcinoma, Renal Cell",1,0
+339,MESH:D002303,"Cardiac Output, Low",1,0
+340,MESH:D002318,Cardiovascular Diseases,1,0
+341,MESH:D002349,Carpal Tunnel Syndrome,1,0
+342,MESH:D002471,"Cell Transformation, Neoplastic",1,0
+343,MESH:D002481,Cellulitis,1,0
+344,MESH:D002534,"Hypoxia, Brain",1,0
+345,MESH:D002561,Cerebrovascular Disorders,1,0
+346,MESH:D002639,Cheyne-Stokes Respiration,1,0
+347,MESH:D002759,"Adenoma, Bile Duct",1,0
+348,MESH:D002761,Cholangitis,1,0
+349,MESH:D002769,Cholelithiasis,1,0
+350,MESH:D002971,Cleft Lip,1,0
+351,MESH:D003085,Colic,1,0
+352,MESH:D003117,Color Vision Defects,1,0
+353,MESH:D003137,Common Bile Duct Diseases,1,0
+354,MESH:D003161,Compartment Syndromes,1,0
+355,MESH:D003251,"Constriction, Pathologic",1,0
+356,MESH:D003286,Contracture,1,0
+357,MESH:D003327,Coronary Disease,1,0
+358,MESH:D003328,Coronary Thrombosis,1,0
+359,MESH:D003371,Cough,1,0
+360,MESH:D003638,Deafness,1,0
+361,MESH:D003639,"Hearing Loss, Sudden",1,0
+362,MESH:D003645,"Death, Sudden",1,0
+363,MESH:D003680,Deglutition Disorders,1,0
+364,MESH:D003681,Dehydration,1,0
+365,MESH:D003865,Major Depressive Disorder,1,0
+366,MESH:D003873,"Dermatitis, Exfoliative",1,0
+367,MESH:D004108,"Dilatation, Pathologic",1,0
+368,MESH:D004408,Dysgeusia,1,0
+369,MESH:D004420,Dystocia,1,0
+370,MESH:D004646,Emphysema,1,0
+371,MESH:D004673,"Encephalomyelitis, Acute Disseminated",1,0
+372,MESH:D004696,Endocarditis,1,0
+373,MESH:D004697,"Endocarditis, Bacterial",1,0
+374,MESH:D004775,Enuresis,1,0
+375,MESH:D004829,"Epilepsy, Generalized",1,0
+376,MESH:D004832,"Epilepsy, Absence",1,0
+377,MESH:D004844,Epistaxis,1,0
+378,MESH:D004892,Erythema Multiforme,1,0
+379,MESH:D004948,Esotropia,1,0
+380,MESH:D005128,Eye Diseases,1,0
+381,MESH:D005198,Fanconi Syndrome,1,0
+382,MESH:D005356,Fibromyalgia,1,0
+383,MESH:D005414,Flatulence,1,0
+384,MESH:D005764,Gastroesophageal Reflux,1,0
+385,MESH:D005834,"Genital Neoplasms, Male",1,0
+386,MESH:D005921,Glomerulonephritis,1,0
+387,MESH:D006130,Growth Disorders,1,0
+388,MESH:D006312,"Hearing Loss, Bilateral",1,0
+389,MESH:D006319,"Hearing Loss, Sensorineural",1,0
+390,MESH:D006333,Heart Failure,1,0
+391,MESH:D006344,"Heart Septal Defects, Atrial",1,0
+392,MESH:D006345,"Heart Septal Defects, Ventricular",1,0
+393,MESH:D006402,Hematologic Diseases,1,0
+394,MESH:D006423,Hemianopsia,1,0
+395,MESH:D006429,Hemiplegia,1,0
+396,MESH:D006461,Hemolysis,1,0
+397,MESH:D006470,Hemorrhage,1,0
+398,MESH:D006505,Hepatitis,1,0
+399,MESH:D006526,Hepatitis C,1,0
+400,MESH:D006560,Herpes Labialis,1,0
+401,MESH:D006616,Hip Contracture,1,0
+402,MESH:D006732,Horner Syndrome,1,0
+403,MESH:D006869,Hydronephrosis,1,0
+404,MESH:D006941,Hyperesthesia,1,0
+405,MESH:D006944,Hyperglycemic Hyperosmolar Nonketotic Coma,1,0
+406,MESH:D006947,Hyperkalemia,1,0
+407,MESH:D006967,Hypersensitivity,1,0
+408,MESH:D006972,Hypertelorism,1,0
+409,MESH:D006976,"Hypertension, Pulmonary",1,0
+410,MESH:D006987,Hypesthesia,1,0
+411,MESH:D007006,Hypogonadism,1,0
+412,MESH:D007010,Hyponatremia,1,0
+413,MESH:D007018,Hypopituitarism,1,0
+414,MESH:D007021,Hypospadias,1,0
+415,MESH:D007037,Hypothyroidism,1,0
+416,MESH:D007049,Iatrogenic Disease,1,0
+417,MESH:D007248,"Infertility, Male",1,0
+418,MESH:D007431,Intraoperative Complications,1,0
+419,MESH:D007567,"Jaundice, Neonatal",1,0
+420,MESH:D007676,"Kidney Failure, Chronic",1,0
+421,MESH:D007752,"Obstetric Labor, Premature",1,0
+422,MESH:D007805,Language Development Disorders,1,0
+423,MESH:D008064,Lipidoses,1,0
+424,MESH:D008067,Lipoma,1,0
+425,MESH:D008103,Liver Cirrhosis,1,0
+426,MESH:D008106,"Liver Cirrhosis, Experimental",1,0
+427,MESH:D008141,Lordosis,1,0
+428,MESH:D008206,Lymphatic Diseases,1,0
+429,MESH:D008228,"Lymphoma, Non-Hodgkin",1,0
+430,MESH:D008305,Malignant Hyperthermia,1,0
+431,MESH:D008607,Intellectual Disability,1,0
+432,MESH:D008659,Metabolic Diseases,1,0
+433,MESH:D008831,Microcephaly,1,0
+434,MESH:D008844,Micrognathism,1,0
+435,MESH:D008881,Migraine Disorders,1,0
+436,MESH:D009021,Morphine Dependence,1,0
+437,MESH:D009056,Mouth Abnormalities,1,0
+438,MESH:D009059,Mouth Diseases,1,0
+439,MESH:D009102,Multiple Organ Failure,1,0
+440,MESH:D009133,Muscular Atrophy,1,0
+441,MESH:D009155,Mutism,1,0
+442,MESH:D009188,"Myelitis, Transverse",1,0
+443,MESH:D009212,Myoglobinuria,1,0
+444,MESH:D009220,Myositis,1,0
+445,MESH:D009264,"Nails, Malformed",1,0
+446,MESH:D009290,Narcolepsy,1,0
+447,MESH:D009304,Nasopharyngitis,1,0
+448,MESH:D009369,Neoplasms,1,0
+449,MESH:D009374,"Neoplasms, Experimental",1,0
+450,MESH:D009404,Nephrotic Syndrome,1,0
+451,MESH:D009408,Nerve Compression Syndromes,1,0
+452,MESH:D009410,Nerve Degeneration,1,0
+453,MESH:D009437,Neuralgia,1,0
+454,MESH:D009443,Neuritis,1,0
+455,MESH:D009468,Neuromuscular Diseases,1,0
+456,MESH:D009503,Neutropenia,1,0
+457,MESH:D009771,Obsessive-Compulsive Disorder,1,0
+458,MESH:D009886,Ophthalmoplegia,1,0
+459,MESH:D009896,Optic Atrophy,1,0
+460,MESH:D009902,Optic Neuritis,1,0
+461,MESH:D010018,Osteomalacia,1,0
+462,MESH:D010033,Otitis Media,1,0
+463,MESH:D010190,Pancreatic Neoplasms,1,0
+464,MESH:D010195,Pancreatitis,1,0
+465,MESH:D010211,Papilledema,1,0
+466,MESH:D010212,Papilloma,1,0
+467,MESH:D010264,Paraplegia,1,0
+468,MESH:D010538,Peritonitis,1,0
+469,MESH:D010698,Phobic Disorders,1,0
+470,MESH:D010859,Pigmentation Disorders,1,0
+471,MESH:D011128,Polyradiculopathy,1,0
+472,MESH:D011164,Porphyrias,1,0
+473,MESH:D011225,Pre-Eclampsia,1,0
+474,MESH:D011230,Precancerous Conditions,1,0
+475,MESH:D011293,Premenstrual Syndrome,1,0
+476,MESH:D011317,Priapism,1,0
+477,MESH:D011693,Purpura,1,0
+478,MESH:D011695,IgA Vasculitis,1,0
+479,MESH:D011776,Pyuria,1,0
+480,MESH:D011782,Quadriplegia,1,0
+481,MESH:D012010,"Red-Cell Aplasia, Pure",1,0
+482,MESH:D012128,Respiratory Distress Syndrome,1,0
+483,MESH:D012185,Retroperitoneal Fibrosis,1,0
+484,MESH:D012594,"Scleroderma, Localized",1,0
+485,MESH:D012598,Sclerosis,1,0
+486,MESH:D012769,Shock,1,0
+487,MESH:D012770,"Shock, Cardiogenic",1,0
+488,MESH:D012783,Shoulder Dislocation,1,0
+489,MESH:D012872,"Skin Diseases, Vesiculobullous",1,0
+490,MESH:D012883,Skin Ulcer,1,0
+491,MESH:D012892,Sleep Deprivation,1,0
+492,MESH:D013117,Spinal Cord Compression,1,0
+493,MESH:D013119,Spinal Cord Injuries,1,0
+494,MESH:D013276,Stomach Ulcer,1,0
+495,MESH:D013313,"Stress Disorders, Post-Traumatic",1,0
+496,MESH:D013543,Sweat Gland Diseases,1,0
+497,MESH:D013746,Tetany,1,0
+498,MESH:D013959,Thyroid Diseases,1,0
+499,MESH:D014029,Tobacco Use Disorder,1,0
+500,MESH:D014511,Uremia,1,0
+501,MESH:D014517,Ureteral Obstruction,1,0
+502,MESH:D014524,Urethral Obstruction,1,0
+503,MESH:D014564,Urogenital Abnormalities,1,0
+504,MESH:D014689,Venous Insufficiency,1,0
+505,MESH:D015432,"Glomerulonephritis, Membranoproliferative",1,0
+506,MESH:D015619,Respiratory System Abnormalities,1,0
+507,MESH:D016135,Spinal Dysraphism,1,0
+508,MESH:D016464,Lysosomal Storage Diseases,1,0
+509,MESH:D016491,Peripheral Vascular Diseases,1,0
+510,MESH:D016535,Bronchial Hyperreactivity,1,0
+511,MESH:D016750,Stiff-Person Syndrome,1,0
+512,MESH:D017118,"Porphyria, Acute Intermittent",1,0
+513,MESH:D017285,Polymyositis,1,0
+514,MESH:D017544,"Aortic Aneurysm, Abdominal",1,0
+515,MESH:D017674,Hypophosphatemia,1,0
+516,MESH:D017880,"Limb Deformities, Congenital",1,0
+517,MESH:D018242,"Neuroectodermal Tumors, Primitive",1,0
+518,MESH:D018281,Cholangiocarcinoma,1,0
+519,MESH:D018366,"Vasculitis, Leukocytoclastic, Cutaneous",1,0
+520,MESH:D018450,Disease Progression,1,0
+521,MESH:D019226,Oral Ulcer,1,0
+522,MESH:D019310,Pseudolymphoma,1,0
+523,MESH:D019457,Chromosome Breakage,1,0
+524,MESH:D019465,Craniofacial Abnormalities,1,0
+525,MESH:D019636,Neurodegenerative Diseases,1,0
+526,MESH:D019956,Stereotypic Movement Disorder,1,0
+527,MESH:D019958,Attention Deficit and Disruptive Behavior Disorders,1,0
+528,MESH:D019973,Alcohol-Related Disorders,1,0
+529,MESH:D020065,Hepatopulmonary Syndrome,1,0
+530,MESH:D020163,Ornithine Carbamoyltransferase Deficiency Disease,1,0
+531,MESH:D020187,REM Sleep Behavior Disorder,1,0
+532,MESH:D020233,"Gait Disorders, Neurologic",1,0
+533,MESH:D020234,Gait Ataxia,1,0
+534,MESH:D020236,"Amnesia, Transient Global",1,0
+535,MESH:D020335,Paraparesis,1,0
+536,MESH:D020422,Mononeuropathies,1,0
+537,MESH:D020425,Radial Neuropathy,1,0
+538,MESH:D020433,Trigeminal Nerve Diseases,1,0
+539,MESH:D020447,Parasomnias,1,0
+540,MESH:D020520,Brain Infarction,1,0
+541,MESH:D020567,Fetal Weight,1,0
+542,MESH:D020821,Dystonic Disorders,1,0
+543,MESH:D020879,Neuromuscular Manifestations,1,0
+544,MESH:D021081,Chronobiology Disorders,1,0
+545,MESH:D021782,Multicystic Dysplastic Kidney,1,0
+546,MESH:D022124,Hyperammonemia,1,0
+547,MESH:D023341,Chills,1,0
+548,MESH:D034381,Hearing Loss,1,0
+549,MESH:D041781,"Jaundice, Obstructive",1,0
+550,MESH:D042882,Gallstones,1,0
+551,MESH:D044342,Malnutrition,1,0
+552,MESH:D045745,"Scleroderma, Limited",1,0
+553,MESH:D047508,Massive Hepatic Necrosis,1,0
+554,MESH:D048550,Hepatic Insufficiency,1,0
+555,MESH:D048629,"Micronuclei, Chromosome-Defective",1,0
+556,MESH:D049188,Prenatal Injuries,1,0
+557,MESH:D053120,Respiratory Aspiration,1,0
+558,MESH:D053159,Dysuria,1,0
+559,MESH:D054061,Ischemic Contracture,1,0
+560,MESH:D055371,Acute Lung Injury,1,0
+561,MESH:D056586,Acute Chest Syndrome,1,0
+562,MESH:D058625,End Stage Liver Disease,1,0
+563,MESH:D066126,Cardiotoxicity,1,0
