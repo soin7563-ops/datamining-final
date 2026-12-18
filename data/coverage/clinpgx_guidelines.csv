@@ -1,0 +1,72 @@
+﻿compound_id,name_inn,axis,guideline_id,guideline_name,source,retrieved_at
+C086,ACETYLMETHADOL,opioid,0,,,2026-12-18T11:39:49Z
+C135,ALFENTANIL,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:39:50Z
+C201,BUPRENORPHINE,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:39:51Z
+C150,CARFENTANIL,opioid,0,,,2026-12-18T11:39:52Z
+C207,CODEINE,opioid,PA166104996,Annotation of CPIC Clinical Guideline for codeine and CYP2D6,CPIC,2026-12-18T11:39:53Z
+C207,CODEINE,opioid,PA166104970,Annotation of DPWG Clinical Guideline for codeine and CYP2D6,DPWG,2026-12-18T11:39:53Z
+C207,CODEINE,opioid,PA166122666,Annotation of CPNDS Clinical Guideline for codeine and CYP2D6,CPNDS,2026-12-18T11:39:53Z
+C207,CODEINE,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:39:53Z
+C083,DEXTROPROPOXYPHENE,opioid,0,,,2026-12-18T11:39:54Z
+C209,DIHYDROCODEINE,opioid,0,,,2026-12-18T11:39:55Z
+C221,DIHYDROMORPHINE,opioid,0,,,2026-12-18T11:39:55Z
+C094,DIPHENOXYLATE,opioid,0,,,2026-12-18T11:39:56Z
+C218,ETHYLMORPHINE,opioid,0,,,2026-12-18T11:39:57Z
+C027,FENTANYL,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:39:58Z
+C232,HEROIN,opioid,0,,,2026-12-18T11:39:59Z
+C210,HYDROCODONE,opioid,PA166228121,Annotation of CPIC Clinical Guideline for hydrocodone and CYP2D6,CPIC,2026-12-18T11:40:00Z
+C210,HYDROCODONE,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:40:00Z
+C211,HYDROMORPHONE,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:40:01Z
+C084,KETOBEMIDONE,opioid,0,,,2026-12-18T11:40:02Z
+C219,LEVORPHANOL2,opioid,0,,,2026-12-18T11:40:03Z
+C040,METHADONE,opioid,PA166228022,"Annotation of CPIC Clinical Guideline for methadone, oxycodone and COMT, CYP2D6, OPRM1",CPIC,2026-12-18T11:40:04Z
+C040,METHADONE,opioid,PA166345801,Annotation of CPIC Clinical Guideline for methadone and CYP2B6,CPIC,2026-12-18T11:40:04Z
+C214,MORPHINE,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:40:05Z
+C243,NORCODEINE,opioid,0,,,2026-12-18T11:40:06Z
+C233,NORMORPHINE,opioid,0,,,2026-12-18T11:40:07Z
+C212,OXYCODONE,opioid,PA166104973,Annotation of DPWG Clinical Guideline for oxycodone and CYP2D6,DPWG,2026-12-18T11:40:08Z
+C212,OXYCODONE,opioid,PA166228022,"Annotation of CPIC Clinical Guideline for methadone, oxycodone and COMT, CYP2D6, OPRM1",CPIC,2026-12-18T11:40:08Z
+C213,OXYMORPHONE,opioid,0,,,2026-12-18T11:40:09Z
+C191,PENTAZOCINE,opioid,0,,,2026-12-18T11:40:10Z
+C037,PETHIDINE,opioid,0,,,2026-12-18T11:40:11Z
+C074,PIRITRAMIDE,opioid,0,,,2026-12-18T11:40:12Z
+C137,REMIFENTANIL,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:40:12Z
+C132,SUFENTANIL,opioid,PA166227941,"Annotation of CPIC Clinical Guideline for alfentanil, buprenorphine, codeine, fentanyl, hydrocodone, hydromorphone, levomethadone, morphine, naltrexone, remifentanil, sufentanil, tramadol and COMT, OPRM1",CPIC,2026-12-18T11:40:13Z
+C114,TILIDINE,opioid,0,,,2026-12-18T11:40:14Z
+C005,ALPRAZOLAM,sedative,0,,,2026-12-18T11:40:15Z
+C006,AMOBARBITAL,sedative,0,,,2026-12-18T11:40:16Z
+C007,BARBITAL,sedative,0,,,2026-12-18T11:40:17Z
+C008,BROMAZEPAM,sedative,0,,,2026-12-18T11:40:18Z
+C009,BROTIZOLAM,sedative,0,,,2026-12-18T11:40:19Z
+C011,BUTALBITAL,sedative,0,,,2026-12-18T11:40:20Z
+C012,CARISOPRODOL,sedative,0,,,2026-12-18T11:40:21Z
+C013,CHLORDIAZEPOXIDE,sedative,0,,,2026-12-18T11:40:22Z
+C014,CLOBAZAM,sedative,0,,,2026-12-18T11:40:23Z
+C015,CLONAZEPAM,sedative,0,,,2026-12-18T11:40:24Z
+C017,CLOTIAZEPAM,sedative,0,,,2026-12-18T11:40:25Z
+C022,DIAZEPAM,sedative,0,,,2026-12-18T11:40:26Z
+C023,ESTAZOLAM,sedative,0,,,2026-12-18T11:40:27Z
+C206,ETHCHLORVYNOL,sedative,0,,,2026-12-18T11:40:28Z
+C024,ETHINAMATE,sedative,0,,,2026-12-18T11:40:29Z
+C028,FLUDIAZEPAM,sedative,0,,,2026-12-18T11:40:29Z
+C029,FLUNITRAZEPAM,sedative,0,,,2026-12-18T11:40:30Z
+C030,FLURAZEPAM,sedative,0,,,2026-12-18T11:40:31Z
+C031,GLUTETHIMIDE,sedative,0,,,2026-12-18T11:40:32Z
+C118,HALAZEPAM,sedative,0,,,2026-12-18T11:40:33Z
+C123,KETAZOLAM,sedative,0,,,2026-12-18T11:40:34Z
+C034,LORAZEPAM,sedative,0,,,2026-12-18T11:40:35Z
+C038,MEPROBAMATE,sedative,0,,,2026-12-18T11:40:36Z
+C069,METHYLPHENOBARBITAL,sedative,0,,,2026-12-18T11:40:37Z
+C042,METHYPRYLON,sedative,0,,,2026-12-18T11:40:38Z
+C043,MIDAZOLAM,sedative,0,,,2026-12-18T11:40:39Z
+C045,NITRAZEPAM,sedative,0,,,2026-12-18T11:40:40Z
+C019,NORDAZEPAM,sedative,0,,,2026-12-18T11:40:41Z
+C046,OXAZEPAM,sedative,0,,,2026-12-18T11:40:42Z
+C051,PHENOBARBITAL,sedative,0,,,2026-12-18T11:40:43Z
+C053,PRAZEPAM,sedative,0,,,2026-12-18T11:40:43Z
+C010,SECBUTABARBITAL,sedative,0,,,2026-12-18T11:40:44Z
+C055,SECOBARBITAL,sedative,0,,,2026-12-18T11:40:45Z
+C056,TEMAZEPAM,sedative,0,,,2026-12-18T11:40:46Z
+C057,TRIAZOLAM,sedative,0,,,2026-12-18T11:40:47Z
+C058,ZOLPIDEM,sedative,0,,,2026-12-18T11:40:48Z
+C130,"phenazepam, fenazepam",sedative,0,,,2026-12-18T11:40:49Z

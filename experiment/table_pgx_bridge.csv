@@ -1,0 +1,74 @@
+﻿gene_symbol,clinpgx_gene_id,ncbi_gene_id,ctd_xref_in_clinpgx,xref_self_consistent,found_in_our_ctd,symbol_matches_ctd,is_cpic_gene,gene_name
+ABCB1,PA267,5243,5243,1,1,1,0,ATP binding cassette subfamily B member 1
+ABCC3,PA376,8714,8714,1,1,1,0,ATP binding cassette subfamily C member 3
+ADAMTSL2,PA134920655,9719,9719,1,1,1,0,ADAMTS like 2
+ADRB2,PA39,154,154,1,0,0,0,adrenoceptor beta 2
+ALDH2,PA24696,217,217,1,1,1,0,aldehyde dehydrogenase 2 family member
+ALDH5A1,PA24702,7915,7915,1,1,1,0,aldehyde dehydrogenase 5 family member A1
+ANKK1,PA134872551,255239,0,0,0,0,0,ankyrin repeat and kinase domain containing 1
+ANKS1B,PA128394692,56899,0,0,1,1,0,ankyrin repeat and sterile alpha motif domain containing 1B
+ARRB2,PA60,409,409,1,1,1,0,arrestin beta 2
+ASTN2,PA25076,23245,23245,1,1,1,0,astrotactin 2
+ATF2,PA25084,1386,1386,1,1,1,0,activating transcription factor 2
+BDNF,PA31891,627,627,1,1,1,0,brain derived neurotrophic factor
+BDNF-AS,PA134953249,497258,0,0,0,0,0,BDNF antisense RNA
+CACNA1E,PA26009,777,0,0,1,1,0,calcium voltage-gated channel subunit alpha1 E
+CALCA,PA26029,796,796,1,1,1,0,calcitonin related polypeptide alpha
+CCL11,PA35543,6356,6356,1,1,1,0,C-C motif chemokine ligand 11
+CDH2,PA26293,1000,1000,1,1,1,0,cadherin 2
+CES1,PA107,1066,1066,1,1,1,0,carboxylesterase 1
+CNR1,PA26681,1268,1268,1,1,1,0,cannabinoid receptor 1
+COMT,PA117,1312,1312,1,1,1,0,catechol-O-methyltransferase
+CSNK1E,PA26953,1454,1454,1,1,1,0,casein kinase 1 epsilon
+CYP1A1,PA27092,1543,1543,1,1,1,0,cytochrome P450 family 1 subfamily A member 1
+CYP2A7P1,PA27103,1550,0,0,0,0,0,"cytochrome P450, family 2, subfamily A, polypeptide 7 pseudogene 1"
+CYP2B6,PA123,1555,1555,1,1,1,1,cytochrome P450 family 2 subfamily B member 6
+CYP2C19,PA124,1557,1557,1,1,1,1,cytochrome P450 family 2 subfamily C member 19
+CYP2C9,PA126,1559,1559,1,1,1,1,cytochrome P450 family 2 subfamily C member 9
+CYP2D6,PA128,1565,1565,1,1,1,1,cytochrome P450 family 2 subfamily D member 6
+CYP3A4,PA130,1576,1576,1,1,1,0,cytochrome P450 family 3 subfamily A member 4
+CYP3A5,PA131,1577,1577,1,1,1,1,cytochrome P450 family 3 subfamily A member 5
+DAO,PA27139,1610,1610,1,1,1,0,D-amino acid oxidase
+DBH,PA136,1621,1621,1,1,1,0,dopamine beta-hydroxylase
+DRD1,PA147,1812,1812,1,1,1,0,dopamine receptor D1
+DRD2,PA27478,1813,1813,1,1,1,0,dopamine receptor D2
+FAAH,PA27955,2166,2166,1,1,1,0,fatty acid amide hydrolase
+FIP1L1,PA134875694,81608,81608,1,1,1,0,factor interacting with PAPOLA and CPSF1
+GAD1,PA28507,2571,2571,1,1,1,0,glutamate decarboxylase 1
+GAL,PA28529,51083,51083,1,1,1,0,galanin and GMAP prepropeptide
+GNB3,PA176,2784,2784,1,1,1,0,G protein subunit beta 3
+GRM3,PA28992,2913,2913,1,1,1,0,glutamate metabotropic receptor 3
+HLA-B,PA35056,3106,3106,1,0,0,1,"major histocompatibility complex, class I, B"
+HTR3B,PA29556,9177,9177,1,0,0,0,5-hydroxytryptamine receptor 3B
+IL1B,PA29808,3553,3553,1,1,1,0,interleukin 1 beta
+KCNJ6,PA30049,3763,3763,1,1,1,0,potassium inwardly rectifying channel subfamily J member 6
+MTHFR,PA245,4524,4524,1,0,0,0,methylenetetrahydrofolate reductase
+MYD88,PA31361,4615,4615,1,1,1,0,MYD88 innate immune signal transduction adaptor
+NECTIN4,PA134991624,81607,0,0,1,1,0,nectin cell adhesion molecule 4
+NFKBIA,PA31601,4792,4792,1,1,1,0,NFKB inhibitor alpha
+NGF,PA162397475,4803,0,0,1,1,0,nerve growth factor
+NTRK2,PA31818,4915,4915,1,1,1,0,neurotrophic receptor tyrosine kinase 2
+OPRD1,PA31942,4985,4985,1,1,1,0,opioid receptor delta 1
+OPRK1,PA31943,4986,4986,1,1,1,0,opioid receptor kappa 1
+OPRL1,PA31944,4987,4987,1,1,1,0,opioid related nociceptin receptor 1
+OPRM1,PA31945,4988,4988,1,1,1,0,opioid receptor mu 1
+P2RX7,PA32866,5027,5027,1,1,1,0,purinergic receptor P2X 7
+PNOC,PA33485,5368,5368,1,1,1,0,prepronociceptin
+POR,PA33532,5447,5447,1,1,1,0,cytochrome p450 oxidoreductase
+RHBDF2,PA134980674,79651,79651,1,1,1,0,rhomboid 5 homolog 2
+SCN1A,PA301,6323,6323,1,1,1,0,sodium voltage-gated channel alpha subunit 1
+SCN2A,PA35004,6326,6326,1,1,1,0,sodium voltage-gated channel alpha subunit 2
+SEPTIN3,PA24355,55964,55964,1,1,1,0,septin 3
+SERINC5,PA38698,256987,256987,1,1,1,0,serine incorporator 5
+SLC6A4,PA312,6532,6532,1,1,1,0,solute carrier family 6 member 4
+SOD2,PA36017,6648,6648,1,1,1,0,superoxide dismutase 2
+SULT1A3,PA344,6818,6818,1,1,1,0,sulfotransferase family 1A member 3
+SULT1A4,PA142670856,445329,445329,1,0,0,0,sulfotransferase family 1A member 4
+TAOK3,PA134975064,51347,51347,1,1,1,0,TAO kinase 3
+TLR2,PA36550,7097,7097,1,1,1,0,toll like receptor 2
+TPH2,PA128747823,121278,121278,1,1,1,0,tryptophan hydroxylase 2
+TXNRD2,PA38302,10587,10587,1,1,1,0,thioredoxin reductase 2
+UGT2B15,PA37188,7366,7366,1,1,1,0,UDP glucuronosyltransferase family 2 member B15
+UGT2B7,PA361,7364,7364,1,1,1,0,UDP glucuronosyltransferase family 2 member B7
+VDR,PA37301,7421,7421,1,1,1,0,vitamin D receptor
+WBP2NL,PA145147710,164684,0,0,0,0,0,WBP2 N-terminal like

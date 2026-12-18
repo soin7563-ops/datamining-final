@@ -17,9 +17,18 @@ INCB 통제 물질을 대상으로, 여러 공개 데이터베이스의 기록�
 | 2 | CTD 일괄 리포트 내려받기 (218 MB) | 완료 |
 | 3 | 물질명 해결 (PubChem Title) | 완료 |
 | 4 | CTD 매핑 + **역검증** (223종 채택, 97종 제외) | 완료 |
-| 5 | API 기반 DB 7종 전수 스크린 (320종) | 진행 중 |
-| 6 | 커버리지 교차표 + 그림 | 대기 |
-| 7 | 연구 대상 선정 → 근거표 → 네트워크 → 보고서 | 대기 |
+| 5 | API 기반 DB 8종 전수 스크린 (320종, 2,670회 조회) | 완료 |
+| 6 | 커버리지 교차표 + 그림 4장 | 완료 |
+| 7 | **격자 전수 계산** — 오피오이드 73 × 진정제 61 = 4,453쌍 | 완료 |
+| 8 | 가산점 — 정신질환(MeSH F03) · 개인별 부작용 차이(ClinPGx) | 완료 |
+| 9 | 최종 근거표 → `skill/` → Solar Pro 4 보고서 | 진행 |
+
+**지금까지 나온 중심 결과.** 공통 노드가 1개라도 있는 쌍은 유전자 층에서 160쌍(3.6%),
+질환 층에서 587쌍(13.2%)이다. 그리고 공통 유전자는 거의 전부 **약동학**이다
+(CYP3A4 128쌍 / 약력학은 KCNH2 4쌍뿐). 오피오이드는 OPRM1, 벤조디아제핀은 GABRA1 에
+작용하므로, 서로 다른 수용체를 거쳐 같은 결과로 수렴하는 조합은 **유전자 층에 공통
+노드를 남길 수 없다.** 근거망은 약동학적 경쟁을 유전자 층에서, 약력학적 수렴을
+결과 층에서만 포착한다.
 
 ---
 
@@ -33,16 +42,29 @@ data/                         관찰한 것 (DB에 기록되어 있는 값)
   incb_compounds.csv          고유 화합물 320종 (마스터)
   coverage/
     fetch_ctd.py              CTD 일괄 리포트 내려받기
+    fetch_ctd_vocab.py        CTD 질환 어휘집 → MeSH 트리 번호
+    fetch_clinpgx.py          ClinPGx 변이 수준 약물유전체 자료
     resolve_names.py          CID -> PubChem 표준 이름
     extract_ctd.py            CTD에서 우리 물질 해당 행만 추출
     verify_ctd_map.py         매핑 역검증 (약어 충돌 제거)
-    screen_apis.py            API 기반 DB 7종 전수 조회
+    screen_apis.py            API 기반 DB 8종 전수 조회
+    retry_unichem.py          UniChem FAIL 재시도
+    retry_kegg.py             KEGG COMPOUND·DRUG 재조회 (--merge-only 가능)
     query_log.tsv             API 호출 1건 = 1행 (시각·URL·상태)
+    ctd_disease_tree.csv      질환 ID → MeSH 트리 (F03 정신 / C10 신경계)
+    clinpgx_*.csv             변이 주석 · 유전자 대조표 · 임상 지침
     ctd_chemical_map_verified.csv   매핑 판정 근거
 experiment/                   계산한 것 (DB에 적혀 있지 않은 값)
+  selection_criteria.md       **사전 선언문** — 규칙을 결과보다 먼저 고정한 기록
+  grid_axes.csv               격자 축 명단 (물질 1종 = 1행, 제외 사유 포함)
   conn_test.py                DB 접속 점검
   build_coverage_table.py     교차표와 그림 생성
-  attempt_log.md              시도·실수·배운 점·개선 기록
+  build_grid.py               격자 4,453쌍 두 층위 계산
+  build_controls.py           사전 고정 대조군 계산
+  build_grid_figures.py       격자 결과 그림 4장
+  build_psychiatric.py        가산점 ① 정신질환 (MeSH F03)
+  build_pharmacogenomics.py   가산점 ② 개인별 부작용 차이 (ClinPGx)
+  attempt_log.md              시도·실수·배운 점·개선 기록 (43항목)
 .cache/ctd/                   CTD 원본 (저장소에 넣지 않음, MANIFEST.tsv에 해시)
 ```
 
@@ -63,12 +85,35 @@ python data/coverage/resolve_names.py          # 3  약 10초
 python data/coverage/extract_ctd.py            # 4a 약 3분 (매핑 생성)
 python data/coverage/verify_ctd_map.py         # 4b 약 2분 (역검증)
 python data/coverage/extract_ctd.py            # 4c 약 3분 (검증분만 재추출)
-python data/coverage/screen_apis.py            # 5  약 60분 (중단해도 이어서 진행)
+python data/coverage/screen_apis.py            # 5a 약 105분 (중단해도 이어서 진행)
+python data/coverage/retry_unichem.py          # 5b 약 1분  (FAIL 재시도)
+python data/coverage/retry_kegg.py             # 5c 약 22분 (COMPOUND·DRUG 재조회)
+python data/coverage/fetch_ctd_vocab.py        # 5d 약 10초 (MeSH 트리 번호)
+python data/coverage/fetch_clinpgx.py          # 5e 약 3분  (변이 수준 약물유전체)
 python experiment/build_coverage_table.py      # 6  약 10초
+python experiment/build_grid.py                # 7a 약 30초
+python experiment/build_controls.py            # 7b 약 20초
+python experiment/build_grid_figures.py        # 7c 약 30초
+python experiment/build_psychiatric.py         # 8a 약 20초
+python experiment/build_pharmacogenomics.py    # 8b 약 20초
 ```
 
 4a→4b→4c 순서를 지켜야 한다. 역검증 없이 추출하면 약어 충돌로 거짓 연결
 약 17,500행이 섞인다 (`experiment/attempt_log.md` 11번).
+7a 는 `experiment/grid_axes.csv` 를 읽으므로 7b·7c 보다 먼저 돌려야 한다.
+
+### 규칙을 결과보다 먼저 고정했다는 증거
+
+`experiment/selection_criteria.md` 는 분석 규칙을 **결과가 나오기 전에** 적은
+문서다. 고칠 때마다 무엇을 왜 바꿨는지, 그리고 그 시점에 무엇을 이미 알고
+있었는지까지 적어 두었다. git 이력으로 순서를 확인할 수 있다.
+
+| 커밋 | 내용 |
+|---|---|
+| `32217bd` | 커버리지 교차표를 열기 전에 선정 기준 작성 |
+| `adf6e01` | 격자를 계산하기 전에 최종 조합 선정 규칙(C1–C4) 고정 |
+| `4824186` | 격자를 계산하기 전에 축 명단 확정 |
+| `3966f89` | 그 다음에 계산 |
 
 ---
 
@@ -105,7 +150,23 @@ python experiment/build_coverage_table.py      # 6  약 10초
 - **보수적으로 제외한 탓에 잃은 것도 있다.** 예: `STP, DOM`은 CTD 쪽 항목이
   맞는데도 역조회가 실패해 제외됐다.
 - `iLINCS`·`ClinicalTrials.gov`·`ClinPGx`·`KEGG`는 이름으로만 조회된다.
-  이름 불일치로 인한 거짓 0이 남아 있을 수 있다.
+  이름 불일치로 인한 거짓 0이 남아 있을 수 있다. 양성 대조 6종·음성 대조 2종으로
+  점검했고(`attempt_log.md` 35번), iLINCS 의 낮은 수록률 22/320은 결함이 아니라
+  실제 커버리지임을 확인했다.
+- **"식별자로 잇는다"가 항상 더 낫지는 않다.** iLINCS 는 `cid` 필드가 전 종목 비어
+  있고 `pubChemID` 도 일부만 차 있어, 디아제팜이 이름으로는 23건인데 `pubChemID`
+  로는 11건이다. 원칙은 **DB 가 식별자를 실제로 채워 두었을 때** 성립한다.
+- **CTD 행의 23.1%는 중첩 문장이다.** `[...]` 로 제3의 물질 작용을 감싼 행에서는
+  주어가 우리 물질이 아닐 수 있다(측정용 기질, 운반되는 객체). 관계 자체는
+  유효하므로 노드 판정은 유지하되, 근거표에는 원문을 그대로 싣는다.
+- **노드 수는 근거량이 아니다.** 페노바르비탈의 사람 유전자 1,225개 중 968개(79%)가
+  논문 한 편(PMID 19159669, 마이크로어레이)에서 나온다. 집중도 컬럼
+  (`gene_conc` / `disease_conc`)으로 이 구조를 드러냈다.
+- **허브 제거는 임상적으로 중요한 노드를 함께 지운다.** 호흡억제·혼수·무호흡·
+  저산소증이 모두 허브 상위 24개에 든다. 제거 전후를 둘 다 보고한다.
+- **격자 축 분류는 사람이 손으로 한 판단이다.** `grid_axes.csv` 에 물질별로
+  근거를 적었고 경계 사례 5종은 제외 사유와 함께 남겼지만, 약리 계열 분류 자체에는
+  이견의 여지가 있다.
 
 ---
 
