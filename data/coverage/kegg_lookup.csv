@@ -1,0 +1,321 @@
+﻿compound_id,name_inn,name_cand1,name_cand2,kegg_cpd_id,kegg_cpd_flag,kegg_cpd_name,kegg_drug_id,kegg_drug_flag,kegg_drug_name,retrieved_at
+C059,(+)-LYSERGIDE,-lysergide,(+)-lysergic acid diethylamide,FAIL,request_failed,,FAIL,request_failed,,2026-12-18T05:48:25Z
+C241,2-METHYL-AP-237,2-methyl-ap-237,methyl-ap-237,C22830,exact,methyl-ap-237,0,no_hit,,2026-12-18T05:48:29Z
+C260,2-fluorodeschloroketamine 6,2-fluorodeschloroketamine,2-fluorodeschloroketamine,C22999,exact,2-fluorodeschloroketamine,0,no_hit,,2026-12-18T05:48:31Z
+C244,25B-NBOMe,25b-nbome,cimbi-36,C22773,exact,25b-nbome,0,no_hit,,2026-12-18T05:48:35Z
+C271,25C-NBOMe,25c-nbome,"2-(4-chloro-2,5-dimethoxyphenyl)-n-((2-methoxyphenyl)methyl)ethanamine",C22720,exact,25c-nbome,0,request_failed,,2026-12-18T05:48:47Z
+C246,25I-NBOMe,25i-nbome,25i-nbome,C22774,exact,25i-nbome,0,no_hit,,2026-12-18T05:48:49Z
+C180,2C-B,2c-b,"4-bromo-2,5-dimethoxyphenethylamine",C22775,exact,2c-b,0,no_hit,,2026-12-18T05:48:52Z
+C148,3-METHYLFENTANYL,3-methylfentanyl,3-methylfentanyl,C22793,exact,3-methylfentanyl,0,no_hit,,2026-12-18T05:48:54Z
+C155,3-METHYLTHIOFENTANYL,3-methylthiofentanyl,3-methylthiofentanyl,C22790,exact,3-methylthiofentanyl,0,no_hit,,2026-12-18T05:48:56Z
+C288,3-MMC,3-mmc,3-methylmethcathinone,C22828,exact,3-methylmethcathinone,0,no_hit,,2026-12-18T05:49:00Z
+C254,3-Methoxy phencyclidine,3-methoxy phencyclidine,1-(1-(3-methoxyphenyl)cyclohexyl)piperidine,0,fuzzy_only(1),,0,no_hit,,2026-12-18T05:49:05Z
+C272,3-chloromethcathinone (3-CMC),3-chloromethcathinone,1-(3-chlorophenyl)-2-(methylamino)-1-propanone,C23211,exact,3-chloromethcathinone,0,request_failed,,2026-12-18T05:49:17Z
+C290,4-CMC (4-chloromethcathinone),4-cmc,clephedrone,C22721,exact,4-cmc,0,no_hit,,2026-12-18T05:49:20Z
+C292,"4-FLUOROISOBUTYRFENTANYL (4-FIBF, pFIBF)",4-fluoroisobutyrfentanyl,4-fluoroisobutyryl fentanyl,C22768,exact,4-fluoroisobutyryl fentanyl,0,no_hit,,2026-12-18T05:49:24Z
+C186,4-MTA,4-mta,4-methylthioamphetamine,C22804,exact,4-mta,0,no_hit,,2026-12-18T05:49:27Z
+C078,"4-fluoroamphetamine, 4-FA",4-fluoroamphetamine,(+-)-p-fluoroamphetamine,C22767,exact,4-fluoroamphetamine,0,request_failed,,2026-12-18T05:49:39Z
+C177,4-methylaminorex,4-methylaminorex,"4,5-dihydro-4-methyl-5-phenyl-2-oxazolamine",C22731,exact,4-methylaminorex,0,no_hit,,2026-12-18T05:49:42Z
+C274,"4-methylethcathinone, 4-MEC",4-methylethcathinone,4-methylethcathinone,C22707,exact,4-methylethcathinone,0,no_hit,,2026-12-18T05:49:44Z
+C306,4F-MDMB-BINACA,4f-mdmb-binaca,4f-mdmb-binaca,C22799,exact,4f-mdmb-binaca,0,no_hit,,2026-12-18T05:49:46Z
+C298,"5F-ADB, 5F-MDMB-PINACA",5f-adb,5f-adb,0,no_hit,,0,no_hit,,2026-12-18T05:49:48Z
+C295,"5F-AMB, 5F-AMB-PINACA",5f-amb,methyl (1-(5-fluoropentyl)-1h-indazole-3-carbonyl)valinate,C22802,exact,5f-amb,0,request_failed,,2026-12-18T05:50:01Z
+C287,"5F-APINACA, 5F-AKB-48",5f-apinaca,5-fluoro-apinaca,C22695,exact,5f-apinaca,0,no_hit,,2026-12-18T05:50:04Z
+C299,5F-MDMB-PICA,5f-mdmb-pica,"l-valine, n-((1-(5-fluoropentyl)-1h-indol-3-yl)carbonyl)-3-methyl-, methyl ester",C22803,exact,5f-mdmb-pica,0,request_failed,,2026-12-18T05:50:16Z
+C289,5F-PB-22,5f-pb-22,5-fluoro-pb-22,C22718,exact,5f-pb-22,0,no_hit,,2026-12-18T05:50:19Z
+C266,AB-CHMINACA,ab-chminaca,ab-chminaca,C22702,exact,ab-chminaca,0,no_hit,,2026-12-18T05:50:21Z
+C282,AB-FUBINACA,ab-fubinaca,n-((1s)-1-(aminocarbonyl)-2-methylpropyl)-1-((4-fluorophenyl)methyl)-1h-indazole-3-carboxamide,C22703,exact,ab-fubinaca,0,request_failed,,2026-12-18T05:50:34Z
+C286,AB-PINACA,ab-pinaca,ab-pinaca,C22704,exact,ab-pinaca,0,no_hit,,2026-12-18T05:50:36Z
+C261,ACETORPHINE,acetorphine,acetorphine,0,no_hit,,D12700,exact,acetorphine,2026-12-18T05:50:38Z
+C157,ACETYL-ALPHA-METHYLFENTANYL,acetyl-alpha-methylfentanyl,n-(1-(1-methyl-2-phenylethyl)-4-piperidinyl)-n-phenylacetamide,C22791,exact,acetyl-alpha-methylfentanyl,0,request_failed,,2026-12-18T05:50:49Z
+C238,ACETYLDIHYDROCODEINE,acetyldihydrocodeine,acetyldihydrocodeine,0,no_hit,,0,fuzzy_only(1),,2026-12-18T05:50:52Z
+C197,ACETYLFENTANYL,acetylfentanyl,acetylfentanyl,C22756,exact,acetylfentanyl,0,no_hit,,2026-12-18T05:50:54Z
+C086,ACETYLMETHADOL,acetylmethadol,methadyl acetate,0,fuzzy_only(1),,D04973,exact,acetylmethadol,2026-12-18T05:50:57Z
+C247,ACRYLOYLFENTANYL (ACRYLFENTANYL),acryloylfentanyl,n-phenyl-n-(1-(2-phenylethyl)-4-piperidinyl)-2-propenamide,C22755,exact,acryloylfentanyl,0,request_failed,,2026-12-18T05:51:09Z
+C312,ADB-BUTINACA,adb-butinaca,adb-butinaca,C22818,exact,adb-butinaca,0,no_hit,,2026-12-18T05:51:11Z
+C284,"ADB-CHMINACA, MAB-CHMINACA",adb-chminaca,adb-chminaca,C22698,exact,adb-chminaca,0,no_hit,,2026-12-18T05:51:13Z
+C285,ADB-FUBINACA,adb-fubinaca,"n-(1-(aminocarbonyl)-2,2-dimethylpropyl)-1-((4-fluorophenyl)methyl)-1h-indazole-3-carboxamide",C22699,exact,adb-fubinaca,0,request_failed,,2026-12-18T05:51:24Z
+C187,AH-7921,ah-7921,"3,4-dichloro-n-((1-(dimethylamino)cyclohexyl)methyl)benzamide",C22729,exact,ah-7921,0,no_hit,,2026-12-18T05:51:27Z
+C135,ALFENTANIL,alfentanil,alfentanil,C08005,exact,alfentanil,D07122,exact,alfentanil,2026-12-18T05:51:29Z
+C062,ALLOBARBITAL,allobarbital,allobarbital,0,no_hit,,D02817,exact,allobarbital,2026-12-18T05:51:32Z
+C122,ALLYLPRODINE,allylprodine,allylprodine,0,no_hit,,D12662,exact,allylprodine,2026-12-18T05:51:34Z
+C154,ALPHA-METHYLFENTANYL,alpha-methylfentanyl,alpha-methylfentanyl,C22792,exact,alpha-methylfentanyl,0,no_hit,,2026-12-18T05:51:36Z
+C158,ALPHA-METHYLTHIOFENTANYL,alpha-methylthiofentanyl,alpha-methylthiofentanyl,C22789,exact,alpha-methylthiofentanyl,0,no_hit,,2026-12-18T05:51:38Z
+C107,ALPHACETYLMETHADOL,alphacetylmethadol,alphacetylmethadol,0,no_hit,,D12660,exact,alphacetylmethadol,2026-12-18T05:51:40Z
+C140,ALPHAMEPRODINE,alphameprodine,alphameprodine,0,no_hit,,D12666,exact,alphameprodine,2026-12-18T05:51:42Z
+C166,ALPHAMETHADOL,alphamethadol,alphamethadol,0,no_hit,,D12674,exact,alphamethadol,2026-12-18T05:51:44Z
+C185,ALPHAPRODINE,alphaprodine,alphaprodine,0,no_hit,,D12678,exact,alphaprodine,2026-12-18T05:51:47Z
+C005,ALPRAZOLAM,alprazolam,alprazolam,C06817,exact,alprazolam,D00225,exact,alprazolam,2026-12-18T05:51:49Z
+C276,"AM-2201, JWH-2201",am-2201,am 2201,0,fuzzy_only(2),,0,fuzzy_only(1),,2026-12-18T05:51:53Z
+C175,AMFEPRAMONE,amfepramone,diethylpropion hydrochloride,C06954,exact,amfepramone,D07444,exact,amfepramone,2026-12-18T05:51:55Z
+C020,AMFETAMINE,amfetamine,amphetamine,C07514,exact,amphetamine,D07445,exact,amfetamine,2026-12-18T05:51:58Z
+C125,AMINEPTINE,amineptine,amineptine,0,no_hit,,D07335,exact,amineptine,2026-12-18T05:52:00Z
+C101,AMINOREX,aminorex,aminorex,0,fuzzy_only(2),,D02909,exact,aminorex,2026-12-18T05:52:02Z
+C006,AMOBARBITAL,amobarbital,amobarbital,C07536,exact,amobarbital,D00555,exact,amobarbital,2026-12-18T05:52:04Z
+C073,ANILERIDINE,anileridine,anileridine,0,no_hit,,D02941,exact,anileridine,2026-12-18T05:52:07Z
+C007,BARBITAL,barbital,barbital,0,fuzzy_only(12),,D01740,exact,barbital,2026-12-18T05:52:09Z
+C164,BENZETHIDINE,benzethidine,benzethidine,0,no_hit,,D12685,exact,benzethidine,2026-12-18T05:52:11Z
+C215,BENZFETAMINE,benzfetamine,benzphetamine,C07538,exact,benzfetamine,D07514,exact,benzfetamine,2026-12-18T05:52:13Z
+C229,BENZYLMORPHINE,benzylmorphine,benzylmorphine,C23198,exact,benzylmorphine,0,no_hit,,2026-12-18T05:52:15Z
+C153,BETA-HYDROXY-3-METHYLFENTANYL,beta-hydroxy-3-methylfentanyl,ohmefentanyl,C22750,exact,beta-hydroxy-3-methylfentanyl,0,no_hit,,2026-12-18T05:52:19Z
+C152,BETA-HYDROXYFENTANYL,beta-hydroxyfentanyl,beta-hydroxyfentanyl,C22749,exact,beta-hydroxyfentanyl,0,no_hit,,2026-12-18T05:52:21Z
+C167,BETACETYLMETHADOL,betacetylmethadol,betacetylmethadol,0,no_hit,,D12661,exact,betacetylmethadol,2026-12-18T05:52:23Z
+C255,BETAMEPRODINE,betameprodine,betameprodine,0,no_hit,,D12667,exact,betameprodine,2026-12-18T05:52:25Z
+C245,BETAMETHADOL,betamethadol,betamethadol,0,no_hit,,D12675,exact,betamethadol,2026-12-18T05:52:27Z
+C208,BETAPRODINE,betaprodine,betaprodine,0,no_hit,,D12679,exact,betaprodine,2026-12-18T05:52:30Z
+C146,BEZITRAMIDE,bezitramide,bezitramide,0,no_hit,,D07289,exact,bezitramide,2026-12-18T05:52:32Z
+C149,BROLAMFETAMINE,brolamfetamine,"2,5-dimethoxy-4-bromoamphetamine",0,no_hit,,D12707,exact,brolamfetamine,2026-12-18T05:52:35Z
+C008,BROMAZEPAM,bromazepam,bromazepam,0,no_hit,,D01245,exact,bromazepam,2026-12-18T05:52:37Z
+C308,BRORPHINE,brorphine,brorphine,C22777,exact,brorphine,0,no_hit,,2026-12-18T05:52:39Z
+C009,BROTIZOLAM,brotizolam,brotizolam,0,no_hit,,D01744,exact,brotizolam,2026-12-18T05:52:41Z
+C201,BUPRENORPHINE,buprenorphine,buprenorphine,C08007,exact,buprenorphine,D07132,exact,buprenorphine,2026-12-18T05:52:44Z
+C011,BUTALBITAL,butalbital,butalbital,0,no_hit,,D03182,exact,butalbital,2026-12-18T05:52:46Z
+C313,BUTONITAZENE,butonitazene,butonitazene,C23214,exact,butonitazene,0,no_hit,,2026-12-18T05:52:48Z
+C200,BUTYRFENTANYL,butyrfentanyl,n-phenyl-n-(1-(2-phenylethyl)-4-piperidinyl)butanamide,0,request_failed,,0,request_failed,,2026-12-18T05:53:10Z
+C129,CAMAZEPAM,camazepam,camazepam,0,no_hit,,D07315,exact,camazepam,2026-12-18T05:53:12Z
+C150,CARFENTANIL,carfentanil,carfentanil,0,no_hit,,D07620,exact,carfentanil,2026-12-18T05:53:14Z
+C012,CARISOPRODOL,carisoprodol,carisoprodol,C07927,exact,carisoprodol,D00768,exact,carisoprodol,2026-12-18T05:53:17Z
+C192,CATHINE,cathine,cathine,C08300,exact,cathine,D07627,exact,cathine,2026-12-18T05:53:19Z
+C151,CATHINONE,cathinone,cathinone,C08301,exact,cathinone,0,no_hit,,2026-12-18T05:53:21Z
+C013,CHLORDIAZEPOXIDE,chlordiazepoxide,"7-chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4h-1,4-benzodiazepin-4-ol",0,request_failed,,D00267,exact,chlordiazepoxide,2026-12-18T05:53:33Z
+C014,CLOBAZAM,clobazam,clobazam,0,no_hit,,D01253,exact,clobazam,2026-12-18T05:53:35Z
+C015,CLONAZEPAM,clonazepam,clonazepam,0,no_hit,,D00280,exact,clonazepam,2026-12-18T05:53:37Z
+C165,CLONITAZENE,clonitazene,clonitazene,0,no_hit,,D12668,exact,clonitazene,2026-12-18T05:53:39Z
+C016,CLORAZEPATE,clorazepate,clorazepate,C06921,exact,clorazepate,0,fuzzy_only(2),,2026-12-18T05:53:42Z
+C017,CLOTIAZEPAM,clotiazepam,clotiazepam,0,no_hit,,D01328,exact,clotiazepam,2026-12-18T05:53:44Z
+C018,CLOXAZOLAM,cloxazolam,cloxazolam,0,no_hit,,D01268,exact,cloxazolam,2026-12-18T05:53:46Z
+C195,COCAINE,cocaine,cocaine,C01416,exact,cocaine,D00110,exact,cocaine,2026-12-18T05:53:48Z
+C207,CODEINE,codeine,codeine,C06174,exact,codeine,D00195,exact,codeine,2026-12-18T05:53:50Z
+C278,CODOXIME,codoxime,"((((5alpha)-4,5-epoxy-3-methoxy-17-methylmorphinan-6-ylidene)amino)oxy)acetic acid",0,request_failed,,D03581,exact,codoxime,2026-12-18T05:54:02Z
+C251,CROTONYLFENTANYL,crotonylfentanyl,crotonyl fentanyl,C22759,exact,crotonylfentanyl,0,no_hit,,2026-12-18T05:54:05Z
+C294,CUMYL-4CN-BINACA,cumyl-4cn-binaca,1-(4-cyanobutyl)-n-(2-phenylpropan-2-yl)-1h-indazole-3-carboxamide,C22722,exact,cumyl-4cn-binaca,0,request_failed,,2026-12-18T05:54:18Z
+C301,CUMYL-PEGACLONE,cumyl-pegaclone,cumyl-pegaclone,C22782,exact,cumyl-pegaclone,0,no_hit,,2026-12-18T05:54:20Z
+C061,CYCLOBARBITAL,cyclobarbital,cyclobarbital,0,no_hit,,D07323,exact,cyclobarbital,2026-12-18T05:54:22Z
+C303,CYCLOPROPYLFENTANYL,cyclopropylfentanyl,cyclopropylfentanyl,C22757,exact,cyclopropylfentanyl,0,no_hit,,2026-12-18T05:54:25Z
+C103,DELORAZEPAM,delorazepam,delorazepam,0,no_hit,,D07784,exact,delorazepam,2026-12-18T05:54:27Z
+C223,DESOMORPHINE,desomorphine,desomorphine,0,no_hit,,D12670,exact,desomorphine,2026-12-18T05:54:29Z
+C064,DET,det,"n,n-diethyltryptamine",C22726,exact,det,0,fuzzy_only(39),,2026-12-18T05:54:32Z
+C060,DEXAMFETAMINE,dexamfetamine,dextroamphetamine,C07884,exact,dexamfetamine,D03740,exact,dexamfetamine,2026-12-18T05:54:35Z
+C178,DEXTROMORAMIDE,dextromoramide,dextromoramide,0,no_hit,,D07287,exact,dextromoramide,2026-12-18T05:54:37Z
+C083,DEXTROPROPOXYPHENE,dextropropoxyphene,propoxyphene,C07406,exact,propoxyphene,D07809,exact,dextropropoxyphene,2026-12-18T05:54:40Z
+C159,DIAMPROMIDE,diampromide,diampromide,0,no_hit,,D12694,exact,diampromide,2026-12-18T05:54:42Z
+C022,DIAZEPAM,diazepam,diazepam,C06948,exact,diazepam,D00293,exact,diazepam,2026-12-18T05:54:45Z
+C068,DIETHYLTHIAMBUTENE,diethylthiambutene,diethylthiambutene,0,no_hit,,D12664,exact,diethylthiambutene,2026-12-18T05:54:47Z
+C124,DIFENOXIN,difenoxin,difenoxin,C07871,exact,difenoxin,D03809,exact,difenoxin,2026-12-18T05:54:49Z
+C209,DIHYDROCODEINE,dihydrocodeine,dihydrocodeine,0,no_hit,,D07831,exact,dihydrocodeine,2026-12-18T05:54:51Z
+C184,DIHYDROETORPHINE,dihydroetorphine,dihydroetorphine,C22732,exact,dihydroetorphine,0,no_hit,,2026-12-18T05:54:53Z
+C221,DIHYDROMORPHINE,dihydromorphine,dihydromorphine,C11782,exact,dihydromorphine,0,fuzzy_only(1),,2026-12-18T05:54:55Z
+C102,DIMENOXADOL,dimenoxadol,dimenoxadol,0,no_hit,,D12672,exact,dimenoxadol,2026-12-18T05:54:57Z
+C113,DIMEPHEPTANOL,dimepheptanol,"3-heptanol, 6-(dimethylamino)-4,4-diphenyl-",0,request_failed,,D12673,exact,dimepheptanol,2026-12-18T05:55:10Z
+C088,DIMETHYLTHIAMBUTENE,dimethylthiambutene,dimethylthiambutene,0,no_hit,,D12665,exact,dimethylthiambutene,2026-12-18T05:55:12Z
+C134,DIOXAPHETYL BUTYRATE,dioxaphetyl butyrate,dioxaphetyl butyrate,0,no_hit,,D12699,exact,dioxaphetyl butyrate,2026-12-18T05:55:14Z
+C094,DIPHENOXYLATE,diphenoxylate,diphenoxylate,C07872,exact,diphenoxylate,D07861,exact,diphenoxylate,2026-12-18T05:55:16Z
+C092,DIPIPANONE,dipipanone,dipipanone,0,no_hit,,D12671,exact,dipipanone,2026-12-18T05:55:18Z
+C169,DMA,dma,"(+-)-2,5-dimethoxyamphetamine",0,request_failed,,0,request_failed,,2026-12-18T05:55:41Z
+C126,DMHP,dmhp,"3-(1,2-dimethylheptyl)-7,8,9,10-tetrahydro-6,6,9-trimethyl-6h-dibenzo(b,d)pyran-1-ol",C22734,exact,dmhp,0,request_failed,,2026-12-18T05:55:54Z
+C063,DMT,dmt,"n,n-dimethyltryptamine",C08302,exact,dmt,0,no_hit,,2026-12-18T05:55:57Z
+C198,DOC,doc,"2,5-dimethoxy-4-chloroamphetamine",C03205,exact,doc,0,fuzzy_only(61),,2026-12-18T05:56:00Z
+C112,DOET,doet,"2,5-dimethoxy-4-ethylamphetamine",0,fuzzy_only(1),,0,no_hit,,2026-12-18T05:56:04Z
+C236,DROTEBANOL,drotebanol,drotebanol,0,no_hit,,D01496,exact,drotebanol,2026-12-18T05:56:07Z
+C176,ECGONINE,ecgonine,ecgonine,C10858,exact,ecgonine,0,no_hit,,2026-12-18T05:56:09Z
+C023,ESTAZOLAM,estazolam,estazolam,C06981,exact,estazolam,D00311,exact,estazolam,2026-12-18T05:56:11Z
+C309,ETAZENE,etazene,etodesnitazene,C22827,exact,etazene,0,no_hit,,2026-12-18T05:56:14Z
+C206,ETHCHLORVYNOL,ethchlorvynol,ethchlorvynol,C07833,exact,ethchlorvynol,D00704,exact,ethchlorvynol,2026-12-18T05:56:17Z
+C024,ETHINAMATE,ethinamate,ethinamate,C07832,exact,ethinamate,D00703,exact,ethinamate,2026-12-18T05:56:19Z
+C025,ETHYL LOFLAZEPATE,ethyl loflazepate,ethyl loflazepate,0,no_hit,,D01293,exact,ethyl loflazepate,2026-12-18T05:56:21Z
+C133,ETHYLMETHYLTHIAMBUTENE,ethylmethylthiambutene,ethylmethylthiambutene,0,no_hit,,D12663,exact,ethylmethylthiambutene,2026-12-18T05:56:23Z
+C218,ETHYLMORPHINE,ethylmorphine,ethylmorphine,C07537,exact,ethylmorphine,D07929,exact,ethylmorphine,2026-12-18T05:56:25Z
+C100,ETICYCLIDINE,eticyclidine,n-ethyl-1-phenylcyclohexanamine,C22716,exact,eticyclidine,0,no_hit,,2026-12-18T05:56:28Z
+C077,ETILAMFETAMINE,etilamfetamine,n-ethylamphetamine,0,fuzzy_only(1),,D07114,exact,etilamfetamine,2026-12-18T05:56:31Z
+C026,ETIZOLAM,etizolam,etizolam,0,no_hit,,D01514,exact,etizolam,2026-12-18T05:56:33Z
+C093,ETONITAZENE,etonitazene,etonitazene,0,fuzzy_only(5),,D12669,exact,etonitazene,2026-12-18T05:56:35Z
+C316,ETONITAZEPIPNE,etonitazepipne,etonitazepipne,C23210,exact,etonitazepipne,0,no_hit,,2026-12-18T05:56:37Z
+C311,ETONITAZEPYNE,etonitazepyne,etonitazepyne,C22701,exact,etonitazepyne,0,no_hit,,2026-12-18T05:56:39Z
+C202,ETORPHINE,etorphine,etorphine,C11793,exact,etorphine,D07937,exact,etorphine,2026-12-18T05:56:41Z
+C143,ETOXERIDINE,etoxeridine,etoxeridine,0,no_hit,,D12680,exact,etoxeridine,2026-12-18T05:56:43Z
+C071,ETRYPTAMINE,etryptamine,alpha-ethyltryptamine,0,no_hit,,0,fuzzy_only(1),,2026-12-18T05:56:48Z
+C096,FENCAMFAMIN,fencamfamin,fencamfamine,0,no_hit,,D07343,exact,fencamfamin,2026-12-18T05:56:51Z
+C104,FENETYLLINE,fenetylline,fenethylline,0,no_hit,,D07944,exact,fenetylline,2026-12-18T05:56:54Z
+C147,FENPROPOREX,fenproporex,fenproporex,0,no_hit,,D07947,exact,fenproporex,2026-12-18T05:56:56Z
+C027,FENTANYL,fentanyl,fentanyl,0,fuzzy_only(21),,D00320,exact,fentanyl,2026-12-18T05:56:58Z
+C028,FLUDIAZEPAM,fludiazepam,fludiazepam,0,no_hit,,D01354,exact,fludiazepam,2026-12-18T05:57:00Z
+C029,FLUNITRAZEPAM,flunitrazepam,flunitrazepam,0,no_hit,,D01230,exact,flunitrazepam,2026-12-18T05:57:03Z
+C030,FLURAZEPAM,flurazepam,flurazepam,0,no_hit,,D00329,exact,flurazepam,2026-12-18T05:57:05Z
+C296,"FUB-AMB, MMB-FUBINACA, AMB-FUBINACA",fub-amb,amb-fubinaca,C22800,exact,fub-amb,0,no_hit,,2026-12-18T05:57:08Z
+C259,FURANYLFENTANYL,furanylfentanyl,furanylfentanyl,C22761,exact,furanylfentanyl,0,no_hit,,2026-12-18T05:57:10Z
+C144,FURETHIDINE,furethidine,furethidine,0,no_hit,,D12682,exact,furethidine,2026-12-18T05:57:12Z
+C031,GLUTETHIMIDE,glutethimide,glutethimide,C07489,exact,glutethimide,D00532,exact,glutethimide,2026-12-18T05:57:14Z
+C118,HALAZEPAM,halazepam,halazepam,0,no_hit,,D00338,exact,halazepam,2026-12-18T05:57:16Z
+C032,HALOXAZOLAM,haloxazolam,haloxazolam,0,no_hit,,D01758,exact,haloxazolam,2026-12-18T05:57:18Z
+C232,HEROIN,heroin,heroin,C06534,exact,heroin,D07286,exact,heroin,2026-12-18T05:57:21Z
+C196,HEXAHYDROCANNABINOL (HHC),hexahydrocannabinol,c(11)-methyl-hexahydrocannabinol,0,request_failed,,0,request_failed,,2026-12-18T05:57:43Z
+C210,HYDROCODONE,hydrocodone,hydrocodone,C08024,exact,hydrocodone,D08045,exact,hydrocodone,2026-12-18T05:57:45Z
+C235,HYDROMORPHINOL,hydromorphinol,hydromorphinol,0,no_hit,,D12686,exact,hydromorphinol,2026-12-18T05:57:47Z
+C211,HYDROMORPHONE,hydromorphone,hydromorphone,C07042,exact,hydromorphone,D08047,exact,hydromorphone,2026-12-18T05:57:49Z
+C141,HYDROXYPETHIDINE,hydroxypethidine,hydroxypethidine,0,no_hit,,D12681,exact,hydroxypethidine,2026-12-18T05:57:52Z
+C079,ISOMETHADONE,isomethadone,isomethadone,0,no_hit,,D12676,exact,isomethadone,2026-12-18T05:57:54Z
+C307,ISOTONITAZENE,isotonitazene,"n,n-diethyl-2-((4-(1-methylethoxy)phenyl)methyl)-5-nitro-1h-benzimidazole-1-ethanamine",C22725,exact,isotonitazene,0,request_failed,,2026-12-18T05:58:06Z
+C249,"JWH-018, AM-678",jwh-018,jwh 018,C22748,exact,jwh-018,0,no_hit,,2026-12-18T05:58:10Z
+C123,KETAZOLAM,ketazolam,ketazolam,0,no_hit,,D04650,exact,ketazolam,2026-12-18T05:58:12Z
+C084,KETOBEMIDONE,ketobemidone,ketobemidone,C11792,exact,ketobemidone,D08100,exact,ketobemidone,2026-12-18T05:58:14Z
+C194,LEFETAMINE,lefetamine,lefetamine,0,no_hit,,0,fuzzy_only(1),,2026-12-18T05:58:16Z
+C121,LEVAMFETAMINE,levamfetamine,(-)-amphetamine,0,request_failed,,0,request_failed,,2026-12-18T05:58:39Z
+C127,LEVMETAMFETAMINE,levmetamfetamine,levmetamfetamine,0,no_hit,,D02291,exact,levmetamfetamine,2026-12-18T05:58:41Z
+C222,LEVOMETHORPHAN2,levomethorphan,levomethorphan,0,no_hit,,D12696,exact,levomethorphan,2026-12-18T05:58:43Z
+C250,LEVOMORAMIDE,levomoramide,"1-((3r)-3-methyl-4-(4-morpholinyl)-1-oxo-2,2-diphenylbutyl)pyrrolidine",0,request_failed,,D12695,exact,levomoramide,2026-12-18T05:58:55Z
+C228,LEVOPHENACYLMORPHAN,levophenacylmorphan,levophenacylmorphan,0,no_hit,,D12687,exact,levophenacylmorphan,2026-12-18T05:58:58Z
+C219,LEVORPHANOL2,levorphanol,levorphanol,C08014,exact,levorphanol,D08123,exact,levorphanol,2026-12-18T05:59:00Z
+C204,LOPRAZOLAM,loprazolam,loprazolam,0,no_hit,,D07326,exact,loprazolam,2026-12-18T05:59:02Z
+C034,LORAZEPAM,lorazepam,lorazepam,0,no_hit,,D00365,exact,lorazepam,2026-12-18T05:59:05Z
+C091,LORMETAZEPAM,lormetazepam,lormetazepam,0,no_hit,,D01657,exact,lormetazepam,2026-12-18T05:59:07Z
+C035,MAZINDOL,mazindol,mazindol,0,no_hit,,D00367,exact,mazindol,2026-12-18T05:59:09Z
+C004,MDMA,mdma,"3,4-methylenedioxymethamphetamine",C07577,exact,mdma,D11172,exact,mdma,2026-12-18T05:59:11Z
+C310,MDMB-4en-PINACA,mdmb-4en-pinaca,mdmb-4en-pinaca,C22788,exact,mdmb-4en-pinaca,0,no_hit,,2026-12-18T05:59:13Z
+C300,MDMB-CHMICA,mdmb-chmica,"methyl 2-(1-(cyclohexylmethyl)-1h-indole-3-carboxamido)-3,3-dimethylbutanoate",C22787,exact,mdmb-chmica,0,request_failed,,2026-12-18T05:59:26Z
+C262,"MDPV, 3,4-methylenedioxypyrovalerone",mdpv,methylenedioxypyrovalerone,C22808,exact,mdpv,0,no_hit,,2026-12-18T05:59:29Z
+C075,MECLOQUALONE,mecloqualone,mecloqualone,0,no_hit,,D04877,exact,mecloqualone,2026-12-18T05:59:31Z
+C036,MEDAZEPAM,medazepam,medazepam,0,no_hit,,D01292,exact,medazepam,2026-12-18T05:59:33Z
+C105,MEFENOREX,mefenorex,mefenorex,0,no_hit,,D07891,exact,mefenorex,2026-12-18T05:59:35Z
+C038,MEPROBAMATE,meprobamate,meprobamate,0,no_hit,,D00376,exact,meprobamate,2026-12-18T05:59:38Z
+C242,MESOCARB,mesocarb,mesocarb,0,no_hit,,D12716,exact,mesocarb,2026-12-18T05:59:40Z
+C089,METAMFETAMINE,metamfetamine,methamphetamine,C07164,exact,methamphetamine,D08187,exact,metamfetamine,2026-12-18T05:59:43Z
+C001,METAMFETAMINE RACEMATE,metamfetamine racemate,dl-methamphetamine,0,no_hit,,0,no_hit,,2026-12-18T05:59:47Z
+C193,METAZOCINE,metazocine,metazocine,C11789,exact,metazocine,0,no_hit,,2026-12-18T05:59:49Z
+C040,METHADONE,methadone,methadone,C07163,exact,methadone,D08195,exact,methadone,2026-12-18T05:59:51Z
+C117,METHADONE INTERMEDIATE,methadone intermediate,didiavalo,C22686,exact,methadone intermediate,0,no_hit,,2026-12-18T05:59:55Z
+C065,METHAQUALONE,methaqualone,methaqualone,C07560,exact,methaqualone,D00557,exact,methaqualone,2026-12-18T05:59:57Z
+C203,METHOXYACETYLFENTANYL,methoxyacetylfentanyl,methoxyacetylfentanyl,C22794,exact,methoxyacetylfentanyl,0,no_hit,,2026-12-18T05:59:59Z
+C230,METHYLDESORPHINE,methyldesorphine,methyldesorphine,0,no_hit,,D12691,exact,methyldesorphine,2026-12-18T06:00:02Z
+C239,METHYLDIHYDROMORPHINE,methyldihydromorphine,methyldihydromorphine,0,no_hit,,D12689,exact,methyldihydromorphine,2026-12-18T06:00:04Z
+C041,METHYLPHENIDATE,methylphenidate,methylphenidate,C07196,exact,methylphenidate,D04999,exact,methylphenidate,2026-12-18T06:00:06Z
+C069,METHYLPHENOBARBITAL,methylphenobarbital,mephobarbital,C07829,exact,mephobarbital,D00700,exact,methylphenobarbital,2026-12-18T06:00:09Z
+C042,METHYPRYLON,methyprylon,methyprylon,0,no_hit,,D01150,exact,methyprylon,2026-12-18T06:00:11Z
+C275,METONITAZENE,metonitazene,metonitazene,C22727,exact,metonitazene,0,no_hit,,2026-12-18T06:00:13Z
+C220,METOPON,metopon,metopon,0,no_hit,,D12690,exact,metopon,2026-12-18T06:00:16Z
+C043,MIDAZOLAM,midazolam,midazolam,C07524,exact,midazolam,D00550,exact,midazolam,2026-12-18T06:00:18Z
+C110,MMDA,mmda,"3-methoxy-4,5-methylenedioxyamphetamine",C22812,exact,mmda,0,no_hit,,2026-12-18T06:00:21Z
+C199,MORAMIDE INTERMEDIATE,moramide intermediate,"beta-methyl-alpha,alpha-diphenyl-4-morpholinebutanoic acid",C22688,exact,moramide intermediate,0,no_hit,,2026-12-18T06:00:25Z
+C142,MORPHERIDINE,morpheridine,morpheridine,0,no_hit,,0,no_hit,,2026-12-18T06:00:27Z
+C214,MORPHINE,morphine,morphine,C01516,exact,morphine,D08233,exact,morphine,2026-12-18T06:00:29Z
+C226,MORPHINE-N-OXIDE,morphine-n-oxide,"(17s)-7,8-didehydro-4,5alpha-epoxy-17-methylmorphinan-3,6alpha-diol 17-oxide",0,request_failed,,0,request_failed,,2026-12-18T06:00:52Z
+C145,MPPP,mppp,4-propionyloxy-4-phenyl-n-methylpiperidine,C22797,exact,mppp,0,no_hit,,2026-12-18T06:00:56Z
+C189,MT-45,mt-45,mt-45,C22728,exact,mt-45,0,no_hit,,2026-12-18T06:00:58Z
+C224,MYROPHINE,myrophine,myrophine,0,no_hit,,0,no_hit,,2026-12-18T06:01:00Z
+C315,N-DESETHYL ETONITAZENE,n-desethyl etonitazene,n-desethyletonitazene,C23209,exact,n-desethyletonitazene,0,no_hit,,2026-12-18T06:01:05Z
+C317,N-DESETHYL ISOTONITAZENE,n-desethyl isotonitazene,n-desethylisotonitazene,C23208,exact,n-desethylisotonitazene,0,no_hit,,2026-12-18T06:01:09Z
+C318,N-PYRROLIDINO ISOTONITAZENE,n-pyrrolidino isotonitazene,n-pyrrolidino isotonitazene,C23200,exact,n-pyrrolidino isotonitazene,0,no_hit,,2026-12-18T06:01:11Z
+C320,N-PYRROLIDINO METONITAZENE,n-pyrrolidino metonitazene,n-pyrrolidino metonitazene,C23217,exact,n-pyrrolidino metonitazene,0,no_hit,,2026-12-18T06:01:14Z
+C319,N-PYRROLIDINO PROTONITAZENE,n-pyrrolidino protonitazene,n-pyrrolidino protonitazene,C23213,exact,n-pyrrolidino protonitazene,0,no_hit,,2026-12-18T06:01:16Z
+C171,"N-benzyl piperazine, benzylpiperazine, BZP",n-benzyl piperazine,1-benzylpiperazine,C22780,exact,1-benzylpiperazine,0,no_hit,,2026-12-18T06:01:21Z
+C183,"N-ethyl MDA, MDEA",n-ethyl mda,methylenedioxyethamphetamine,C22717,exact,n-ethyl mda,0,no_hit,,2026-12-18T06:01:24Z
+C268,N-ethyl norpentylone,n-ethyl norpentylone,"1,3-benzodioxolyl-n-ethylpentanamine",0,no_hit,,0,no_hit,,2026-12-18T06:01:29Z
+C302,N-ethylhexedrone,n-ethylhexedrone,n-ethylhexedrone,C22706,exact,n-ethylhexedrone,0,no_hit,,2026-12-18T06:01:31Z
+C181,N-hydroxy MDA,n-hydroxy mda,"n-hydroxy-3,4-methylenedioxyamphetamine",C22807,exact,n-hydroxy mda,0,no_hit,,2026-12-18T06:01:34Z
+C237,NICOCODINE,nicocodine,nicocodine,0,no_hit,,D08272,exact,nicocodine,2026-12-18T06:01:36Z
+C240,NICODICODINE,nicodicodine,nicodicodine,C23199,exact,nicodicodine,0,no_hit,,2026-12-18T06:01:39Z
+C227,NICOMORPHINE,nicomorphine,nicomorphine,0,no_hit,,D07285,exact,nicomorphine,2026-12-18T06:01:41Z
+C044,NIMETAZEPAM,nimetazepam,nimetazepam,0,no_hit,,D01593,exact,nimetazepam,2026-12-18T06:01:43Z
+C045,NITRAZEPAM,nitrazepam,nitrazepam,C07487,exact,nitrazepam,D00531,exact,nitrazepam,2026-12-18T06:01:45Z
+C098,NORACYMETHADOL,noracymethadol,noracymethadol,0,no_hit,,0,fuzzy_only(1),,2026-12-18T06:01:48Z
+C243,NORCODEINE,norcodeine,norcodeine,C16576,exact,norcodeine,0,no_hit,,2026-12-18T06:01:50Z
+C019,NORDAZEPAM,nordazepam,nordiazepam,C07486,exact,nordazepam,D08283,exact,nordazepam,2026-12-18T06:01:52Z
+C234,NORLEVORPHANOL,norlevorphanol,(-)-3-hydroxymorphinan,0,request_failed,,D12692,exact,norlevorphanol,2026-12-18T06:02:05Z
+C082,NORMETHADONE,normethadone,normethadone,0,no_hit,,D07384,exact,normethadone,2026-12-18T06:02:07Z
+C233,NORMORPHINE,normorphine,normorphine,C11785,exact,normorphine,0,no_hit,,2026-12-18T06:02:09Z
+C108,NORPIPANONE,norpipanone,norpipanone,0,no_hit,,D12701,exact,norpipanone,2026-12-18T06:02:11Z
+C136,OCFENTANIL,ocfentanil,ocfentanil,0,no_hit,,0,fuzzy_only(1),,2026-12-18T06:02:14Z
+C231,ORIPAVINE,oripavine,oripavine,C06175,exact,oripavine,0,no_hit,,2026-12-18T06:02:16Z
+C305,ORTHOFLUOROFENTANYL,orthofluorofentanyl,ortho-fluorofentanyl hydrochloride,0,no_hit,,0,no_hit,,2026-12-18T06:02:20Z
+C046,OXAZEPAM,oxazepam,oxazepam,C07359,exact,oxazepam,D00464,exact,oxazepam,2026-12-18T06:02:23Z
+C047,OXAZOLAM,oxazolam,oxazolam,0,fuzzy_only(2),,D01278,exact,oxazolam,2026-12-18T06:02:25Z
+C212,OXYCODONE,oxycodone,oxycodone,C08018,exact,oxycodone,D05312,exact,oxycodone,2026-12-18T06:02:27Z
+C213,OXYMORPHONE,oxymorphone,oxymorphone,C08019,exact,oxymorphone,D08323,exact,oxymorphone,2026-12-18T06:02:29Z
+C156,PARA-FLUOROFENTANYL,para-fluorofentanyl,n-(4-fluorophenyl)-n-(1-(2-phenylethyl)-4-piperidinyl)propanamide,0,request_failed,,0,request_failed,,2026-12-18T06:02:52Z
+C291,PARAFLUOROBUTYRYLFENTANYL,parafluorobutyrylfentanyl,4-fluorobutyrfentanyl,C22765,exact,4-fluorobutyrfentanyl,0,no_hit,,2026-12-18T06:02:56Z
+C048,PEMOLINE,pemoline,pemoline,C07899,exact,pemoline,D00744,exact,pemoline,2026-12-18T06:02:59Z
+C191,PENTAZOCINE,pentazocine,pentazocine,C07421,exact,pentazocine,D00498,exact,pentazocine,2026-12-18T06:03:01Z
+C049,PENTOBARBITAL,pentobarbital,pentobarbital,C07422,exact,pentobarbital,D00499,exact,pentobarbital,2026-12-18T06:03:03Z
+C139,PEPAP,pepap,1-(-2-phenethyl)-4-phenyl-4-acetoxypiperidine,C22763,exact,pepap,0,request_failed,,2026-12-18T06:03:15Z
+C037,PETHIDINE,pethidine,meperidine,C07128,exact,pethidine,D08343,exact,pethidine,2026-12-18T06:03:18Z
+C163,PETHIDINE INTERMEDIATE A,pethidine intermediate a,1-methyl-4-phenylpiperidine-4-carbonitrile,C22687,exact,pethidine intermediate a,0,no_hit,,2026-12-18T06:03:22Z
+C120,PETHIDINE INTERMEDIATE B,pethidine intermediate b,normeperidine,C22685,exact,pethidine intermediate b,0,no_hit,,2026-12-18T06:03:25Z
+C182,PETHIDINE INTERMEDIATE C,pethidine intermediate c,meperidine acid,C22798,exact,pethidine intermediate c,0,no_hit,,2026-12-18T06:03:28Z
+C081,PHENADOXONE,phenadoxone,phenadoxone,0,no_hit,,D12698,exact,phenadoxone,2026-12-18T06:03:31Z
+C072,PHENAMPROMIDE,phenampromide,phenampromide,0,no_hit,,D12693,exact,phenampromide,2026-12-18T06:03:33Z
+C097,PHENAZOCINE,phenazocine,phenazocine,C11790,exact,phenazocine,0,no_hit,,2026-12-18T06:03:35Z
+C066,PHENCYCLIDINE,phencyclidine,phencyclidine,C07575,exact,phencyclidine,0,fuzzy_only(1),,2026-12-18T06:03:38Z
+C115,PHENDIMETRAZINE,phendimetrazine,phendimetrazine,C07904,exact,phendimetrazine,D08347,exact,phendimetrazine,2026-12-18T06:03:40Z
+C050,PHENMETRAZINE,phenmetrazine,phenmetrazine,C07432,exact,phenmetrazine,0,fuzzy_only(1),,2026-12-18T06:03:42Z
+C051,PHENOBARBITAL,phenobarbital,phenobarbital,C07434,exact,phenobarbital,D00506,exact,phenobarbital,2026-12-18T06:03:44Z
+C225,PHENOMORPHAN,phenomorphan,phenomorphan,0,no_hit,,D12688,exact,phenomorphan,2026-12-18T06:03:46Z
+C090,PHENOPERIDINE,phenoperidine,phenoperidine,0,no_hit,,D02611,exact,phenoperidine,2026-12-18T06:03:48Z
+C052,PHENTERMINE,phentermine,phentermine,C07438,exact,phentermine,D05458,exact,phentermine,2026-12-18T06:03:51Z
+C216,PHOLCODINE,pholcodine,pholcodine,0,no_hit,,D07385,exact,pholcodine,2026-12-18T06:03:53Z
+C106,PIMINODINE,piminodine,piminodine,0,no_hit,,D12683,exact,piminodine,2026-12-18T06:03:55Z
+C131,PINAZEPAM,pinazepam,pinazepam,0,no_hit,,D07314,exact,pinazepam,2026-12-18T06:03:58Z
+C080,PIPRADROL,pipradrol,pipradrol,0,no_hit,,0,fuzzy_only(1),,2026-12-18T06:04:00Z
+C074,PIRITRAMIDE,piritramide,piritramide,0,no_hit,,D07288,exact,piritramide,2026-12-18T06:04:02Z
+C119,PMA,pma,(+-)-p-methoxyamphetamine,C05151,exact,pma,0,request_failed,,2026-12-18T06:04:15Z
+C174,PMMA,pmma,4-methoxymethamphetamine,0,no_hit,,0,no_hit,,2026-12-18T06:04:19Z
+C053,PRAZEPAM,prazepam,prazepam,C07366,exact,prazepam,D00470,exact,prazepam,2026-12-18T06:04:22Z
+C138,PROHEPTAZINE,proheptazine,proheptazine,0,no_hit,,D12677,exact,proheptazine,2026-12-18T06:04:24Z
+C160,PROPERIDINE,properidine,properidine,0,no_hit,,D13025,exact,properidine,2026-12-18T06:04:27Z
+C111,PROPIRAM,propiram,propiram,0,no_hit,,0,fuzzy_only(1),,2026-12-18T06:04:29Z
+C314,PROTONITAZENE,protonitazene,protonitazene,C22683,exact,protonitazene,0,no_hit,,2026-12-18T06:04:31Z
+C087,PSILOCYBINE,psilocybine,psilocybin,C07576,exact,psilocybine,D12881,exact,psilocybine,2026-12-18T06:04:33Z
+C095,PYROVALERONE,pyrovalerone,pyrovalerone,0,fuzzy_only(1),,0,fuzzy_only(1),,2026-12-18T06:04:35Z
+C021,RACEMETHORPHAN4,racemethorphan,(+-)-3-methoxy-17-methylmorphinan,0,request_failed,,0,request_failed,,2026-12-18T06:04:58Z
+C076,RACEMORAMIDE,racemoramide,racemoramide,0,no_hit,,0,no_hit,,2026-12-18T06:05:00Z
+C033,RACEMORPHAN4,racemorphan,orphan,0,fuzzy_only(6),,0,fuzzy_only(30),,2026-12-18T06:05:04Z
+C137,REMIFENTANIL,remifentanil,remifentanil,C08021,exact,remifentanil,D08473,exact,remifentanil,2026-12-18T06:05:06Z
+C162,ROLICYCLIDINE,rolicyclidine,rolicyclidine,0,no_hit,,D12706,exact,rolicyclidine,2026-12-18T06:05:08Z
+C010,SECBUTABARBITAL,secbutabarbital,butabarbital,C07827,exact,butabarbital,D03180,exact,secbutabarbital,2026-12-18T06:05:12Z
+C055,SECOBARBITAL,secobarbital,secobarbital,0,no_hit,,D00430,exact,secobarbital,2026-12-18T06:05:14Z
+C173,"STP, DOM",stp,"2,5-dimethoxy-4-methylamphetamine",0,fuzzy_only(1),,0,no_hit,,2026-12-18T06:05:19Z
+C132,SUFENTANIL,sufentanil,sufentanil,C08022,exact,sufentanil,D05938,exact,sufentanil,2026-12-18T06:05:21Z
+C056,TEMAZEPAM,temazepam,temazepam,C07125,exact,temazepam,D00370,exact,temazepam,2026-12-18T06:05:24Z
+C003,TENAMFETAMINE,tenamfetamine,"3,4-methylenedioxyamphetamine",0,fuzzy_only(3),,D12715,exact,tenamfetamine,2026-12-18T06:05:27Z
+C168,TENOCYCLIDINE,tenocyclidine,tenocyclidine,0,no_hit,,D12702,exact,tenocyclidine,2026-12-18T06:05:29Z
+C099,TETRAHYDRO-CANNABINOL,tetrahydro-cannabinol,tetrahydrocannabinol,C06972,exact,tetrahydrocannabinol,D00306,exact,tetrahydrocannabinol,2026-12-18T06:05:34Z
+C304,TETRAHYDROFURANYLFENTANYL (THF-F),tetrahydrofuranylfentanyl,tetrahydrofuranyl fentanyl,C22758,exact,tetrahydrofuranylfentanyl,0,no_hit,,2026-12-18T06:05:37Z
+C109,TETRAZEPAM,tetrazepam,tetrazepam,0,no_hit,,D07277,exact,tetrazepam,2026-12-18T06:05:40Z
+C253,THEBACON,thebacon,thebacon,0,no_hit,,D07386,exact,thebacon,2026-12-18T06:05:42Z
+C217,THEBAINE,thebaine,thebaine,C06173,exact,thebaine,0,no_hit,,2026-12-18T06:05:44Z
+C161,THIOFENTANYL,thiofentanyl,thiofentanyl,C22739,exact,thiofentanyl,0,no_hit,,2026-12-18T06:05:47Z
+C114,TILIDINE,tilidine,tilidine,0,no_hit,,D08597,exact,tilidine,2026-12-18T06:05:49Z
+C116,TMA,tma,"3,4,5-trimethoxyamphetamine",C22747,exact,tma,0,fuzzy_only(3),,2026-12-18T06:05:53Z
+C057,TRIAZOLAM,triazolam,triazolam,0,no_hit,,D00387,exact,triazolam,2026-12-18T06:05:55Z
+C179,TRIMEPERIDINE,trimeperidine,promedol,0,no_hit,,D06268,exact,trimeperidine,2026-12-18T06:05:58Z
+C258,U-47700,u-47700,"3,4-dichloro-n-(2-(dimethylamino)cyclohexyl)-n-methylbenzamide",C22730,exact,u-47700,0,request_failed,,2026-12-18T06:06:11Z
+C267,UR-144,ur-144,"(1-pentyl-1h-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)methanone",C22781,exact,ur-144,0,no_hit,,2026-12-18T06:06:14Z
+C264,VALERYLFENTANYL,valerylfentanyl,valerylfentanyl,C22762,exact,valerylfentanyl,0,no_hit,,2026-12-18T06:06:16Z
+C170,VINYLBITAL,vinylbital,vinylbital,0,no_hit,,D07321,exact,vinylbital,2026-12-18T06:06:18Z
+C280,XLR-11,xlr-11,xlr 11,C22770,exact,xlr-11,0,no_hit,,2026-12-18T06:06:22Z
+C128,ZIPEPROL,zipeprol,zipeprol,0,no_hit,,D07390,exact,zipeprol,2026-12-18T06:06:24Z
+C058,ZOLPIDEM,zolpidem,zolpidem,C07219,exact,zolpidem,D08690,exact,zolpidem,2026-12-18T06:06:26Z
+C293,alpha-PHP,alpha-php,alpha-php,C22753,exact,alpha-php,0,no_hit,,2026-12-18T06:06:29Z
+C252,alpha-PVP 7,alpha-pvp,alpha-pyrrolidinopentiophenone,C22754,exact,alpha-pvp,0,no_hit,,2026-12-18T06:06:32Z
+C283,alpha-PiHP,alpha-pihp,4-methyl-1-phenyl-2-(pyrrolidin-1-yl)pentan-1-one,C22829,exact,alpha-pihp,0,no_hit,,2026-12-18T06:06:35Z
+C257,bromazolam,bromazolam,bromazolam,C23229,exact,bromazolam,0,no_hit,,2026-12-18T06:06:38Z
+C067,butobarbital,butobarbital,butobarbital,0,no_hit,,D02618,exact,butobarbital,2026-12-18T06:06:40Z
+C256,clonazolam,clonazolam,clonazolam,C22814,exact,clonazolam,0,no_hit,,2026-12-18T06:06:42Z
+C172,"diclazepam, chlorodiazepam",diclazepam,chlorodiazepam,C22813,exact,diclazepam,0,no_hit,,2026-12-18T06:06:46Z
+C297,dipentylone,dipentylone,dipentylone,C23212,exact,dipentylone,0,no_hit,,2026-12-18T06:06:48Z
+C188,diphenidine,diphenidine,diphenidine,C22733,exact,diphenidine,0,no_hit,,2026-12-18T06:06:50Z
+C277,ethylone,ethylone,ethylone,C22709,exact,ethylone,0,no_hit,,2026-12-18T06:06:53Z
+C205,ethylphenidate,ethylphenidate,ethylphenidate,C22752,exact,ethylphenidate,0,fuzzy_only(6),,2026-12-18T06:06:55Z
+C279,eutylone,eutylone,eutylone,C22708,exact,eutylone,0,no_hit,,2026-12-18T06:06:58Z
+C248,flualprazolam,flualprazolam,"8-chloro-6-(2-fluorophenyl)-1-methyl-4h-(1,2,4)triazolo(4,3-a)(1,4)benzodiazepine",C22815,exact,flualprazolam,0,request_failed,,2026-12-18T06:07:10Z
+C265,flubromazolam,flubromazolam,flubromazolam,C22817,exact,flubromazolam,0,no_hit,,2026-12-18T06:07:13Z
+C085,gamma-HYDROXYBUTIRIC ACID,gamma-hydroxybutiric acid,4-hydroxybutyric acid,C00989,exact,4-hydroxybutyric acid,0,no_hit,,2026-12-18T06:07:18Z
+C269,"mephedrone, 4-methylmethcathinone",mephedrone,mephedrone,C22785,exact,mephedrone,0,no_hit,,2026-12-18T06:07:20Z
+C039,mescaline,mescaline,mescaline,C06546,exact,mescaline,0,no_hit,,2026-12-18T06:07:22Z
+C002,methcathinone,methcathinone,monomethylpropion,C22783,exact,methcathinone,0,no_hit,,2026-12-18T06:07:25Z
+C190,"methiopropamine, MPA",methiopropamine,methiopropamine,C22795,exact,methiopropamine,0,no_hit,,2026-12-18T06:07:28Z
+C273,"methoxetamine, MXE",methoxetamine,2-(3-methoxyphenyl)-2-(ethylamino)cyclohexanone,C22711,exact,methoxetamine,0,request_failed,,2026-12-18T06:07:40Z
+C270,"methylone, beta-keto-MDMA",methylone,methylone,C20126,exact,methylone,0,no_hit,,2026-12-18T06:07:42Z
+C263,"para-Methyl-4-methylaminorex, 4,4’-DMAR",para-methyl-4-methylaminorex,"4,4'-dimethylaminorex",0,request_failed,,0,request_failed,,2026-12-18T06:08:04Z
+C070,parahexyl,parahexyl,synhexyl,C22779,exact,parahexyl,0,no_hit,,2026-12-18T06:08:08Z
+C281,pentedrone,pentedrone,pentedrone,C22784,exact,pentedrone,0,no_hit,,2026-12-18T06:08:10Z
+C130,"phenazepam, fenazepam",phenazepam,phenazepam,C22816,exact,phenazepam,0,no_hit,,2026-12-18T06:08:13Z
+C054,"psilocine, psilotsin",psilocine,psilocin,C08312,exact,psilocin,0,fuzzy_only(2),,2026-12-18T06:08:18Z

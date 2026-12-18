@@ -43,7 +43,7 @@ FIELDS = ["compound_id", "name_inn", "cid", "inchikey",
           "name_cand1", "name_cand2",
           "pubchem_aids_total", "pubchem_aids_active", "chembl_id", "drugbank_id",
           "clinicaltrials_n", "clinicaltrials_name",
-          "kegg_id", "kegg_flag", "kegg_name",
+          "kegg_cpd_id", "kegg_cpd_flag", "kegg_drug_id", "kegg_drug_flag", "kegg_name",
           "ilincs_n", "ilincs_name",
           "clinpgx_id", "clinpgx_name",
           "retrieved_at"]
@@ -64,6 +64,17 @@ def clean_incb(s):
 def kegg_safe(s):
     """KEGG REST는 괄호·쉼표가 있으면 400을 돌려준다."""
     return " ".join(re.sub(r"[^A-Za-z0-9\- ]", " ", s).split()).lower()
+
+
+def kegg_norm(s):
+    """KEGG가 돌려준 이름에서 약전·상품명 태그를 떼어낸다.
+
+    'Fentanyl (JAN/USP/INN)' -> 'fentanyl',  'Valium (TN)' -> 'valium'
+    태그를 떼지 않고 비교하면 시판 의약품이 한 건도 일치하지 않는다
+    (실제로 320종 중 DRUG 적중이 8건으로 나왔다).
+    염·에스터는 떼지 않는다 — 'Fentanyl citrate'는 다른 항목이 맞다.
+    """
+    return " ".join(re.sub(r"\([^)]*\)", " ", str(s)).split()).lower()
 
 
 logf = open(LOG, "a", encoding="utf-8", newline="")
@@ -190,28 +201,47 @@ def _clinpgx(name, label):
         return "FAIL"
 
 
-def kegg_lookup(cands, label):
-    """부분 일치 검색이므로 반환 이름과 정확히 일치하는 항목만 인정한다."""
-    flag, used = "no_hit", cands[0] if cands else ""
+def kegg_lookup(db, cands, label):
+    """KEGG 의 한 데이터베이스(compound 또는 drug)에서 이름으로 찾는다.
+
+    KEGG 는 화학물질을 두 곳에 나누어 담는다. 한쪽만 보면 안 된다.
+      COMPOUND (C번호)  화학 실체. 대사경로와 연결된다. 신종향정신성물질이 여기 있다.
+      DRUG     (D번호)  시판 의약품. 표적·대사효소 주석이 붙는다.
+    예: FENTANYL 은 COMPOUND 에 없고 DRUG 에만 있다 (D00320).
+        find/compound/fentanyl 은 21건을 돌려주지만 정확히 'Fentanyl' 인 항목이 없다.
+
+    find 는 부분 일치 검색이므로, 돌려받은 동의어 중 질의와 정확히
+    일치하는 것이 있을 때만 인정한다 (Alfentanil 이 fentanyl 로 잡히는 것을 막는다).
+
+    돌려주는 값 (4주차 교안 라벨 체계)
+      'C22757'/'D00320'  정확 일치
+      0                  조회 성공, 정확 일치 없음
+      'FAIL'             요청 실패 -- 0 으로 적으면 '기록 없음'과 구분되지 않는다
+    """
+    flag, used, any_ok = "no_hit", "", False
     for nm in cands:
         safe = kegg_safe(nm)
         if not safe:
             continue
-        body, st = fetch("https://rest.kegg.jp/find/compound/" + urllib.parse.quote(safe),
+        body, st = fetch(f"https://rest.kegg.jp/find/{db}/" + urllib.parse.quote(safe),
                          label, "kegg")
-        used = safe
         if body is None:
             flag = f"FAIL({st})"
             continue
+        any_ok = True
+        used = safe
         lines = [l for l in body.splitlines() if l.strip()]
         if not lines:
             flag = "no_hit"
             continue
         for l in lines:
             kid, _, names = l.partition("\t")
-            if any(n.strip().lower() == safe for n in names.split(";")):
-                return kid.replace("cpd:", ""), "exact", used
+            if any(kegg_norm(n) == safe for n in names.split(";")):
+                return kid.split(":", 1)[-1], "exact", safe
         flag = f"fuzzy_only({len(lines)})"
+    # 모든 후보에서 요청이 실패했다면 '기록 없음'이 아니라 '확인 못 함'이다
+    if not any_ok and flag.startswith("FAIL"):
+        return "FAIL", flag, used
     return 0, flag, used
 
 
@@ -241,7 +271,8 @@ for i, r in enumerate(todo, 1):
     cands = [c1] + ([c2] if c2 and c2 != c1 and c2 != "nan" else [])
 
     chembl, drugbank = unichem(r["inchikey"], label)
-    kid, kflag, kname = kegg_lookup(cands, label)
+    kc_id, kc_flag, kc_nm = kegg_lookup("compound", cands, label)
+    kd_id, kd_flag, kd_nm = kegg_lookup("drug", cands, label)
     ct_n, ct_nm = try_names(cands, label, _ct)
     il_n, il_nm = try_names(cands, label, _ilincs)
     pg_id, pg_nm = try_names(cands, label, _clinpgx)
@@ -253,7 +284,9 @@ for i, r in enumerate(todo, 1):
         "pubchem_aids_active": pubchem_aids(r["cid"], label, active=True),
         "chembl_id": chembl, "drugbank_id": drugbank,
         "clinicaltrials_n": ct_n, "clinicaltrials_name": ct_nm,
-        "kegg_id": kid, "kegg_flag": kflag, "kegg_name": kname,
+        "kegg_cpd_id": kc_id, "kegg_cpd_flag": kc_flag,
+        "kegg_drug_id": kd_id, "kegg_drug_flag": kd_flag,
+        "kegg_name": kc_nm or kd_nm,
         "ilincs_n": il_n, "ilincs_name": il_nm,
         "clinpgx_id": pg_id, "clinpgx_name": pg_nm,
         "retrieved_at": now(),
