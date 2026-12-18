@@ -1,0 +1,20 @@
+﻿compound_a,name_a,compound_b,name_b,GeneSymbol,GeneID,Organism,InteractionActions,PubMedIDs,Interaction
+C195,COCAINE,C232,HEROIN,CASP3,836,Rattus norvegicus,affects^cotreatment|increases^activity,20600547,[Heroin co-treated with Cocaine] results in increased activity of CASP3 protein
+C195,COCAINE,C214,MORPHINE,FOS,2353,Rattus norvegicus,affects^cotreatment|affects^expression,10814832,[Morphine co-treated with Cocaine] affects the expression of FOS
+C195,COCAINE,C232,HEROIN,IFNG,3458,Homo sapiens,affects^cotreatment|increases^expression,16766138,[Cocaine co-treated with Heroin] results in increased expression of IFNG protein
+C195,COCAINE,C232,HEROIN,IL10,3586,Homo sapiens,affects^cotreatment|increases^expression,16766138,[Cocaine co-treated with Heroin] results in increased expression of IL10 protein
+C195,COCAINE,C232,HEROIN,IL2,3558,Homo sapiens,affects^cotreatment|increases^expression,16766138,[Cocaine co-treated with Heroin] results in increased expression of IL2 protein
+C195,COCAINE,C232,HEROIN,IL4,3565,Homo sapiens,affects^cotreatment|increases^expression,16766138,[Cocaine co-treated with Heroin] results in increased expression of IL4 protein
+C195,COCAINE,C232,HEROIN,TNF,7124,Homo sapiens,affects^cotreatment|increases^expression,16766138,[Cocaine co-treated with Heroin] results in increased expression of TNF protein
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,FOS,2353,Rattus norvegicus,affects^binding|affects^cotreatment|increases^reaction,12510024|12510024,[Dextroamphetamine co-treated with Phencyclidine] promotes the reaction [FOS protein binds to FOS promoter]
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,FOS,2353,Rattus norvegicus,affects^binding|affects^cotreatment|increases^reaction,12510024,[Dextroamphetamine co-treated with Phencyclidine] promotes the reaction [SRF protein binds to FOS promoter]
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,FOS,2353,Rattus norvegicus,affects^cotreatment|increases^expression,12510024,[Dextroamphetamine co-treated with Phencyclidine] results in increased expression of FOS protein
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,FOS,2353,Rattus norvegicus,affects^cotreatment|increases^expression,16678866,[Phencyclidine co-treated with Dextroamphetamine] results in increased expression of FOS protein
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,FOSB,2354,Rattus norvegicus,affects^cotreatment|increases^expression,16678866,[Phencyclidine co-treated with Dextroamphetamine] results in increased expression of FOSB protein
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,JUND,3727,Rattus norvegicus,affects^cotreatment|increases^expression,16678866,[Phencyclidine co-treated with Dextroamphetamine] results in increased expression of JUND protein
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,SRF,6722,Rattus norvegicus,affects^binding|affects^cotreatment|increases^reaction,12510024,[Dextroamphetamine co-treated with Phencyclidine] promotes the reaction [SRF protein binds to FOS promoter]
+C066,PHENCYCLIDINE,C099,TETRAHYDRO-CANNABINOL,CNR1,1268,Mus musculus,affects^cotreatment|decreases^expression,28648819,[Phencyclidine co-treated with Dronabinol] results in decreased expression of CNR1 protein
+C066,PHENCYCLIDINE,C099,TETRAHYDRO-CANNABINOL,GRIN1,2902,Mus musculus,affects^cotreatment|decreases^expression,28648819,[Phencyclidine co-treated with Dronabinol] results in decreased expression of GRIN1 protein
+C027,FENTANYL,C214,MORPHINE,POMC,5443,Homo sapiens,affects^cotreatment|decreases^expression,20084599,[Fentanyl co-treated with Morphine] results in decreased expression of POMC protein alternative form
+C004,MDMA,C214,MORPHINE,FOS,2353,Rattus norvegicus,affects^cotreatment|affects^expression,10814832,"[Morphine co-treated with N-Methyl-3,4-methylenedioxyamphetamine] affects the expression of FOS"
+C057,TRIAZOLAM,C058,ZOLPIDEM,BDNF,627,Mus musculus,affects^cotreatment|decreases^expression,24367698,[Triazolam co-treated with Zolpidem] results in decreased expression of BDNF protein

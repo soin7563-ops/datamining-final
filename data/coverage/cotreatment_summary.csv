@@ -1,0 +1,8 @@
+﻿compound_a,name_a,compound_b,name_b,n_records,n_genes,n_pubmed,n_human_records,organisms,pubmed_ids
+C060,DEXAMFETAMINE,C066,PHENCYCLIDINE,7,4,2,0,Rattus norvegicus=7,12510024;16678866
+C195,COCAINE,C232,HEROIN,6,6,2,5,Homo sapiens=5;Rattus norvegicus=1,16766138;20600547
+C066,PHENCYCLIDINE,C099,TETRAHYDRO-CANNABINOL,2,2,1,0,Mus musculus=2,28648819
+C195,COCAINE,C214,MORPHINE,1,1,1,0,Rattus norvegicus=1,10814832
+C027,FENTANYL,C214,MORPHINE,1,1,1,1,Homo sapiens=1,20084599
+C004,MDMA,C214,MORPHINE,1,1,1,0,Rattus norvegicus=1,10814832
+C057,TRIAZOLAM,C058,ZOLPIDEM,1,1,1,0,Mus musculus=1,24367698

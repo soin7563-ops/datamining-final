@@ -1,0 +1,926 @@
+retrieved_at	compound_id	db	url	status	result
+2026-12-18T03:33:26Z	C059	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	7188
+2026-12-18T03:33:27Z	C059	kegg	https://rest.kegg.jp/find/compound/-lysergide	400	Bad Request
+2026-12-18T03:33:28Z	C059	kegg	https://rest.kegg.jp/find/compound/-lysergic%20acid%20diethylamide	400	Bad Request
+2026-12-18T03:33:29Z	C059	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=-lysergide	200	34376
+2026-12-18T03:33:30Z	C059	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22-lysergide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:33:31Z	C059	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22%28%2B%29-lysergic%20acid%20diethylamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:33:32Z	C059	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=-lysergide	404	Not Found
+2026-12-18T03:33:33Z	C059	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=%28%2B%29-lysergic%20acid%20diethylamide	404	Not Found
+2026-12-18T03:33:34Z	C059	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5761/aids/TXT	200	5950
+2026-12-18T03:33:34Z	C059	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5761/aids/TXT?aids_type=active	200	993
+2026-12-18T03:33:36Z	C241	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1313
+2026-12-18T03:33:37Z	C241	kegg	https://rest.kegg.jp/find/compound/2-methyl-ap-237	200	1
+2026-12-18T03:33:38Z	C241	kegg	https://rest.kegg.jp/find/compound/methyl-ap-237	200	87
+2026-12-18T03:33:38Z	C241	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=2-methyl-ap-237	200	31
+2026-12-18T03:33:39Z	C241	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=methyl-ap-237	200	31
+2026-12-18T03:33:40Z	C241	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%222-methyl-ap-237%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:33:41Z	C241	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22methyl-ap-237%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:33:42Z	C241	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=2-methyl-ap-237	404	Not Found
+2026-12-18T03:33:42Z	C241	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=methyl-ap-237	404	Not Found
+2026-12-18T03:33:43Z	C241	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6447699/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:33:44Z	C241	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6447699/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:33:46Z	C260	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1840
+2026-12-18T03:33:47Z	C260	kegg	https://rest.kegg.jp/find/compound/2-fluorodeschloroketamine	200	98
+2026-12-18T03:33:47Z	C260	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=2-fluorodeschloroketamine	200	31
+2026-12-18T03:33:48Z	C260	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%222-fluorodeschloroketamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:33:49Z	C260	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=2-fluorodeschloroketamine	404	Not Found
+2026-12-18T03:33:50Z	C260	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13771618/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:33:51Z	C260	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13771618/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:33:52Z	C244	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2037
+2026-12-18T03:33:53Z	C244	kegg	https://rest.kegg.jp/find/compound/25b-nbome	200	80
+2026-12-18T03:33:54Z	C244	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=25b-nbome	200	31
+2026-12-18T03:33:55Z	C244	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cimbi-36	200	54255
+2026-12-18T03:33:56Z	C244	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%2225b-nbome%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:33:57Z	C244	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cimbi-36%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:33:57Z	C244	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=25b-nbome	404	Not Found
+2026-12-18T03:33:58Z	C244	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cimbi-36	404	Not Found
+2026-12-18T03:33:59Z	C244	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9977044/aids/TXT	200	8
+2026-12-18T03:34:00Z	C244	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9977044/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:34:02Z	C271	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2016
+2026-12-18T03:34:02Z	C271	kegg	https://rest.kegg.jp/find/compound/25c-nbome	200	145
+2026-12-18T03:34:03Z	C271	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=25c-nbome	200	31
+2026-12-18T03:34:04Z	C271	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=2-%284-chloro-2%2C5-dimethoxyphenyl%29-n-%28%282-methoxyphenyl%29methyl%29ethanamine	200	31
+2026-12-18T03:34:05Z	C271	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%2225c-nbome%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:06Z	C271	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%222-%284-chloro-2%2C5-dimethoxyphenyl%29-n-%28%282-methoxyphenyl%29methyl%29ethanamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:06Z	C271	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=25c-nbome	404	Not Found
+2026-12-18T03:34:07Z	C271	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=2-%284-chloro-2%2C5-dimethoxyphenyl%29-n-%28%282-methoxyphenyl%29methyl%29ethanamine	404	Not Found
+2026-12-18T03:34:08Z	C271	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/46856354/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:34:09Z	C271	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/46856354/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:34:10Z	C246	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2641
+2026-12-18T03:34:11Z	C246	kegg	https://rest.kegg.jp/find/compound/25i-nbome	200	79
+2026-12-18T03:34:12Z	C246	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=25i-nbome	200	31
+2026-12-18T03:34:13Z	C246	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%2225i-nbome%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:14Z	C246	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=25i-nbome	404	Not Found
+2026-12-18T03:34:15Z	C246	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10251906/aids/TXT	200	24
+2026-12-18T03:34:16Z	C246	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10251906/aids/TXT?aids_type=active	200	24
+2026-12-18T03:34:17Z	C180	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2685
+2026-12-18T03:34:18Z	C180	kegg	https://rest.kegg.jp/find/compound/2c-b	200	49
+2026-12-18T03:34:19Z	C180	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=2c-b	200	27007
+2026-12-18T03:34:20Z	C180	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%222c-b%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:21Z	C180	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-bromo-2%2C5-dimethoxyphenethylamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:21Z	C180	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=2c-b	404	Not Found
+2026-12-18T03:34:22Z	C180	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-bromo-2%2C5-dimethoxyphenethylamine	404	Not Found
+2026-12-18T03:34:23Z	C180	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/98527/aids/TXT	200	241
+2026-12-18T03:34:24Z	C180	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/98527/aids/TXT?aids_type=active	200	119
+2026-12-18T03:34:26Z	C148	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2384
+2026-12-18T03:34:27Z	C148	kegg	https://rest.kegg.jp/find/compound/3-methylfentanyl	200	205
+2026-12-18T03:34:27Z	C148	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=3-methylfentanyl	200	9976
+2026-12-18T03:34:28Z	C148	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223-methylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:29Z	C148	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3-methylfentanyl	404	Not Found
+2026-12-18T03:34:30Z	C148	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/61996/aids/TXT	200	16
+2026-12-18T03:34:30Z	C148	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/61996/aids/TXT?aids_type=active	200	8
+2026-12-18T03:34:32Z	C155	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2149
+2026-12-18T03:34:33Z	C155	kegg	https://rest.kegg.jp/find/compound/3-methylthiofentanyl	200	91
+2026-12-18T03:34:33Z	C155	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=3-methylthiofentanyl	200	31
+2026-12-18T03:34:34Z	C155	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223-methylthiofentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:35Z	C155	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3-methylthiofentanyl	404	Not Found
+2026-12-18T03:34:36Z	C155	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62296/aids/TXT	200	24
+2026-12-18T03:34:36Z	C155	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62296/aids/TXT?aids_type=active	200	16
+2026-12-18T03:34:38Z	C288	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1942
+2026-12-18T03:34:39Z	C288	kegg	https://rest.kegg.jp/find/compound/3-mmc	200	1
+2026-12-18T03:34:40Z	C288	kegg	https://rest.kegg.jp/find/compound/3-methylmethcathinone	200	75
+2026-12-18T03:34:41Z	C288	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=3-mmc	200	10429
+2026-12-18T03:34:42Z	C288	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223-mmc%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:43Z	C288	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223-methylmethcathinone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:44Z	C288	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3-mmc	404	Not Found
+2026-12-18T03:34:44Z	C288	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3-methylmethcathinone	404	Not Found
+2026-12-18T03:34:45Z	C288	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71741532/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:34:46Z	C288	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71741532/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:34:48Z	C254	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1990
+2026-12-18T03:34:48Z	C254	kegg	https://rest.kegg.jp/find/compound/3-methoxy%20phencyclidine	200	75
+2026-12-18T03:34:49Z	C254	kegg	https://rest.kegg.jp/find/compound/1-%201-%203-methoxyphenyl%20cyclohexyl%20piperidine	200	75
+2026-12-18T03:34:50Z	C254	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=3-methoxy%20phencyclidine	200	31
+2026-12-18T03:34:50Z	C254	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=1-%281-%283-methoxyphenyl%29cyclohexyl%29piperidine	200	31
+2026-12-18T03:34:51Z	C254	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223-methoxy%20phencyclidine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:52Z	C254	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%221-%281-%283-methoxyphenyl%29cyclohexyl%29piperidine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:34:53Z	C254	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3-methoxy%20phencyclidine	404	Not Found
+2026-12-18T03:34:54Z	C254	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=1-%281-%283-methoxyphenyl%29cyclohexyl%29piperidine	404	Not Found
+2026-12-18T03:34:54Z	C254	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11778080/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:34:55Z	C254	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11778080/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:34:57Z	C272	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2058
+2026-12-18T03:34:57Z	C272	kegg	https://rest.kegg.jp/find/compound/3-chloromethcathinone	200	53
+2026-12-18T03:34:58Z	C272	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=3-chloromethcathinone	200	31
+2026-12-18T03:34:58Z	C272	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=1-%283-chlorophenyl%29-2-%28methylamino%29-1-propanone	200	31
+2026-12-18T03:34:59Z	C272	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223-chloromethcathinone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:00Z	C272	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%221-%283-chlorophenyl%29-2-%28methylamino%29-1-propanone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:01Z	C272	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3-chloromethcathinone	404	Not Found
+2026-12-18T03:35:02Z	C272	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=1-%283-chlorophenyl%29-2-%28methylamino%29-1-propanone	404	Not Found
+2026-12-18T03:35:03Z	C272	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/50999285/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:35:04Z	C272	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/50999285/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:35:05Z	C290	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1780
+2026-12-18T03:35:06Z	C290	kegg	https://rest.kegg.jp/find/compound/4-cmc	200	95
+2026-12-18T03:35:07Z	C290	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4-cmc	200	8321
+2026-12-18T03:35:08Z	C290	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-cmc%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:09Z	C290	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22clephedrone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:10Z	C290	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-cmc	404	Not Found
+2026-12-18T03:35:10Z	C290	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=clephedrone	404	Not Found
+2026-12-18T03:35:11Z	C290	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/82100418/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:35:12Z	C290	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/82100418/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:35:14Z	C292	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1909
+2026-12-18T03:35:15Z	C292	kegg	https://rest.kegg.jp/find/compound/4-fluoroisobutyrfentanyl	200	1
+2026-12-18T03:35:15Z	C292	kegg	https://rest.kegg.jp/find/compound/4-fluoroisobutyryl%20fentanyl	200	191
+2026-12-18T03:35:16Z	C292	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4-fluoroisobutyrfentanyl	200	31
+2026-12-18T03:35:16Z	C292	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4-fluoroisobutyryl%20fentanyl	200	31
+2026-12-18T03:35:17Z	C292	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-fluoroisobutyrfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:18Z	C292	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-fluoroisobutyryl%20fentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:19Z	C292	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-fluoroisobutyrfentanyl	404	Not Found
+2026-12-18T03:35:20Z	C292	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-fluoroisobutyryl%20fentanyl	404	Not Found
+2026-12-18T03:35:21Z	C292	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/100974914/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:35:22Z	C292	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/100974914/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:35:23Z	C186	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2520
+2026-12-18T03:35:24Z	C186	kegg	https://rest.kegg.jp/find/compound/4-mta	200	79
+2026-12-18T03:35:25Z	C186	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4-mta	200	10938
+2026-12-18T03:35:26Z	C186	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-mta%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:27Z	C186	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-methylthioamphetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:35:27Z	C186	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-mta	404	Not Found
+2026-12-18T03:35:28Z	C186	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-methylthioamphetamine	200	138
+2026-12-18T03:35:29Z	C186	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/151900/aids/TXT	200	259
+2026-12-18T03:35:29Z	C186	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/151900/aids/TXT?aids_type=active	200	91
+2026-12-18T03:36:00Z	C078	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:36:04Z	C078	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1927
+2026-12-18T03:36:05Z	C078	kegg	https://rest.kegg.jp/find/compound/4-fluoroamphetamine	200	89
+2026-12-18T03:36:05Z	C078	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4-fluoroamphetamine	200	31
+2026-12-18T03:36:06Z	C078	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=%28%2B-%29-p-fluoroamphetamine	200	31
+2026-12-18T03:36:07Z	C078	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-fluoroamphetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:08Z	C078	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22%28%2B-%29-p-fluoroamphetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:08Z	C078	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-fluoroamphetamine	404	Not Found
+2026-12-18T03:36:09Z	C078	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=%28%2B-%29-p-fluoroamphetamine	404	Not Found
+2026-12-18T03:36:10Z	C078	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9986/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:36:11Z	C078	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9986/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:36:13Z	C177	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1711
+2026-12-18T03:36:14Z	C177	kegg	https://rest.kegg.jp/find/compound/4-methylaminorex	200	108
+2026-12-18T03:36:14Z	C177	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4-methylaminorex	200	31
+2026-12-18T03:36:15Z	C177	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4%2C5-dihydro-4-methyl-5-phenyl-2-oxazolamine	200	31
+2026-12-18T03:36:16Z	C177	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-methylaminorex%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:17Z	C177	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224%2C5-dihydro-4-methyl-5-phenyl-2-oxazolamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:18Z	C177	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-methylaminorex	404	Not Found
+2026-12-18T03:36:19Z	C177	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4%2C5-dihydro-4-methyl-5-phenyl-2-oxazolamine	404	Not Found
+2026-12-18T03:36:19Z	C177	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/92196/aids/TXT	200	43
+2026-12-18T03:36:20Z	C177	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/92196/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:36:22Z	C274	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1947
+2026-12-18T03:36:23Z	C274	kegg	https://rest.kegg.jp/find/compound/4-methylethcathinone	200	80
+2026-12-18T03:36:23Z	C274	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4-methylethcathinone	200	31
+2026-12-18T03:36:24Z	C274	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224-methylethcathinone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:25Z	C274	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4-methylethcathinone	404	Not Found
+2026-12-18T03:36:26Z	C274	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/52988259/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:36:27Z	C274	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/52988259/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:36:28Z	C306	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1775
+2026-12-18T03:36:29Z	C306	kegg	https://rest.kegg.jp/find/compound/4f-mdmb-binaca	200	105
+2026-12-18T03:36:30Z	C306	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=4f-mdmb-binaca	200	31
+2026-12-18T03:36:31Z	C306	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%224f-mdmb-binaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:31Z	C306	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=4f-mdmb-binaca	404	Not Found
+2026-12-18T03:36:32Z	C306	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/145707216/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:36:33Z	C306	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/145707216/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:36:34Z	C298	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1609
+2026-12-18T03:36:35Z	C298	kegg	https://rest.kegg.jp/find/compound/5f-adb	200	1
+2026-12-18T03:36:36Z	C298	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=5f-adb	200	31
+2026-12-18T03:36:37Z	C298	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%225f-adb%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:37Z	C298	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=5f-adb	404	Not Found
+2026-12-18T03:36:38Z	C298	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/121491649/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:36:39Z	C298	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/121491649/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:36:41Z	C295	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1769
+2026-12-18T03:36:41Z	C295	kegg	https://rest.kegg.jp/find/compound/5f-amb	200	108
+2026-12-18T03:36:42Z	C295	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=5f-amb	200	31
+2026-12-18T03:36:42Z	C295	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=methyl%20%281-%285-fluoropentyl%29-1h-indazole-3-carbonyl%29valinate	200	31
+2026-12-18T03:36:43Z	C295	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%225f-amb%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:44Z	C295	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22methyl%20%281-%285-fluoropentyl%29-1h-indazole-3-carbonyl%29valinate%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:36:45Z	C295	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=5f-amb	404	Not Found
+2026-12-18T03:36:46Z	C295	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=methyl%20%281-%285-fluoropentyl%29-1h-indazole-3-carbonyl%29valinate	404	Not Found
+2026-12-18T03:36:47Z	C295	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/119025812/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:36:48Z	C295	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/119025812/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:37:19Z	C287	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:37:22Z	C287	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1913
+2026-12-18T03:37:23Z	C287	kegg	https://rest.kegg.jp/find/compound/5f-apinaca	200	173
+2026-12-18T03:37:24Z	C287	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=5f-apinaca	200	31
+2026-12-18T03:37:24Z	C287	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=5-fluoro-apinaca	200	31
+2026-12-18T03:37:25Z	C287	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%225f-apinaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:37:26Z	C287	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%225-fluoro-apinaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:37:27Z	C287	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=5f-apinaca	404	Not Found
+2026-12-18T03:37:28Z	C287	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=5-fluoro-apinaca	404	Not Found
+2026-12-18T03:37:29Z	C287	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71711119/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:37:30Z	C287	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71711119/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:37:31Z	C299	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2126
+2026-12-18T03:37:32Z	C299	kegg	https://rest.kegg.jp/find/compound/5f-mdmb-pica	200	102
+2026-12-18T03:37:33Z	C299	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=5f-mdmb-pica	200	31
+2026-12-18T03:37:33Z	C299	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=l-valine%2C%20n-%28%281-%285-fluoropentyl%29-1h-indol-3-yl%29carbonyl%29-3-methyl-%2C%20methyl%20ester	200	31
+2026-12-18T03:37:34Z	C299	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%225f-mdmb-pica%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:37:35Z	C299	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22l-valine%2C%20n-%28%281-%285-fluoropentyl%29-1h-indol-3-yl%29carbonyl%29-3-methyl-%2C%20methyl%20ester%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:37:36Z	C299	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=5f-mdmb-pica	404	Not Found
+2026-12-18T03:37:36Z	C299	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=l-valine%2C%20n-%28%281-%285-fluoropentyl%29-1h-indol-3-yl%29carbonyl%29-3-methyl-%2C%20methyl%20ester	404	Not Found
+2026-12-18T03:37:37Z	C299	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/129597835/aids/TXT	200	32
+2026-12-18T03:37:38Z	C299	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/129597835/aids/TXT?aids_type=active	200	16
+2026-12-18T03:37:39Z	C289	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2426
+2026-12-18T03:37:40Z	C289	kegg	https://rest.kegg.jp/find/compound/5f-pb-22	200	141
+2026-12-18T03:37:41Z	C289	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=5f-pb-22	200	31
+2026-12-18T03:37:41Z	C289	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=5-fluoro-pb-22	200	31
+2026-12-18T03:37:42Z	C289	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%225f-pb-22%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:37:43Z	C289	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%225-fluoro-pb-22%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:37:44Z	C289	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=5f-pb-22	404	Not Found
+2026-12-18T03:37:45Z	C289	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=5-fluoro-pb-22	404	Not Found
+2026-12-18T03:37:46Z	C289	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/72710774/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:37:47Z	C289	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/72710774/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:37:49Z	C266	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2547
+2026-12-18T03:37:50Z	C266	kegg	https://rest.kegg.jp/find/compound/ab-chminaca	200	107
+2026-12-18T03:37:50Z	C266	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=ab-chminaca	200	31
+2026-12-18T03:37:51Z	C266	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22ab-chminaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:37:52Z	C266	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=ab-chminaca	404	Not Found
+2026-12-18T03:37:53Z	C266	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/44206133/aids/TXT	200	16
+2026-12-18T03:37:53Z	C266	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/44206133/aids/TXT?aids_type=active	200	8
+2026-12-18T03:38:25Z	C282	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:38:28Z	C282	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2521
+2026-12-18T03:38:29Z	C282	kegg	https://rest.kegg.jp/find/compound/ab-fubinaca	200	107
+2026-12-18T03:38:30Z	C282	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=ab-fubinaca	200	31
+2026-12-18T03:38:30Z	C282	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=n-%28%281s%29-1-%28aminocarbonyl%29-2-methylpropyl%29-1-%28%284-fluorophenyl%29methyl%29-1h-indazole-3-carboxamide	200	31
+2026-12-18T03:38:31Z	C282	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22ab-fubinaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:38:32Z	C282	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22n-%28%281s%29-1-%28aminocarbonyl%29-2-methylpropyl%29-1-%28%284-fluorophenyl%29methyl%29-1h-indazole-3-carboxamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:38:33Z	C282	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=ab-fubinaca	404	Not Found
+2026-12-18T03:38:33Z	C282	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=n-%28%281s%29-1-%28aminocarbonyl%29-2-methylpropyl%29-1-%28%284-fluorophenyl%29methyl%29-1h-indazole-3-carboxamide	404	Not Found
+2026-12-18T03:38:34Z	C282	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/58124325/aids/TXT	200	328
+2026-12-18T03:38:35Z	C282	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/58124325/aids/TXT?aids_type=active	200	40
+2026-12-18T03:39:07Z	C286	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:39:40Z	C286	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:39:45Z	C286	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2200
+2026-12-18T03:39:46Z	C286	kegg	https://rest.kegg.jp/find/compound/ab-pinaca	200	95
+2026-12-18T03:39:47Z	C286	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=ab-pinaca	200	31
+2026-12-18T03:39:48Z	C286	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22ab-pinaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:39:49Z	C286	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=ab-pinaca	404	Not Found
+2026-12-18T03:39:50Z	C286	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71301472/aids/TXT	200	16
+2026-12-18T03:39:51Z	C286	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71301472/aids/TXT?aids_type=active	200	8
+2026-12-18T03:39:52Z	C261	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2503
+2026-12-18T03:39:53Z	C261	kegg	https://rest.kegg.jp/find/compound/acetorphine	200	1
+2026-12-18T03:39:53Z	C261	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=acetorphine	200	31
+2026-12-18T03:39:54Z	C261	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22acetorphine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:39:55Z	C261	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=acetorphine	404	Not Found
+2026-12-18T03:39:56Z	C261	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/20055090/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:39:57Z	C261	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/20055090/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:40:28Z	C157	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:40:32Z	C157	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1888
+2026-12-18T03:40:32Z	C157	kegg	https://rest.kegg.jp/find/compound/acetyl-alpha-methylfentanyl	200	89
+2026-12-18T03:40:33Z	C157	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=acetyl-alpha-methylfentanyl	200	31
+2026-12-18T03:40:33Z	C157	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=n-%281-%281-methyl-2-phenylethyl%29-4-piperidinyl%29-n-phenylacetamide	200	31
+2026-12-18T03:40:34Z	C157	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22acetyl-alpha-methylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:40:36Z	C157	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22n-%281-%281-methyl-2-phenylethyl%29-4-piperidinyl%29-n-phenylacetamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:40:36Z	C157	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=acetyl-alpha-methylfentanyl	404	Not Found
+2026-12-18T03:40:37Z	C157	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=n-%281-%281-methyl-2-phenylethyl%29-4-piperidinyl%29-n-phenylacetamide	404	Not Found
+2026-12-18T03:40:38Z	C157	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62307/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:40:38Z	C157	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62307/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:40:40Z	C238	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2587
+2026-12-18T03:40:41Z	C238	kegg	https://rest.kegg.jp/find/compound/acetyldihydrocodeine	200	1
+2026-12-18T03:40:41Z	C238	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=acetyldihydrocodeine	200	31
+2026-12-18T03:40:43Z	C238	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22acetyldihydrocodeine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:40:43Z	C238	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=acetyldihydrocodeine	404	Not Found
+2026-12-18T03:40:44Z	C238	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5463874/aids/TXT	200	72
+2026-12-18T03:40:45Z	C238	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5463874/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:41:17Z	C197	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:41:20Z	C197	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2250
+2026-12-18T03:41:21Z	C197	kegg	https://rest.kegg.jp/find/compound/acetylfentanyl	200	159
+2026-12-18T03:41:22Z	C197	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=acetylfentanyl	200	31
+2026-12-18T03:41:23Z	C197	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22acetylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:41:24Z	C197	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=acetylfentanyl	404	Not Found
+2026-12-18T03:41:25Z	C197	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/527015/aids/TXT	200	8
+2026-12-18T03:41:26Z	C197	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/527015/aids/TXT?aids_type=active	200	8
+2026-12-18T03:41:57Z	C086	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:42:01Z	C086	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2932
+2026-12-18T03:42:02Z	C086	kegg	https://rest.kegg.jp/find/compound/acetylmethadol	200	1
+2026-12-18T03:42:03Z	C086	kegg	https://rest.kegg.jp/find/compound/methadyl%20acetate	200	34
+2026-12-18T03:42:03Z	C086	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=acetylmethadol	200	6588
+2026-12-18T03:42:04Z	C086	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22acetylmethadol%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:42:06Z	C086	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22methadyl%20acetate%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:42:06Z	C086	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=acetylmethadol	404	Not Found
+2026-12-18T03:42:07Z	C086	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=methadyl%20acetate	200	323
+2026-12-18T03:42:08Z	C086	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10517/aids/TXT	200	10
+2026-12-18T03:42:09Z	C086	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10517/aids/TXT?aids_type=active	200	10
+2026-12-18T03:42:10Z	C247	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2437
+2026-12-18T03:42:11Z	C247	kegg	https://rest.kegg.jp/find/compound/acryloylfentanyl	200	89
+2026-12-18T03:42:12Z	C247	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=acryloylfentanyl	200	31
+2026-12-18T03:42:12Z	C247	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=n-phenyl-n-%281-%282-phenylethyl%29-4-piperidinyl%29-2-propenamide	200	31
+2026-12-18T03:42:13Z	C247	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22acryloylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:42:14Z	C247	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22n-phenyl-n-%281-%282-phenylethyl%29-4-piperidinyl%29-2-propenamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:42:15Z	C247	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=acryloylfentanyl	404	Not Found
+2026-12-18T03:42:16Z	C247	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=n-phenyl-n-%281-%282-phenylethyl%29-4-piperidinyl%29-2-propenamide	404	Not Found
+2026-12-18T03:42:16Z	C247	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10314851/aids/TXT	200	232
+2026-12-18T03:42:17Z	C247	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10314851/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:42:48Z	C312	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:42:52Z	C312	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2355
+2026-12-18T03:42:53Z	C312	kegg	https://rest.kegg.jp/find/compound/adb-butinaca	200	172
+2026-12-18T03:42:53Z	C312	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=adb-butinaca	200	31
+2026-12-18T03:42:54Z	C312	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22adb-butinaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:42:55Z	C312	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=adb-butinaca	404	Not Found
+2026-12-18T03:42:56Z	C312	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/155907792/aids/TXT	200	88
+2026-12-18T03:42:57Z	C312	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/155907792/aids/TXT?aids_type=active	200	48
+2026-12-18T03:42:58Z	C284	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1797
+2026-12-18T03:42:59Z	C284	kegg	https://rest.kegg.jp/find/compound/adb-chminaca	200	112
+2026-12-18T03:43:00Z	C284	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=adb-chminaca	200	31
+2026-12-18T03:43:01Z	C284	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22adb-chminaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:43:01Z	C284	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=adb-chminaca	404	Not Found
+2026-12-18T03:43:02Z	C284	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/68894304/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:43:03Z	C284	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/68894304/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:43:05Z	C285	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1702
+2026-12-18T03:43:06Z	C285	kegg	https://rest.kegg.jp/find/compound/adb-fubinaca	200	107
+2026-12-18T03:43:06Z	C285	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=adb-fubinaca	200	31
+2026-12-18T03:43:07Z	C285	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=n-%281-%28aminocarbonyl%29-2%2C2-dimethylpropyl%29-1-%28%284-fluorophenyl%29methyl%29-1h-indazole-3-carboxamide	200	31
+2026-12-18T03:43:07Z	C285	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22adb-fubinaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:43:08Z	C285	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22n-%281-%28aminocarbonyl%29-2%2C2-dimethylpropyl%29-1-%28%284-fluorophenyl%29methyl%29-1h-indazole-3-carboxamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:43:09Z	C285	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=adb-fubinaca	404	Not Found
+2026-12-18T03:43:10Z	C285	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=n-%281-%28aminocarbonyl%29-2%2C2-dimethylpropyl%29-1-%28%284-fluorophenyl%29methyl%29-1h-indazole-3-carboxamide	404	Not Found
+2026-12-18T03:43:10Z	C285	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/70969086/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:43:11Z	C285	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/70969086/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:43:42Z	C187	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:43:46Z	C187	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1852
+2026-12-18T03:43:47Z	C187	kegg	https://rest.kegg.jp/find/compound/ah-7921	200	76
+2026-12-18T03:43:48Z	C187	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=ah-7921	200	31
+2026-12-18T03:43:48Z	C187	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=3%2C4-dichloro-n-%28%281-%28dimethylamino%29cyclohexyl%29methyl%29benzamide	200	31
+2026-12-18T03:43:49Z	C187	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22ah-7921%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:43:50Z	C187	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223%2C4-dichloro-n-%28%281-%28dimethylamino%29cyclohexyl%29methyl%29benzamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:43:51Z	C187	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=ah-7921	404	Not Found
+2026-12-18T03:43:52Z	C187	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3%2C4-dichloro-n-%28%281-%28dimethylamino%29cyclohexyl%29methyl%29benzamide	404	Not Found
+2026-12-18T03:43:53Z	C187	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/187760/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:43:54Z	C187	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/187760/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:44:25Z	C135	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:44:29Z	C135	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	5544
+2026-12-18T03:44:31Z	C135	kegg	https://rest.kegg.jp/find/compound/alfentanil	200	18
+2026-12-18T03:44:31Z	C135	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alfentanil	200	12471
+2026-12-18T03:44:32Z	C135	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alfentanil%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:44:33Z	C135	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alfentanil	200	333
+2026-12-18T03:44:34Z	C135	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/51263/aids/TXT	200	1172
+2026-12-18T03:44:35Z	C135	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/51263/aids/TXT?aids_type=active	200	45
+2026-12-18T03:44:37Z	C062	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2951
+2026-12-18T03:44:37Z	C062	kegg	https://rest.kegg.jp/find/compound/allobarbital	200	1
+2026-12-18T03:44:38Z	C062	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=allobarbital	200	31
+2026-12-18T03:44:39Z	C062	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22allobarbital%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:44:40Z	C062	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=allobarbital	404	Not Found
+2026-12-18T03:44:41Z	C062	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5842/aids/TXT	200	135
+2026-12-18T03:44:42Z	C062	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5842/aids/TXT?aids_type=active	200	5
+2026-12-18T03:44:43Z	C122	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1800
+2026-12-18T03:44:44Z	C122	kegg	https://rest.kegg.jp/find/compound/allylprodine	200	1
+2026-12-18T03:44:45Z	C122	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=allylprodine	200	31
+2026-12-18T03:44:46Z	C122	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22allylprodine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:44:47Z	C122	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=allylprodine	404	Not Found
+2026-12-18T03:44:48Z	C122	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/32938/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:44:48Z	C122	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/32938/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:44:50Z	C154	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2611
+2026-12-18T03:44:51Z	C154	kegg	https://rest.kegg.jp/find/compound/alpha-methylfentanyl	200	174
+2026-12-18T03:44:52Z	C154	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alpha-methylfentanyl	200	31
+2026-12-18T03:44:53Z	C154	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alpha-methylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:44:54Z	C154	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alpha-methylfentanyl	404	Not Found
+2026-12-18T03:44:55Z	C154	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62281/aids/TXT	200	66
+2026-12-18T03:44:56Z	C154	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62281/aids/TXT?aids_type=active	200	8
+2026-12-18T03:44:58Z	C158	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2077
+2026-12-18T03:44:59Z	C158	kegg	https://rest.kegg.jp/find/compound/alpha-methylthiofentanyl	200	95
+2026-12-18T03:45:00Z	C158	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alpha-methylthiofentanyl	200	31
+2026-12-18T03:45:01Z	C158	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alpha-methylthiofentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:45:02Z	C158	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alpha-methylthiofentanyl	404	Not Found
+2026-12-18T03:45:03Z	C158	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62309/aids/TXT	200	43
+2026-12-18T03:45:03Z	C158	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62309/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:45:05Z	C107	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2469
+2026-12-18T03:45:06Z	C107	kegg	https://rest.kegg.jp/find/compound/alphacetylmethadol	200	1
+2026-12-18T03:45:06Z	C107	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alphacetylmethadol	200	31
+2026-12-18T03:45:07Z	C107	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alphacetylmethadol%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:45:08Z	C107	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alphacetylmethadol	404	Not Found
+2026-12-18T03:45:09Z	C107	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/22308/aids/TXT	200	14
+2026-12-18T03:45:10Z	C107	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/22308/aids/TXT?aids_type=active	200	14
+2026-12-18T03:45:11Z	C140	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1857
+2026-12-18T03:45:12Z	C140	kegg	https://rest.kegg.jp/find/compound/alphameprodine	200	1
+2026-12-18T03:45:12Z	C140	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alphameprodine	200	31
+2026-12-18T03:45:14Z	C140	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alphameprodine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:45:14Z	C140	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alphameprodine	404	Not Found
+2026-12-18T03:45:15Z	C140	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/61119/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:45:16Z	C140	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/61119/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:45:47Z	C166	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:45:50Z	C166	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2442
+2026-12-18T03:45:51Z	C166	kegg	https://rest.kegg.jp/find/compound/alphamethadol	200	1
+2026-12-18T03:45:52Z	C166	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alphamethadol	200	31
+2026-12-18T03:45:53Z	C166	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alphamethadol%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:45:54Z	C166	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alphamethadol	404	Not Found
+2026-12-18T03:45:55Z	C166	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62709/aids/TXT	200	96
+2026-12-18T03:45:56Z	C166	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62709/aids/TXT?aids_type=active	200	14
+2026-12-18T03:46:00Z	C185	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1997
+2026-12-18T03:46:01Z	C185	kegg	https://rest.kegg.jp/find/compound/alphaprodine	200	1
+2026-12-18T03:46:01Z	C185	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alphaprodine	200	31
+2026-12-18T03:46:02Z	C185	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alphaprodine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:46:03Z	C185	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alphaprodine	404	Not Found
+2026-12-18T03:46:04Z	C185	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/120738/aids/TXT	200	5
+2026-12-18T03:46:05Z	C185	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/120738/aids/TXT?aids_type=active	200	5
+2026-12-18T03:46:06Z	C005	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	19400
+2026-12-18T03:46:07Z	C005	kegg	https://rest.kegg.jp/find/compound/alprazolam	200	122
+2026-12-18T03:46:08Z	C005	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=alprazolam	200	215145
+2026-12-18T03:46:09Z	C005	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22alprazolam%22%7D%2C%20%22limit%22%3A%201000%7D	200	8190
+2026-12-18T03:46:10Z	C005	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=alprazolam	200	295
+2026-12-18T03:46:11Z	C005	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2118/aids/TXT	200	6547
+2026-12-18T03:46:12Z	C005	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2118/aids/TXT?aids_type=active	200	360
+2026-12-18T03:46:14Z	C276	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2816
+2026-12-18T03:46:15Z	C276	kegg	https://rest.kegg.jp/find/compound/am-2201	200	86
+2026-12-18T03:46:16Z	C276	kegg	https://rest.kegg.jp/find/compound/am%202201	200	162
+2026-12-18T03:46:16Z	C276	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=am-2201	200	31
+2026-12-18T03:46:17Z	C276	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=am%202201	200	31
+2026-12-18T03:46:18Z	C276	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22am-2201%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:46:19Z	C276	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22am%202201%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:46:20Z	C276	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=am-2201	404	Not Found
+2026-12-18T03:46:20Z	C276	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=am%202201	404	Not Found
+2026-12-18T03:46:21Z	C276	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/53393997/aids/TXT	200	144
+2026-12-18T03:46:22Z	C276	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/53393997/aids/TXT?aids_type=active	200	40
+2026-12-18T03:46:23Z	C175	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2288
+2026-12-18T03:46:24Z	C175	kegg	https://rest.kegg.jp/find/compound/amfepramone	200	35
+2026-12-18T03:46:25Z	C175	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=amfepramone	200	38177
+2026-12-18T03:46:26Z	C175	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22amfepramone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:46:27Z	C175	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22diethylpropion%20hydrochloride%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:46:28Z	C175	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=amfepramone	404	Not Found
+2026-12-18T03:46:29Z	C175	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=diethylpropion%20hydrochloride	404	Not Found
+2026-12-18T03:46:29Z	C175	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/91442/aids/TXT	200	4819
+2026-12-18T03:46:30Z	C175	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/91442/aids/TXT?aids_type=active	200	24
+2026-12-18T03:46:32Z	C020	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	10126
+2026-12-18T03:46:33Z	C020	kegg	https://rest.kegg.jp/find/compound/amfetamine	200	55
+2026-12-18T03:46:34Z	C020	kegg	https://rest.kegg.jp/find/compound/amphetamine	200	1817
+2026-12-18T03:46:34Z	C020	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=amfetamine	200	17190
+2026-12-18T03:46:36Z	C020	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22amfetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:46:37Z	C020	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22amphetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:46:37Z	C020	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=amfetamine	404	Not Found
+2026-12-18T03:46:38Z	C020	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=amphetamine	200	236
+2026-12-18T03:46:39Z	C020	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3007/aids/TXT	200	1784
+2026-12-18T03:46:40Z	C020	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3007/aids/TXT?aids_type=active	200	142
+2026-12-18T03:47:11Z	C125	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:47:15Z	C125	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3087
+2026-12-18T03:47:16Z	C125	kegg	https://rest.kegg.jp/find/compound/amineptine	200	1
+2026-12-18T03:47:16Z	C125	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=amineptine	200	31
+2026-12-18T03:47:18Z	C125	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22amineptine%22%7D%2C%20%22limit%22%3A%201000%7D	200	12086
+2026-12-18T03:47:18Z	C125	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=amineptine	404	Not Found
+2026-12-18T03:47:20Z	C125	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/34870/aids/TXT	200	6061
+2026-12-18T03:47:20Z	C125	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/34870/aids/TXT?aids_type=active	200	140
+2026-12-18T03:47:22Z	C101	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2623
+2026-12-18T03:47:23Z	C101	kegg	https://rest.kegg.jp/find/compound/aminorex	200	203
+2026-12-18T03:47:23Z	C101	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=aminorex	200	31
+2026-12-18T03:47:24Z	C101	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22aminorex%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:47:25Z	C101	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=aminorex	404	Not Found
+2026-12-18T03:47:26Z	C101	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16630/aids/TXT	200	476
+2026-12-18T03:47:27Z	C101	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16630/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:47:28Z	C006	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3478
+2026-12-18T03:47:29Z	C006	kegg	https://rest.kegg.jp/find/compound/amobarbital	200	19
+2026-12-18T03:47:29Z	C006	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=amobarbital	200	5645
+2026-12-18T03:47:31Z	C006	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22amobarbital%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:47:32Z	C006	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=amobarbital	200	273
+2026-12-18T03:47:32Z	C006	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2164/aids/TXT	200	6358
+2026-12-18T03:47:33Z	C006	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2164/aids/TXT?aids_type=active	200	5
+2026-12-18T03:47:35Z	C073	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2668
+2026-12-18T03:47:36Z	C073	kegg	https://rest.kegg.jp/find/compound/anileridine	200	1
+2026-12-18T03:47:36Z	C073	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=anileridine	200	31
+2026-12-18T03:47:37Z	C073	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22anileridine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:47:38Z	C073	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=anileridine	200	318
+2026-12-18T03:47:39Z	C073	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/8944/aids/TXT	200	3621
+2026-12-18T03:47:40Z	C073	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/8944/aids/TXT?aids_type=active	200	170
+2026-12-18T03:47:41Z	C007	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3250
+2026-12-18T03:47:42Z	C007	kegg	https://rest.kegg.jp/find/compound/barbital	200	341
+2026-12-18T03:47:43Z	C007	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=barbital	200	28723
+2026-12-18T03:47:44Z	C007	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22barbital%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:47:44Z	C007	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=barbital	200	250
+2026-12-18T03:47:45Z	C007	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2294/aids/TXT	200	5757
+2026-12-18T03:47:46Z	C007	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2294/aids/TXT?aids_type=active	200	45
+2026-12-18T03:48:17Z	C164	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:48:50Z	C164	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:49:26Z	C164	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:49:27Z	C164	kegg	https://rest.kegg.jp/find/compound/benzethidine	200	1
+2026-12-18T03:49:27Z	C164	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=benzethidine	200	31
+2026-12-18T03:49:28Z	C164	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22benzethidine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:49:29Z	C164	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=benzethidine	404	Not Found
+2026-12-18T03:49:30Z	C164	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62516/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:49:31Z	C164	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62516/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:50:02Z	C215	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:50:06Z	C215	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2612
+2026-12-18T03:50:06Z	C215	kegg	https://rest.kegg.jp/find/compound/benzfetamine	200	35
+2026-12-18T03:50:07Z	C215	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=benzfetamine	200	11046
+2026-12-18T03:50:08Z	C215	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22benzfetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:09Z	C215	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22benzphetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:10Z	C215	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=benzfetamine	404	Not Found
+2026-12-18T03:50:11Z	C215	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=benzphetamine	200	272
+2026-12-18T03:50:12Z	C215	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5311017/aids/TXT	200	579
+2026-12-18T03:50:13Z	C215	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5311017/aids/TXT?aids_type=active	200	61
+2026-12-18T03:50:14Z	C229	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2114
+2026-12-18T03:50:15Z	C229	kegg	https://rest.kegg.jp/find/compound/benzylmorphine	200	22
+2026-12-18T03:50:16Z	C229	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=benzylmorphine	200	31
+2026-12-18T03:50:17Z	C229	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22benzylmorphine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:17Z	C229	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=benzylmorphine	404	Not Found
+2026-12-18T03:50:18Z	C229	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5362507/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:50:19Z	C229	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5362507/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:50:20Z	C153	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2865
+2026-12-18T03:50:21Z	C153	kegg	https://rest.kegg.jp/find/compound/beta-hydroxy-3-methylfentanyl	200	117
+2026-12-18T03:50:22Z	C153	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=beta-hydroxy-3-methylfentanyl	200	31
+2026-12-18T03:50:22Z	C153	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=ohmefentanyl	200	31
+2026-12-18T03:50:24Z	C153	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22beta-hydroxy-3-methylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:25Z	C153	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22ohmefentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:26Z	C153	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=beta-hydroxy-3-methylfentanyl	404	Not Found
+2026-12-18T03:50:26Z	C153	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=ohmefentanyl	404	Not Found
+2026-12-18T03:50:27Z	C153	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62279/aids/TXT	200	67
+2026-12-18T03:50:28Z	C153	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62279/aids/TXT?aids_type=active	200	32
+2026-12-18T03:50:30Z	C152	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2065
+2026-12-18T03:50:31Z	C152	kegg	https://rest.kegg.jp/find/compound/beta-hydroxyfentanyl	200	85
+2026-12-18T03:50:31Z	C152	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=beta-hydroxyfentanyl	200	31
+2026-12-18T03:50:32Z	C152	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22beta-hydroxyfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:33Z	C152	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=beta-hydroxyfentanyl	404	Not Found
+2026-12-18T03:50:34Z	C152	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62278/aids/TXT	200	75
+2026-12-18T03:50:34Z	C152	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62278/aids/TXT?aids_type=active	200	8
+2026-12-18T03:50:36Z	C167	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2467
+2026-12-18T03:50:37Z	C167	kegg	https://rest.kegg.jp/find/compound/betacetylmethadol	200	1
+2026-12-18T03:50:38Z	C167	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=betacetylmethadol	200	31
+2026-12-18T03:50:39Z	C167	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22betacetylmethadol%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:39Z	C167	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=betacetylmethadol	404	Not Found
+2026-12-18T03:50:40Z	C167	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62710/aids/TXT	200	22
+2026-12-18T03:50:41Z	C167	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62710/aids/TXT?aids_type=active	200	14
+2026-12-18T03:50:43Z	C255	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1708
+2026-12-18T03:50:44Z	C255	kegg	https://rest.kegg.jp/find/compound/betameprodine	200	1
+2026-12-18T03:50:44Z	C255	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=betameprodine	200	31
+2026-12-18T03:50:46Z	C255	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22betameprodine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:46Z	C255	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=betameprodine	404	Not Found
+2026-12-18T03:50:47Z	C255	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12218309/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:50:47Z	C255	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12218309/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:50:49Z	C245	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2044
+2026-12-18T03:50:50Z	C245	kegg	https://rest.kegg.jp/find/compound/betamethadol	200	1
+2026-12-18T03:50:50Z	C245	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=betamethadol	200	31
+2026-12-18T03:50:51Z	C245	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22betamethadol%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:52Z	C245	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=betamethadol	404	Not Found
+2026-12-18T03:50:53Z	C245	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10064061/aids/TXT	200	47
+2026-12-18T03:50:54Z	C245	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10064061/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:50:56Z	C208	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1848
+2026-12-18T03:50:56Z	C208	kegg	https://rest.kegg.jp/find/compound/betaprodine	200	1
+2026-12-18T03:50:57Z	C208	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=betaprodine	200	31
+2026-12-18T03:50:58Z	C208	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22betaprodine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:50:59Z	C208	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=betaprodine	404	Not Found
+2026-12-18T03:51:00Z	C208	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5284516/aids/TXT	200	1205
+2026-12-18T03:51:01Z	C208	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5284516/aids/TXT?aids_type=active	200	15
+2026-12-18T03:51:32Z	C146	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:51:35Z	C146	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3100
+2026-12-18T03:51:36Z	C146	kegg	https://rest.kegg.jp/find/compound/bezitramide	200	1
+2026-12-18T03:51:36Z	C146	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=bezitramide	200	31
+2026-12-18T03:51:38Z	C146	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22bezitramide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:51:39Z	C146	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=bezitramide	404	Not Found
+2026-12-18T03:51:39Z	C146	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/61791/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:51:40Z	C146	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/61791/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:51:42Z	C149	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2777
+2026-12-18T03:51:43Z	C149	kegg	https://rest.kegg.jp/find/compound/brolamfetamine	200	1
+2026-12-18T03:51:44Z	C149	kegg	https://rest.kegg.jp/find/compound/2%205-dimethoxy-4-bromoamphetamine	200	1
+2026-12-18T03:51:44Z	C149	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=brolamfetamine	200	31
+2026-12-18T03:51:45Z	C149	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=2%2C5-dimethoxy-4-bromoamphetamine	200	31
+2026-12-18T03:51:46Z	C149	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22brolamfetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:51:47Z	C149	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%222%2C5-dimethoxy-4-bromoamphetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:51:48Z	C149	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=brolamfetamine	404	Not Found
+2026-12-18T03:51:49Z	C149	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=2%2C5-dimethoxy-4-bromoamphetamine	404	Not Found
+2026-12-18T03:51:49Z	C149	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62065/aids/TXT	200	614
+2026-12-18T03:51:50Z	C149	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62065/aids/TXT?aids_type=active	200	320
+2026-12-18T03:51:51Z	C008	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3459
+2026-12-18T03:51:52Z	C008	kegg	https://rest.kegg.jp/find/compound/bromazepam	200	1
+2026-12-18T03:51:53Z	C008	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=bromazepam	200	12240
+2026-12-18T03:51:54Z	C008	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22bromazepam%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:51:55Z	C008	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=bromazepam	200	283
+2026-12-18T03:51:55Z	C008	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2441/aids/TXT	200	929
+2026-12-18T03:51:56Z	C008	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2441/aids/TXT?aids_type=active	200	8
+2026-12-18T03:51:57Z	C308	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2517
+2026-12-18T03:51:58Z	C308	kegg	https://rest.kegg.jp/find/compound/brorphine	200	101
+2026-12-18T03:51:59Z	C308	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=brorphine	200	31
+2026-12-18T03:52:00Z	C308	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22brorphine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:52:01Z	C308	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=brorphine	404	Not Found
+2026-12-18T03:52:02Z	C308	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/145975294/aids/TXT	200	64
+2026-12-18T03:52:03Z	C308	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/145975294/aids/TXT?aids_type=active	200	16
+2026-12-18T03:52:04Z	C009	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	4295
+2026-12-18T03:52:05Z	C009	kegg	https://rest.kegg.jp/find/compound/brotizolam	200	1
+2026-12-18T03:52:05Z	C009	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=brotizolam	200	6600
+2026-12-18T03:52:07Z	C009	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22brotizolam%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:52:07Z	C009	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=brotizolam	200	125
+2026-12-18T03:52:08Z	C009	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2451/aids/TXT	200	1407
+2026-12-18T03:52:09Z	C009	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2451/aids/TXT?aids_type=active	200	185
+2026-12-18T03:52:11Z	C201	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2936
+2026-12-18T03:52:12Z	C201	kegg	https://rest.kegg.jp/find/compound/buprenorphine	200	21
+2026-12-18T03:52:12Z	C201	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=buprenorphine	200	5688
+2026-12-18T03:52:14Z	C201	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22buprenorphine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:52:14Z	C201	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=buprenorphine	200	445
+2026-12-18T03:52:15Z	C201	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/644073/aids/TXT	200	16
+2026-12-18T03:52:16Z	C201	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/644073/aids/TXT?aids_type=active	200	16
+2026-12-18T03:52:47Z	C011	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:53:21Z	C011	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:53:26Z	C011	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3336
+2026-12-18T03:53:27Z	C011	kegg	https://rest.kegg.jp/find/compound/butalbital	200	1
+2026-12-18T03:53:28Z	C011	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=butalbital	200	119058
+2026-12-18T03:53:29Z	C011	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22butalbital%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:53:30Z	C011	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=butalbital	200	277
+2026-12-18T03:53:31Z	C011	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2481/aids/TXT	200	1140
+2026-12-18T03:53:32Z	C011	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2481/aids/TXT?aids_type=active	200	5
+2026-12-18T03:53:34Z	C313	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1750
+2026-12-18T03:53:34Z	C313	kegg	https://rest.kegg.jp/find/compound/butonitazene	200	20
+2026-12-18T03:53:35Z	C313	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=butonitazene	200	31
+2026-12-18T03:53:36Z	C313	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22butonitazene%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:53:37Z	C313	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=butonitazene	404	Not Found
+2026-12-18T03:53:38Z	C313	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/156588955/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:53:39Z	C313	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/156588955/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:53:41Z	C200	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2606
+2026-12-18T03:53:41Z	C200	kegg	https://rest.kegg.jp/find/compound/butyrfentanyl	200	162
+2026-12-18T03:53:42Z	C200	kegg	https://rest.kegg.jp/find/compound/n-phenyl-n-%201-%202-phenylethyl%20-4-piperidinyl%20butanamide	400	Bad Request
+2026-12-18T03:53:43Z	C200	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=butyrfentanyl	200	31
+2026-12-18T03:53:43Z	C200	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=n-phenyl-n-%281-%282-phenylethyl%29-4-piperidinyl%29butanamide	200	31
+2026-12-18T03:53:45Z	C200	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22butyrfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:53:46Z	C200	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22n-phenyl-n-%281-%282-phenylethyl%29-4-piperidinyl%29butanamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:53:47Z	C200	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=butyrfentanyl	404	Not Found
+2026-12-18T03:53:47Z	C200	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=n-phenyl-n-%281-%282-phenylethyl%29-4-piperidinyl%29butanamide	404	Not Found
+2026-12-18T03:53:48Z	C200	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/621174/aids/TXT	200	16
+2026-12-18T03:53:49Z	C200	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/621174/aids/TXT?aids_type=active	200	8
+2026-12-18T03:54:21Z	C129	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:54:25Z	C129	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2476
+2026-12-18T03:54:26Z	C129	kegg	https://rest.kegg.jp/find/compound/camazepam	200	1
+2026-12-18T03:54:27Z	C129	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=camazepam	200	31
+2026-12-18T03:54:28Z	C129	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22camazepam%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:54:29Z	C129	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=camazepam	404	Not Found
+2026-12-18T03:54:30Z	C129	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/37367/aids/TXT	200	959
+2026-12-18T03:54:31Z	C129	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/37367/aids/TXT?aids_type=active	200	16
+2026-12-18T03:54:33Z	C150	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3317
+2026-12-18T03:54:34Z	C150	kegg	https://rest.kegg.jp/find/compound/carfentanil	200	1
+2026-12-18T03:54:34Z	C150	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=carfentanil	200	11659
+2026-12-18T03:54:36Z	C150	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22carfentanil%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:54:37Z	C150	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=carfentanil	200	332
+2026-12-18T03:54:37Z	C150	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62156/aids/TXT	200	219
+2026-12-18T03:54:38Z	C150	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62156/aids/TXT?aids_type=active	200	111
+2026-12-18T03:54:40Z	C012	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3317
+2026-12-18T03:54:41Z	C012	kegg	https://rest.kegg.jp/find/compound/carisoprodol	200	20
+2026-12-18T03:54:41Z	C012	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=carisoprodol	200	9275
+2026-12-18T03:54:42Z	C012	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22carisoprodol%22%7D%2C%20%22limit%22%3A%201000%7D	200	1362
+2026-12-18T03:54:43Z	C012	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=carisoprodol	200	278
+2026-12-18T03:54:44Z	C012	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2576/aids/TXT	200	14841
+2026-12-18T03:54:45Z	C012	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2576/aids/TXT?aids_type=active	200	99
+2026-12-18T03:55:16Z	C192	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:55:21Z	C192	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3131
+2026-12-18T03:55:22Z	C192	kegg	https://rest.kegg.jp/find/compound/cathine	200	50
+2026-12-18T03:55:22Z	C192	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cathine	200	31
+2026-12-18T03:55:24Z	C192	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cathine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:55:25Z	C192	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cathine	404	Not Found
+2026-12-18T03:55:26Z	C192	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/441457/aids/TXT	200	582
+2026-12-18T03:55:26Z	C192	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/441457/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:55:28Z	C151	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2054
+2026-12-18T03:55:29Z	C151	kegg	https://rest.kegg.jp/find/compound/cathinone	200	679
+2026-12-18T03:55:29Z	C151	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cathinone	200	31
+2026-12-18T03:55:31Z	C151	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cathinone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:55:32Z	C151	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cathinone	404	Not Found
+2026-12-18T03:55:33Z	C151	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62258/aids/TXT	200	120
+2026-12-18T03:55:34Z	C151	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62258/aids/TXT?aids_type=active	200	21
+2026-12-18T03:55:36Z	C013	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1274
+2026-12-18T03:55:37Z	C013	kegg	https://rest.kegg.jp/find/compound/chlordiazepoxide	200	1
+2026-12-18T03:55:38Z	C013	kegg	https://rest.kegg.jp/find/compound/7-chloro-2-%20methylimino%20-5-phenyl-2%203-dihydro-4h-1%204-benzodiazepin-4-ol	400	Bad Request
+2026-12-18T03:55:38Z	C013	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=chlordiazepoxide	200	9201
+2026-12-18T03:55:40Z	C013	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22chlordiazepoxide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2739
+2026-12-18T03:55:41Z	C013	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=chlordiazepoxide	200	295
+2026-12-18T03:55:41Z	C013	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2712/aids/TXT	200	7255
+2026-12-18T03:55:43Z	C013	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2712/aids/TXT?aids_type=active	200	297
+2026-12-18T03:56:14Z	C014	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:56:47Z	C014	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:56:53Z	C014	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	6370
+2026-12-18T03:56:54Z	C014	kegg	https://rest.kegg.jp/find/compound/clobazam	200	1
+2026-12-18T03:56:54Z	C014	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=clobazam	200	11539
+2026-12-18T03:56:56Z	C014	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22clobazam%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:56:57Z	C014	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=clobazam	200	286
+2026-12-18T03:56:57Z	C014	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2789/aids/TXT	200	2381
+2026-12-18T03:56:58Z	C014	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2789/aids/TXT?aids_type=active	200	16
+2026-12-18T03:57:00Z	C015	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	8969
+2026-12-18T03:57:01Z	C015	kegg	https://rest.kegg.jp/find/compound/clonazepam	200	1
+2026-12-18T03:57:01Z	C015	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=clonazepam	200	11539
+2026-12-18T03:57:03Z	C015	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22clonazepam%22%7D%2C%20%22limit%22%3A%201000%7D	200	21503
+2026-12-18T03:57:04Z	C015	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=clonazepam	200	307
+2026-12-18T03:57:05Z	C015	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2802/aids/TXT	200	3079
+2026-12-18T03:57:05Z	C015	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2802/aids/TXT?aids_type=active	200	111
+2026-12-18T03:57:07Z	C165	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2358
+2026-12-18T03:57:08Z	C165	kegg	https://rest.kegg.jp/find/compound/clonitazene	200	1
+2026-12-18T03:57:09Z	C165	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=clonitazene	200	31
+2026-12-18T03:57:10Z	C165	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22clonitazene%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:57:11Z	C165	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=clonitazene	404	Not Found
+2026-12-18T03:57:11Z	C165	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62528/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:57:12Z	C165	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62528/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:57:14Z	C016	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3157
+2026-12-18T03:57:15Z	C016	kegg	https://rest.kegg.jp/find/compound/clorazepate	200	36
+2026-12-18T03:57:15Z	C016	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=clorazepate	200	6493
+2026-12-18T03:57:17Z	C016	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22clorazepate%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:57:18Z	C016	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=clorazepate	200	312
+2026-12-18T03:57:19Z	C016	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2809/aids/TXT	200	365
+2026-12-18T03:57:20Z	C016	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2809/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:57:21Z	C017	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2599
+2026-12-18T03:57:22Z	C017	kegg	https://rest.kegg.jp/find/compound/clotiazepam	200	1
+2026-12-18T03:57:23Z	C017	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=clotiazepam	200	8233
+2026-12-18T03:57:24Z	C017	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22clotiazepam%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:57:25Z	C017	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=clotiazepam	200	293
+2026-12-18T03:57:25Z	C017	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2811/aids/TXT	200	206
+2026-12-18T03:57:26Z	C017	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2811/aids/TXT?aids_type=active	200	12
+2026-12-18T03:57:58Z	C018	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:58:01Z	C018	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3418
+2026-12-18T03:58:02Z	C018	kegg	https://rest.kegg.jp/find/compound/cloxazolam	200	1
+2026-12-18T03:58:03Z	C018	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cloxazolam	200	31
+2026-12-18T03:58:04Z	C018	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cloxazolam%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:58:05Z	C018	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cloxazolam	404	Not Found
+2026-12-18T03:58:07Z	C018	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2816/aids/TXT	200	3617
+2026-12-18T03:58:08Z	C018	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2816/aids/TXT?aids_type=active	200	133
+2026-12-18T03:58:09Z	C195	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	10817
+2026-12-18T03:58:10Z	C195	kegg	https://rest.kegg.jp/find/compound/cocaine	200	337
+2026-12-18T03:58:11Z	C195	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cocaine	200	11164
+2026-12-18T03:58:12Z	C195	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cocaine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:58:13Z	C195	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cocaine	200	324
+2026-12-18T03:58:14Z	C195	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/446220/aids/TXT	200	6188
+2026-12-18T03:58:15Z	C195	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/446220/aids/TXT?aids_type=active	200	3093
+2026-12-18T03:58:17Z	C207	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	11890
+2026-12-18T03:58:18Z	C207	kegg	https://rest.kegg.jp/find/compound/codeine	200	178
+2026-12-18T03:58:18Z	C207	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=codeine	200	19972
+2026-12-18T03:58:20Z	C207	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22codeine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:58:20Z	C207	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=codeine	200	355
+2026-12-18T03:58:21Z	C207	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5284371/aids/TXT	200	6259
+2026-12-18T03:58:23Z	C207	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5284371/aids/TXT?aids_type=active	200	257
+2026-12-18T03:58:54Z	C278	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:58:57Z	C278	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1317
+2026-12-18T03:58:58Z	C278	kegg	https://rest.kegg.jp/find/compound/codoxime	200	1
+2026-12-18T03:58:59Z	C278	kegg	https://rest.kegg.jp/find/compound/5alpha%20-4%205-epoxy-3-methoxy-17-methylmorphinan-6-ylidene%20amino%20oxy%20acetic%20acid	400	Bad Request
+2026-12-18T03:59:00Z	C278	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=codoxime	200	31
+2026-12-18T03:59:00Z	C278	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=%28%28%28%285alpha%29-4%2C5-epoxy-3-methoxy-17-methylmorphinan-6-ylidene%29amino%29oxy%29acetic%20acid	200	31
+2026-12-18T03:59:02Z	C278	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22codoxime%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:59:04Z	C278	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22%28%28%28%285alpha%29-4%2C5-epoxy-3-methoxy-17-methylmorphinan-6-ylidene%29amino%29oxy%29acetic%20acid%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:59:04Z	C278	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=codoxime	404	Not Found
+2026-12-18T03:59:05Z	C278	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=%28%28%28%285alpha%29-4%2C5-epoxy-3-methoxy-17-methylmorphinan-6-ylidene%29amino%29oxy%29acetic%20acid	404	Not Found
+2026-12-18T03:59:06Z	C278	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/57358582/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:59:08Z	C278	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/57358582/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:59:39Z	C251	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T03:59:43Z	C251	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1732
+2026-12-18T03:59:44Z	C251	kegg	https://rest.kegg.jp/find/compound/crotonylfentanyl	200	81
+2026-12-18T03:59:44Z	C251	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=crotonylfentanyl	200	31
+2026-12-18T03:59:45Z	C251	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=crotonyl%20fentanyl	200	31
+2026-12-18T03:59:46Z	C251	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22crotonylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:59:47Z	C251	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22crotonyl%20fentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:59:48Z	C251	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=crotonylfentanyl	404	Not Found
+2026-12-18T03:59:49Z	C251	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=crotonyl%20fentanyl	404	Not Found
+2026-12-18T03:59:50Z	C251	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10472960/aids/TXT	404	PUGREST.NotFound
+2026-12-18T03:59:51Z	C251	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10472960/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T03:59:52Z	C294	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1932
+2026-12-18T03:59:53Z	C294	kegg	https://rest.kegg.jp/find/compound/cumyl-4cn-binaca	200	124
+2026-12-18T03:59:54Z	C294	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cumyl-4cn-binaca	200	31
+2026-12-18T03:59:54Z	C294	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=1-%284-cyanobutyl%29-n-%282-phenylpropan-2-yl%29-1h-indazole-3-carboxamide	200	31
+2026-12-18T03:59:56Z	C294	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cumyl-4cn-binaca%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:59:57Z	C294	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%221-%284-cyanobutyl%29-n-%282-phenylpropan-2-yl%29-1h-indazole-3-carboxamide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T03:59:58Z	C294	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cumyl-4cn-binaca	404	Not Found
+2026-12-18T03:59:58Z	C294	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=1-%284-cyanobutyl%29-n-%282-phenylpropan-2-yl%29-1h-indazole-3-carboxamide	404	Not Found
+2026-12-18T03:59:59Z	C294	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/117650402/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:00:00Z	C294	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/117650402/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:00:01Z	C301	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1765
+2026-12-18T04:00:02Z	C301	kegg	https://rest.kegg.jp/find/compound/cumyl-pegaclone	200	97
+2026-12-18T04:00:02Z	C301	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cumyl-pegaclone	200	31
+2026-12-18T04:00:04Z	C301	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cumyl-pegaclone%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:00:05Z	C301	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cumyl-pegaclone	404	Not Found
+2026-12-18T04:00:05Z	C301	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/134818034/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:00:06Z	C301	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/134818034/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:00:08Z	C061	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2810
+2026-12-18T04:00:09Z	C061	kegg	https://rest.kegg.jp/find/compound/cyclobarbital	200	1
+2026-12-18T04:00:09Z	C061	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cyclobarbital	200	31
+2026-12-18T04:00:11Z	C061	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cyclobarbital%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:00:11Z	C061	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cyclobarbital	404	Not Found
+2026-12-18T04:00:12Z	C061	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5838/aids/TXT	200	110
+2026-12-18T04:00:13Z	C061	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5838/aids/TXT?aids_type=active	200	5
+2026-12-18T04:00:44Z	C303	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:01:17Z	C303	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:01:52Z	C303	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:01:53Z	C303	kegg	https://rest.kegg.jp/find/compound/cyclopropylfentanyl	200	90
+2026-12-18T04:01:54Z	C303	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=cyclopropylfentanyl	200	31
+2026-12-18T04:01:55Z	C303	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22cyclopropylfentanyl%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:01:56Z	C303	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=cyclopropylfentanyl	404	Not Found
+2026-12-18T04:01:57Z	C303	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/137332271/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:01:58Z	C303	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/137332271/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:02:00Z	C103	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3071
+2026-12-18T04:02:01Z	C103	kegg	https://rest.kegg.jp/find/compound/delorazepam	200	1
+2026-12-18T04:02:02Z	C103	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=delorazepam	200	10122
+2026-12-18T04:02:03Z	C103	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22delorazepam%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:02:04Z	C103	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=delorazepam	404	Not Found
+2026-12-18T04:02:05Z	C103	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/17925/aids/TXT	200	572
+2026-12-18T04:02:06Z	C103	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/17925/aids/TXT?aids_type=active	200	6
+2026-12-18T04:02:37Z	C223	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:03:11Z	C223	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:03:16Z	C223	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2794
+2026-12-18T04:03:17Z	C223	kegg	https://rest.kegg.jp/find/compound/desomorphine	200	1
+2026-12-18T04:03:18Z	C223	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=desomorphine	200	31
+2026-12-18T04:03:19Z	C223	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22desomorphine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:03:20Z	C223	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=desomorphine	404	Not Found
+2026-12-18T04:03:21Z	C223	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5362456/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:03:21Z	C223	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5362456/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:03:23Z	C064	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2380
+2026-12-18T04:03:24Z	C064	kegg	https://rest.kegg.jp/find/compound/det	200	1264
+2026-12-18T04:03:25Z	C064	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=det	200	19142
+2026-12-18T04:03:26Z	C064	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22det%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:03:27Z	C064	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22n%2Cn-diethyltryptamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:03:28Z	C064	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=det	404	Not Found
+2026-12-18T04:03:29Z	C064	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=n%2Cn-diethyltryptamine	404	Not Found
+2026-12-18T04:03:30Z	C064	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6090/aids/TXT	200	116
+2026-12-18T04:03:30Z	C064	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6090/aids/TXT?aids_type=active	200	32
+2026-12-18T04:03:32Z	C060	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	11048
+2026-12-18T04:03:33Z	C060	kegg	https://rest.kegg.jp/find/compound/dexamfetamine	200	55
+2026-12-18T04:03:33Z	C060	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dexamfetamine	200	17190
+2026-12-18T04:03:34Z	C060	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dexamfetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:03:35Z	C060	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dextroamphetamine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:03:36Z	C060	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dexamfetamine	404	Not Found
+2026-12-18T04:03:37Z	C060	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dextroamphetamine	200	242
+2026-12-18T04:03:38Z	C060	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5826/aids/TXT	200	1044
+2026-12-18T04:03:39Z	C060	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5826/aids/TXT?aids_type=active	200	293
+2026-12-18T04:04:11Z	C178	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:04:44Z	C178	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:04:51Z	C178	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2592
+2026-12-18T04:04:52Z	C178	kegg	https://rest.kegg.jp/find/compound/dextromoramide	200	1
+2026-12-18T04:04:52Z	C178	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dextromoramide	200	31
+2026-12-18T04:04:53Z	C178	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dextromoramide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:04:54Z	C178	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dextromoramide	404	Not Found
+2026-12-18T04:04:55Z	C178	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/92943/aids/TXT	200	13
+2026-12-18T04:04:56Z	C178	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/92943/aids/TXT?aids_type=active	200	5
+2026-12-18T04:05:27Z	C083	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:06:00Z	C083	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:06:36Z	C083	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:06:37Z	C083	kegg	https://rest.kegg.jp/find/compound/dextropropoxyphene	200	1
+2026-12-18T04:06:37Z	C083	kegg	https://rest.kegg.jp/find/compound/propoxyphene	200	20
+2026-12-18T04:06:38Z	C083	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dextropropoxyphene	200	6287
+2026-12-18T04:06:39Z	C083	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dextropropoxyphene%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:06:41Z	C083	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22propoxyphene%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:06:42Z	C083	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dextropropoxyphene	200	133
+2026-12-18T04:06:43Z	C083	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10100/aids/TXT	200	1725
+2026-12-18T04:06:44Z	C083	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10100/aids/TXT?aids_type=active	200	61
+2026-12-18T04:06:45Z	C159	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2313
+2026-12-18T04:06:46Z	C159	kegg	https://rest.kegg.jp/find/compound/diampromide	200	1
+2026-12-18T04:06:47Z	C159	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=diampromide	200	31
+2026-12-18T04:06:48Z	C159	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22diampromide%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:06:49Z	C159	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=diampromide	404	Not Found
+2026-12-18T04:06:50Z	C159	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62370/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:06:51Z	C159	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/62370/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:06:52Z	C022	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	14489
+2026-12-18T04:06:53Z	C022	kegg	https://rest.kegg.jp/find/compound/diazepam	200	224
+2026-12-18T04:06:54Z	C022	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=diazepam	200	10668
+2026-12-18T04:06:56Z	C022	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22diazepam%22%7D%2C%20%22limit%22%3A%201000%7D	200	15998
+2026-12-18T04:06:57Z	C022	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=diazepam	200	279
+2026-12-18T04:06:57Z	C022	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3016/aids/TXT	200	19414
+2026-12-18T04:06:59Z	C022	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3016/aids/TXT?aids_type=active	200	1948
+2026-12-18T04:07:02Z	C068	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1981
+2026-12-18T04:07:03Z	C068	kegg	https://rest.kegg.jp/find/compound/diethylthiambutene	200	1
+2026-12-18T04:07:03Z	C068	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=diethylthiambutene	200	31
+2026-12-18T04:07:05Z	C068	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22diethylthiambutene%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:07:06Z	C068	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=diethylthiambutene	404	Not Found
+2026-12-18T04:07:07Z	C068	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6833/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:07:07Z	C068	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6833/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:07:09Z	C124	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	3056
+2026-12-18T04:07:10Z	C124	kegg	https://rest.kegg.jp/find/compound/difenoxin	200	17
+2026-12-18T04:07:10Z	C124	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=difenoxin	200	31
+2026-12-18T04:07:12Z	C124	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22difenoxin%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:07:12Z	C124	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=difenoxin	404	Not Found
+2026-12-18T04:07:13Z	C124	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/34328/aids/TXT	200	21
+2026-12-18T04:07:14Z	C124	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/34328/aids/TXT?aids_type=active	200	5
+2026-12-18T04:07:15Z	C209	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2720
+2026-12-18T04:07:16Z	C209	kegg	https://rest.kegg.jp/find/compound/dihydrocodeine	200	1
+2026-12-18T04:07:17Z	C209	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dihydrocodeine	200	6255
+2026-12-18T04:07:18Z	C209	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dihydrocodeine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:07:19Z	C209	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dihydrocodeine	200	142
+2026-12-18T04:07:20Z	C209	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5284543/aids/TXT	200	511
+2026-12-18T04:07:20Z	C209	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5284543/aids/TXT?aids_type=active	200	5
+2026-12-18T04:07:52Z	C184	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:07:55Z	C184	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	1994
+2026-12-18T04:07:56Z	C184	kegg	https://rest.kegg.jp/find/compound/dihydroetorphine	200	110
+2026-12-18T04:07:57Z	C184	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dihydroetorphine	200	31
+2026-12-18T04:07:58Z	C184	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dihydroetorphine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:07:59Z	C184	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dihydroetorphine	404	Not Found
+2026-12-18T04:08:00Z	C184	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/107765/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:08:01Z	C184	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/107765/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:08:32Z	C221	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:08:36Z	C221	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2969
+2026-12-18T04:08:37Z	C221	kegg	https://rest.kegg.jp/find/compound/dihydromorphine	200	23
+2026-12-18T04:08:38Z	C221	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dihydromorphine	200	31
+2026-12-18T04:08:39Z	C221	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dihydromorphine%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:08:40Z	C221	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dihydromorphine	200	136
+2026-12-18T04:08:40Z	C221	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5359421/aids/TXT	200	4751
+2026-12-18T04:08:41Z	C221	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5359421/aids/TXT?aids_type=active	200	99
+2026-12-18T04:08:43Z	C102	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2307
+2026-12-18T04:08:44Z	C102	kegg	https://rest.kegg.jp/find/compound/dimenoxadol	200	1
+2026-12-18T04:08:45Z	C102	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dimenoxadol	200	31
+2026-12-18T04:08:46Z	C102	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dimenoxadol%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:08:47Z	C102	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dimenoxadol	404	Not Found
+2026-12-18T04:08:48Z	C102	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/17036/aids/TXT	200	3540
+2026-12-18T04:08:48Z	C102	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/17036/aids/TXT?aids_type=active	200	200
+2026-12-18T04:08:51Z	C113	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2640
+2026-12-18T04:08:52Z	C113	kegg	https://rest.kegg.jp/find/compound/dimepheptanol	200	1
+2026-12-18T04:08:53Z	C113	kegg	https://rest.kegg.jp/find/compound/3-heptanol%206-%20dimethylamino%20-4%204-diphenyl-	400	Bad Request
+2026-12-18T04:08:54Z	C113	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dimepheptanol	200	6588
+2026-12-18T04:08:55Z	C113	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dimepheptanol%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:08:56Z	C113	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%223-heptanol%2C%206-%28dimethylamino%29-4%2C4-diphenyl-%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:08:57Z	C113	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dimepheptanol	404	Not Found
+2026-12-18T04:08:58Z	C113	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=3-heptanol%2C%206-%28dimethylamino%29-4%2C4-diphenyl-	404	Not Found
+2026-12-18T04:08:59Z	C113	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/28397/aids/TXT	200	16
+2026-12-18T04:09:00Z	C113	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/28397/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:09:31Z	C088	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	ERR	TimeoutError: The read operation timed out
+2026-12-18T04:09:36Z	C088	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2413
+2026-12-18T04:09:37Z	C088	kegg	https://rest.kegg.jp/find/compound/dimethylthiambutene	200	1
+2026-12-18T04:09:38Z	C088	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dimethylthiambutene	200	31
+2026-12-18T04:09:39Z	C088	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dimethylthiambutene%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:09:40Z	C088	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dimethylthiambutene	404	Not Found
+2026-12-18T04:09:40Z	C088	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10668/aids/TXT	404	PUGREST.NotFound
+2026-12-18T04:09:41Z	C088	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10668/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:09:43Z	C134	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2341
+2026-12-18T04:09:43Z	C134	kegg	https://rest.kegg.jp/find/compound/dioxaphetyl%20butyrate	200	1
+2026-12-18T04:09:44Z	C134	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=dioxaphetyl%20butyrate	200	31
+2026-12-18T04:09:45Z	C134	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22dioxaphetyl%20butyrate%22%7D%2C%20%22limit%22%3A%201000%7D	200	2
+2026-12-18T04:09:46Z	C134	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=dioxaphetyl%20butyrate	404	Not Found
+2026-12-18T04:09:47Z	C134	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/48194/aids/TXT	200	8
+2026-12-18T04:09:48Z	C134	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/48194/aids/TXT?aids_type=active	404	PUGREST.NotFound
+2026-12-18T04:09:50Z	C094	unichem	https://www.ebi.ac.uk/unichem/api/v1/compounds	200	2976
+2026-12-18T04:09:51Z	C094	kegg	https://rest.kegg.jp/find/compound/diphenoxylate	200	21
+2026-12-18T04:09:51Z	C094	clinicaltrials	https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&query.intr=diphenoxylate	200	12313
+2026-12-18T04:09:53Z	C094	ilincs	https://www.ilincs.org/api/SignatureMeta?filter=%7B%22where%22%3A%20%7B%22compound%22%3A%20%22diphenoxylate%22%7D%2C%20%22limit%22%3A%201000%7D	200	2747
+2026-12-18T04:09:53Z	C094	clinpgx	https://api.clinpgx.org/v1/data/chemical?view=base&name=diphenoxylate	200	360
+2026-12-18T04:09:54Z	C094	pubchem_all	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13505/aids/TXT	200	291
+2026-12-18T04:09:55Z	C094	pubchem_active	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13505/aids/TXT?aids_type=active	200	46

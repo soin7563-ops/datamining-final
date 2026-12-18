@@ -1,0 +1,321 @@
+﻿compound_id,name_inn,cid,cas_incb,ctd_mesh_id,match_method,ctd_name,verdict,evidence,use
+C001,METAMFETAMINE RACEMATE,1206,7632-10-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C002,methcathinone,1576,,C047806,name_exact,monomethylpropion,verified,CID 일치 1576,True
+C003,TENAMFETAMINE,1614,,D015104,name_exact,"3,4-Methylenedioxyamphetamine",verified,CID 일치 1614,True
+C004,MDMA,1615,,D018817,name_exact,"N-Methyl-3,4-methylenedioxyamphetamine",verified,역조회 CID 일치 1615,True
+C005,ALPRAZOLAM,2118,28981-97-7,D000525,cas,Alprazolam,verified,CID 일치 2118,True
+C006,AMOBARBITAL,2164,57-43-2,D000654,cas,Amobarbital,verified,CAS 일치 57-43-2,True
+C007,BARBITAL,2294,57-44-3,D001462,cas,Barbital,verified,CID 일치 2294,True
+C008,BROMAZEPAM,2441,1812-30-2,D001960,cas,Bromazepam,verified,CID 일치 2441,True
+C009,BROTIZOLAM,2451,57801-81-7,C020960,name_exact,brotizolam,verified,CID 일치 2451,True
+C010,SECBUTABARBITAL,2479,125-40-6,C084833,cas,secbutabarbital,verified,CAS 일치 125-40-6,True
+C011,BUTALBITAL,2481,77-26-9,C004470,cas,butalbital,verified,CAS 일치 77-26-9,True
+C012,CARISOPRODOL,2576,78-44-4,D002328,cas,Carisoprodol,verified,CID 일치 2576,True
+C013,CHLORDIAZEPOXIDE,2712,58-25-3,D002707,cas,Chlordiazepoxide,verified,CAS 일치 58-25-3,True
+C014,CLOBAZAM,2789,22316-47-8,D000078306,cas,Clobazam,verified,CID 일치 2789,True
+C015,CLONAZEPAM,2802,1622-61-3,D002998,cas,Clonazepam,verified,CID 일치 2802,True
+C016,CLORAZEPATE,2809,23887-31-2,D003009,name_exact,Clorazepate Dipotassium,conflict,CAS 우리=23887-31-2 CTD=57109-90-7,False
+C017,CLOTIAZEPAM,2811,33671-46-4,C084599,cas,clotiazepam,verified,CID 일치 2811,True
+C018,CLOXAZOLAM,2816,24166-13-0,C005522,cas,cloxazolam,verified,CID 일치 2816,True
+C019,NORDAZEPAM,2997,1088-11-5,D003708,cas,Nordazepam,verified,CID 일치 2997,True
+C020,AMFETAMINE,3007,300-62-9,D000661,cas,Amphetamine,verified,CAS 일치 300-62-9,True
+C021,RACEMETHORPHAN4,3008,510-53-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C022,DIAZEPAM,3016,439-14-5,D003975,cas,Diazepam,verified,CID 일치 3016,True
+C023,ESTAZOLAM,3261,29975-16-4,D004949,cas,Estazolam,verified,CID 일치 3261,True
+C024,ETHINAMATE,3284,126-52-3,C100198,cas,ethinamate,verified,CAS 일치 126-52-3,True
+C025,ETHYL LOFLAZEPATE,3299,29177-84-2,C029617,cas,ethyl loflazepate,verified,CID 일치 3299,True
+C026,ETIZOLAM,3307,40054-69-1,C044610,cas,etizolam,verified,CID 일치 3307,True
+C027,FENTANYL,3345,437-38-7,D005283,cas,Fentanyl,verified,CAS 일치 437-38-7,True
+C028,FLUDIAZEPAM,3369,3900-31-0,C006107,cas,fludiazepam,verified,CAS 일치 3900-31-0,True
+C029,FLUNITRAZEPAM,3380,1622-62-4,D005445,cas,Flunitrazepam,verified,CID 일치 3380,True
+C030,FLURAZEPAM,3393,17617-23-1,D005479,cas,Flurazepam,verified,CAS 일치 17617-23-1,True
+C031,GLUTETHIMIDE,3487,77-21-4,D005984,cas,Glutethimide,verified,CID 일치 3487,True
+C032,HALOXAZOLAM,3563,59128-97-1,C018779,cas,haloxazolam,verified,CAS 일치 59128-97-1,True
+C033,RACEMORPHAN4,3918,297-90-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C034,LORAZEPAM,3958,846-49-1,D008140,cas,Lorazepam,verified,CID 일치 3958,True
+C035,MAZINDOL,4020,22232-71-9,D008454,cas,Mazindol,verified,CID 일치 4020,True
+C036,MEDAZEPAM,4041,2898-12-6,D008472,cas,Medazepam,verified,CAS 일치 2898-12-6,True
+C037,PETHIDINE,4058,57-42-1,D008614,cas,Meperidine,verified,CAS 일치 57-42-1,True
+C038,MEPROBAMATE,4064,57-53-4,D008620,cas,Meprobamate,verified,CID 일치 4064,True
+C039,mescaline,4076,,D008635,name_exact,Mescaline,verified,CID 일치 4076,True
+C040,METHADONE,4095,76-99-3,D008691,cas,Methadone,verified,CAS 일치 76-99-3,True
+C041,METHYLPHENIDATE,4158,113-45-1,D008774,cas,Methylphenidate,verified,CAS 일치 113-45-1,True
+C042,METHYPRYLON,4162,125-64-4,C084583,name_exact,methyprylon,verified,역조회 CID 일치 4162,True
+C043,MIDAZOLAM,4192,59467-70-8,D008874,cas,Midazolam,verified,CAS 일치 59467-70-8,True
+C044,NIMETAZEPAM,4496,2011-67-8,C002714,cas,nimetazepam,verified,CID 일치 4496,True
+C045,NITRAZEPAM,4506,146-22-5,D009567,cas,Nitrazepam,verified,CID 일치 4506,True
+C046,OXAZEPAM,4616,604-75-1,D010076,cas,Oxazepam,verified,CID 일치 4616,True
+C047,OXAZOLAM,4617,24143-17-7,C000425,cas,oxazolam,verified,CAS 일치 24143-17-7,True
+C048,PEMOLINE,4723,2152-34-3,D010389,cas,Pemoline,verified,CID 일치 4723,True
+C049,PENTOBARBITAL,4737,76-74-4,D010424,cas,Pentobarbital,conflict,CID 우리=4737 CTD=23676152,False
+C050,PHENMETRAZINE,4762,134-49-6,D010633,cas,Phenmetrazine,verified,CAS 일치 134-49-6,True
+C051,PHENOBARBITAL,4763,50-06-6,D010634,cas,Phenobarbital,verified,CAS 일치 50-06-6,True
+C052,PHENTERMINE,4771,122-09-8,D010645,cas,Phentermine,verified,CAS 일치 122-09-8,True
+C053,PRAZEPAM,4890,2955-38-6,D011222,cas,Prazepam,verified,CID 일치 4890,True
+C054,"psilocine, psilotsin",4980,,C009105,name_exact,psilocin,verified,역조회 CID 일치 4980,True
+C055,SECOBARBITAL,5193,76-73-3,D012631,cas,Secobarbital,verified,CAS 일치 76-73-3,True
+C056,TEMAZEPAM,5391,846-50-4,D013693,cas,Temazepam,verified,CID 일치 5391,True
+C057,TRIAZOLAM,5556,28911-01-5,D014229,cas,Triazolam,verified,CID 일치 5556,True
+C058,ZOLPIDEM,5732,82626-48-0,D000077334,name_exact,Zolpidem,verified,역조회 CID 일치 5732,True
+C059,(+)-LYSERGIDE,5761,,D008238,name_exact,Lysergic Acid Diethylamide,verified,역조회 CID 일치 5761,True
+C060,DEXAMFETAMINE,5826,51-64-9,D003913,cas,Dextroamphetamine,verified,CAS 일치 51-64-9,True
+C061,CYCLOBARBITAL,5838,52-31-3,C084639,cas,cyclobarbital,verified,CID 일치 5838,True
+C062,ALLOBARBITAL,5842,52-43-7,C084828,cas,allobarbital,verified,CID 일치 5842,True
+C063,DMT,6089,,C004782,name_exact,dimethyl 4-phthalate,backcheck_failed,역조회 우리=6089 'dimethyl 4-phthalate'=8441,False
+C064,DET,6090,,D003671,name_exact,DEET,backcheck_failed,역조회 우리=6090 'DEET'=4284,False
+C065,METHAQUALONE,6292,72-44-6,D008702,cas,Methaqualone,verified,CAS 일치 72-44-6,True
+C066,PHENCYCLIDINE,6468,77-10-1,D010622,cas,Phencyclidine,verified,CAS 일치 77-10-1,True
+C067,butobarbital,6473,77-28-1,C027712,cas,butobarbital,verified,CID 일치 6473,True
+C068,DIETHYLTHIAMBUTENE,6833,86-14-6,C100144,cas,thiambutene,verified,CAS 일치 86-14-6,True
+C069,METHYLPHENOBARBITAL,8271,115-38-8,D008618,cas,Mephobarbital,verified,CID 일치 8271,True
+C070,parahexyl,8334,,C005747,name_exact,synhexyl,verified,역조회 CID 일치 8334,True
+C071,ETRYPTAMINE,8367,,C038034,name_exact,etryptamine,verified,역조회 CID 일치 8367,True
+C072,PHENAMPROMIDE,8523,129-83-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C073,ANILERIDINE,8944,144-14-9,C100232,cas,anileridine,verified,CAS 일치 144-14-9,True
+C074,PIRITRAMIDE,9331,302-41-0,D010892,cas,Pirinitramide,verified,CID 일치 9331,True
+C075,MECLOQUALONE,9567,340-57-8,C100281,cas,mecloqualone,verified,CAS 일치 340-57-8,True
+C076,RACEMORAMIDE,9648,545-59-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C077,ETILAMFETAMINE,9982,457-87-4,C016434,cas,ethylamphetamine,verified,CAS 일치 457-87-4,True
+C078,"4-fluoroamphetamine, 4-FA",9986,459-02-9,C040639,cas,4-fluoroamphetamine,verified,CAS 일치 459-02-9,True
+C079,ISOMETHADONE,10072,466-40-0,C008191,cas,isomethadone,verified,CAS 일치 466-40-0,True
+C080,PIPRADROL,10083,467-60-7,C084823,cas,pipradrol,verified,CAS 일치 467-60-7,True
+C081,PHENADOXONE,10089,467-84-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C082,NORMETHADONE,10090,467-85-6,C005845,cas,normethadone,verified,CAS 일치 467-85-6,True
+C083,DEXTROPROPOXYPHENE,10100,469-62-5,D011431,cas,Dextropropoxyphene,verified,CAS 일치 469-62-5,True
+C084,KETOBEMIDONE,10101,469-79-4,C012394,cas,ketobemidone,verified,CAS 일치 469-79-4,True
+C085,gamma-HYDROXYBUTIRIC ACID,10413,591-81-1,C111420,cas,4-hydroxybutyric acid,verified,CID 일치 10413,True
+C086,ACETYLMETHADOL,10517,509-74-0,D008692,cas,Methadyl Acetate,verified,CAS 일치 509-74-0,True
+C087,PSILOCYBINE,10624,,D011562,name_exact,Psilocybin,verified,CID 일치 10624,True
+C088,DIMETHYLTHIAMBUTENE,10668,524-84-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C089,METAMFETAMINE,10836,537-46-2,D008694,cas,Methamphetamine,verified,CAS 일치 537-46-2,True
+C090,PHENOPERIDINE,11226,562-26-5,D010638,cas,Phenoperidine,verified,CAS 일치 562-26-5,True
+C091,LORMETAZEPAM,13314,848-75-9,C023842,cas,lormetazepam,verified,CID 일치 13314,True
+C092,DIPIPANONE,13331,467-83-4,C007527,cas,dipipanone,verified,CAS 일치 467-83-4,True
+C093,ETONITAZENE,13493,911-65-9,C084835,cas,etonitazene,verified,CID 일치 13493,True
+C094,DIPHENOXYLATE,13505,915-30-0,D004157,cas,Diphenoxylate,verified,CAS 일치 915-30-0,True
+C095,PYROVALERONE,14373,3563-49-3,C005719,cas,pyrovalerone,verified,CAS 일치 3563-49-3,True
+C096,FENCAMFAMIN,14584,1209-98-9,C020900,cas,fencamfamine,verified,CAS 일치 1209-98-9,True
+C097,PHENAZOCINE,14707,127-35-5,D010620,cas,Phenazocine,verified,CAS 일치 127-35-5,True
+C098,NORACYMETHADOL,15129,1477-39-0,C020783,cas,paracymethadol,verified,CAS 일치 1477-39-0,True
+C099,TETRAHYDRO-CANNABINOL,16078,6465-30-1;1972-08-3,D013759,name_exact,Dronabinol,verified,CID 일치 16078,True
+C100,ETICYCLIDINE,16622,,C023851,name_exact,N-ethyl-1-phenylcyclohexylamine,verified,역조회 CID 일치 16622,True
+C101,AMINOREX,16630,2207-50-3,D000635,cas,Aminorex,verified,CID 일치 16630,True
+C102,DIMENOXADOL,17036,509-78-4,C005016,cas,dimenoxadol,verified,CAS 일치 509-78-4,True
+C103,DELORAZEPAM,17925,2894-67-9,C013434,cas,chlordesmethyldiazepam,verified,CID 일치 17925,True
+C104,FENETYLLINE,19527,3736-08-1,C004518,cas,fenethylline,verified,CAS 일치 3736-08-1,True
+C105,MEFENOREX,21777,17243-57-1,C000450,cas,mefenorex,verified,CAS 일치 17243-57-1,True
+C106,PIMINODINE,21950,13495-09-5,C470591,cas,piminodine,verified,CAS 일치 13495-09-5,True
+C107,ALPHACETYLMETHADOL,22308,17199-58-5,D008692,name_exact,Methadyl Acetate,conflict,CAS 우리=17199-58-5 CTD=509-74-0,False
+C108,NORPIPANONE,22391,561-48-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C109,TETRAZEPAM,25215,10379-14-3,C005245,name_exact,tetrazepam,verified,CID 일치 25215,True
+C110,MMDA,26175,,C008534,name_exact,MMDA,verified,역조회 CID 일치 26175,True
+C111,PROPIRAM,26216,15686-91-6,C002107,cas,propiram,verified,CAS 일치 15686-91-6,True
+C112,DOET,27402,,C001014,name_exact,"2,5-dimethoxy-4-ethylamphetamine",verified,역조회 CID 일치 27402,True
+C113,DIMEPHEPTANOL,28397,545-90-4,D008692,name_exact,Methadyl Acetate,conflict,CAS 우리=545-90-4 CTD=509-74-0,False
+C114,TILIDINE,30131,20380-58-9,D013993,cas,Tilidine,verified,CAS 일치 20380-58-9,True
+C115,PHENDIMETRAZINE,30487,634-03-7,C100294,name_exact,phendimetrazine,conflict,CAS 우리=634-03-7 CTD=21784-30-5,False
+C116,TMA,31016,,C015559,name_exact,trimellitic anhydride,backcheck_failed,역조회 우리=31016 'trimellitic anhydride'=11089,False
+C117,METHADONE INTERMEDIATE,31331,125-79-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C118,HALAZEPAM,31640,23092-17-3,C010175,name_exact,halazepam,verified,CID 일치 31640,True
+C119,PMA,31721,,D010662,name_exact,Phenylmercuric Acetate,conflict,CID 우리=31721 CTD=16682730,False
+C120,PETHIDINE INTERMEDIATE B,32414,77-17-8,C002752,cas,normeperidine,verified,CAS 일치 77-17-8,True
+C121,LEVAMFETAMINE,32893,156-34-3,D000661,name_exact,Amphetamine,conflict,CAS 우리=156-34-3 CTD=300-62-9,False
+C122,ALLYLPRODINE,32938,25384-17-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C123,KETAZOLAM,33746,27223-35-4,C002072,cas,ketazolam,verified,CAS 일치 27223-35-4,True
+C124,DIFENOXIN,34328,28782-42-5,C100010,cas,difenoxin,verified,CAS 일치 28782-42-5,True
+C125,AMINEPTINE,34870,57574-09-1,C011597,name_exact,amineptin,verified,역조회 CID 일치 34870,True
+C126,DMHP,36276,,C007472,name_exact,"3-(1,2-dimethylheptyl)-7,8,9,10-tetrahydro-6,6,9-trimethyl-6H-dibenzo(b,d)pyran-1-ol",verified,역조회 CID 일치 36276,True
+C127,LEVMETAMFETAMINE,36604,33817-09-3,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C128,ZIPEPROL,36910,34758-83-3,C013341,cas,zipeprol,verified,CAS 일치 34758-83-3,True
+C129,CAMAZEPAM,37367,36104-80-0,C084596,cas,camazepam,verified,CAS 일치 36104-80-0,True
+C130,"phenazepam, fenazepam",40113,51753-57-2,C017928,cas,phenazepam,verified,CAS 일치 51753-57-2,True
+C131,PINAZEPAM,40391,52463-83-9,C010763,name_exact,pinazepam,verified,역조회 CID 일치 40391,True
+C132,SUFENTANIL,41693,56030-54-7,D017409,cas,Sufentanil,verified,CAS 일치 56030-54-7,True
+C133,ETHYLMETHYLTHIAMBUTENE,46424,441-61-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C134,DIOXAPHETYL BUTYRATE,48194,467-86-7,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C135,ALFENTANIL,51263,71195-58-9,D015760,cas,Alfentanil,verified,CAS 일치 71195-58-9,True
+C136,OCFENTANIL,60575,101343-69-5,C071395,cas,ocfentanil,verified,CAS 일치 101343-69-5,True
+C137,REMIFENTANIL,60815,132875-61-7,D000077208,name_exact,Remifentanil,verified,역조회 CID 일치 60815,True
+C138,PROHEPTAZINE,60969,77-14-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C139,PEPAP,60977,64-52-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C140,ALPHAMEPRODINE,61119,468-51-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C141,HYDROXYPETHIDINE,61120,468-56-4,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C142,MORPHERIDINE,61121,469-81-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C143,ETOXERIDINE,61122,469-82-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C144,FURETHIDINE,61306,2385-81-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C145,MPPP,61583,13147-09-6,C026733,cas,4-propionyloxy-4-phenyl-N-methylpiperidine,verified,CID 일치 61583,True
+C146,BEZITRAMIDE,61791,15301-48-1,C004461,name_exact,bezitramide,verified,역조회 CID 일치 61791,True
+C147,FENPROPOREX,61810,16397-28-7,C026013,cas,fenproporex,verified,CID 일치 61810,True
+C148,3-METHYLFENTANYL,61996,42045-86-3,C030592,cas,3-methylfentanyl,verified,CAS 일치 42045-86-3,True
+C149,BROLAMFETAMINE,62065,,C003943,name_exact,"2,5-dimethoxy-4-bromoamphetamine",verified,CID 일치 62065,True
+C150,CARFENTANIL,62156,59708-52-0,C017114,cas,carfentanil,verified,CAS 일치 59708-52-0,True
+C151,CATHINONE,62258,,C023665,name_exact,cathinone,verified,역조회 CID 일치 62258,True
+C152,BETA-HYDROXYFENTANYL,62278,78995-10-5,C000706834,name_exact,beta-hydroxyfentanyl,verified,역조회 CID 일치 62278,True
+C153,BETA-HYDROXY-3-METHYLFENTANYL,62279,78995-14-9,C037016,cas,F 7302,verified,CAS 일치 78995-14-9,True
+C154,ALPHA-METHYLFENTANYL,62281,79704-88-4,C031638,cas,alpha-methylfentanyl,verified,CID 일치 62281,True
+C155,3-METHYLTHIOFENTANYL,62296,86052-04-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C156,PARA-FLUOROFENTANYL,62300,90736-23-5,C412892,cas,4-fluorofentanyl,verified,CAS 일치 90736-23-5,True
+C157,ACETYL-ALPHA-METHYLFENTANYL,62307,101860-00-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C158,ALPHA-METHYLTHIOFENTANYL,62309,103963-66-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C159,DIAMPROMIDE,62370,552-25-0,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C160,PROPERIDINE,62373,561-76-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C161,THIOFENTANYL,62380,1165-22-6,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C162,ROLICYCLIDINE,62436,,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C163,PETHIDINE INTERMEDIATE A,62513,3627-62-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C164,BENZETHIDINE,62516,3691-78-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C165,CLONITAZENE,62528,3861-76-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C166,ALPHAMETHADOL,62709,17199-54-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C167,BETACETYLMETHADOL,62710,17199-59-6,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C168,TENOCYCLIDINE,62751,,C012058,name_exact,tenocyclidine,verified,역조회 CID 일치 62751,True
+C169,DMA,62787,,D002101,name_exact,Cacodylic Acid,backcheck_failed,역조회 우리=62787 'Cacodylic Acid'=2513,False
+C170,VINYLBITAL,72135,2430-49-1,C013334,cas,butylvinal,verified,CAS 일치 2430-49-1,True
+C171,"N-benzyl piperazine, benzylpiperazine, BZP",75994,2759-28-6,C006737,cas,1-benzylpiperazine,verified,CAS 일치 2759-28-6,True
+C172,"diclazepam, chlorodiazepam",76168,2894-68-0,C020967,cas,2-chlorodiazepam,verified,CAS 일치 2894-68-0,True
+C173,"STP, DOM",85875,,D004290,name_exact,"DOM 2,5-Dimethoxy-4-Methylamphetamine",unconfirmed,"PubChem이 'DOM 2,5-Dimethoxy-4-Methylamphetamine'를 해석하지 못함",False
+C174,PMMA,90766,,D019904,name_exact,Polymethyl Methacrylate,unconfirmed,PubChem이 'Polymethyl Methacrylate'를 해석하지 못함,False
+C175,AMFEPRAMONE,91442,134-80-5,D004053,name_exact,Diethylpropion,conflict,CAS 우리=134-80-5 CTD=90-84-6,False
+C176,ECGONINE,91460,481-37-8,C005617,cas,ecgonine,verified,CAS 일치 481-37-8,True
+C177,4-methylaminorex,92196,,C000081,name_exact,4-methylaminorex,verified,역조회 CID 일치 92196,True
+C178,DEXTROMORAMIDE,92943,357-56-2,D003916,cas,Dextromoramide,verified,CAS 일치 357-56-2,True
+C179,TRIMEPERIDINE,98520,64-39-1,D011396,cas,Promedol,verified,CAS 일치 64-39-1,True
+C180,2C-B,98527,66142-81-2,C079321,name_exact,"2-(4-bromo-2,5-dimethoxyphenyl)ethylamine",verified,CID 일치 98527,True
+C181,N-hydroxy MDA,98528,,C062690,name_exact,"N-hydroxy-1-(3,4-methylenedioxyphenyl)-2-aminopropane",verified,역조회 CID 일치 98528,True
+C182,PETHIDINE INTERMEDIATE C,101106,3627-48-3,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C183,"N-ethyl MDA, MDEA",105039,,C051800,name_exact,"3,4-methylenedioxyethamphetamine",verified,역조회 CID 일치 105039,True
+C184,DIHYDROETORPHINE,107765,14357-76-7,C034765,cas,"18,19-dihydroetorphine",verified,CAS 일치 14357-76-7,True
+C185,ALPHAPRODINE,120738,77-20-3,D000522,cas,Alphaprodine,verified,CAS 일치 77-20-3,True
+C186,4-MTA,151900,,C078956,name_exact,4-methylthioamphetamine,verified,CID 일치 151900,True
+C187,AH-7921,187760,55154-30-8,C006215,cas,AH 7921,verified,CAS 일치 55154-30-8,True
+C188,diphenidine,206666,36794-52-2,C000599677,name_exact,diphenidine,verified,역조회 CID 일치 206666,True
+C189,MT-45,431865,41537-67-1,C012631,name_exact,"(+,-)-1-cyclohexyl-4-(1,2-diphenylethyl)piperazine",conflict,CAS 우리=41537-67-1 CTD=52694-55-0,False
+C190,"methiopropamine, MPA",436156,801156-47-8,C583008,name_exact,1-(2-thienyl)-2-(methylamino)propane,verified,CID 일치 436156,True
+C191,PENTAZOCINE,441278,359-83-1,D010423,cas,Pentazocine,verified,CAS 일치 359-83-1,True
+C192,CATHINE,441457,492-39-7,C005331,name_exact,norpseudoephedrine,conflict,CAS 우리=492-39-7 CTD=36393-56-3,False
+C193,METAZOCINE,443404,3734-52-9,C047238,cas,metazocine,verified,CID 일치 443404,True
+C194,LEFETAMINE,443970,7262-75-1,C011896,cas,lephetamine,verified,CID 일치 443970,True
+C195,COCAINE,446220,50-36-2,D003042,cas,Cocaine,verified,CAS 일치 50-36-2,True
+C196,HEXAHYDROCANNABINOL (HHC),522237,6692-85-9,C070893,cas,C(11)-methyl-hexahydrocannabinol,verified,CAS 일치 6692-85-9,True
+C197,ACETYLFENTANYL,527015,3258-84-2,C000594854,name_exact,N-(1-phenethylpiperidin-4-yl)-N-phenylacetamide,verified,역조회 CID 일치 527015,True
+C198,DOC,542036,,D000077143,name_exact,Docetaxel,backcheck_failed,역조회 우리=542036 'Docetaxel'=148124,False
+C199,MORAMIDE INTERMEDIATE,567581,3626-55-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C200,BUTYRFENTANYL,621174,1169-70-6,C000610976,name_exact,butyrfentanyl,verified,역조회 CID 일치 621174,True
+C201,BUPRENORPHINE,644073,52485-79-7,D002047,cas,Buprenorphine,verified,CAS 일치 52485-79-7,True
+C202,ETORPHINE,644209,14521-96-1,D005048,cas,Etorphine,verified,CID 일치 644209,True
+C203,METHOXYACETYLFENTANYL,968688,101345-67-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C204,LOPRAZOLAM,3033860,61197-73-7,C020168,name_exact,triazulenone,verified,CID 일치 3033860,True
+C205,ethylphenidate,3080846,57413-43-1,C042400,name_exact,ethylphenidate,verified,CID 일치 3080846,True
+C206,ETHCHLORVYNOL,5281077,113-18-8,D004984,cas,Ethchlorvynol,verified,CID 일치 5281077,True
+C207,CODEINE,5284371,76-57-3,D003061,cas,Codeine,verified,CAS 일치 76-57-3,True
+C208,BETAPRODINE,5284516,468-59-7,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C209,DIHYDROCODEINE,5284543,125-28-0,C014481,cas,dihydrocodeine,verified,CAS 일치 125-28-0,True
+C210,HYDROCODONE,5284569,125-29-1,D006853,cas,Hydrocodone,verified,CAS 일치 125-29-1,True
+C211,HYDROMORPHONE,5284570,466-99-9,D004091,cas,Hydromorphone,verified,CAS 일치 466-99-9,True
+C212,OXYCODONE,5284603,76-42-6,D010098,cas,Oxycodone,verified,CAS 일치 76-42-6,True
+C213,OXYMORPHONE,5284604,76-41-5,D010111,cas,Oxymorphone,verified,CAS 일치 76-41-5,True
+C214,MORPHINE,5288826,57-27-2,D009020,cas,Morphine,verified,CAS 일치 57-27-2,True
+C215,BENZFETAMINE,5311017,156-08-1,D001589,cas,Benzphetamine,verified,CAS 일치 156-08-1,True
+C216,PHOLCODINE,5311356,509-67-1,C008872,cas,pholcodine,verified,CID 일치 5311356,True
+C217,THEBAINE,5324289,115-37-7,D013797,cas,Thebaine,verified,CAS 일치 115-37-7,True
+C218,ETHYLMORPHINE,5359271,76-58-4,D005036,cas,Ethylmorphine,verified,CID 일치 5359271,True
+C219,LEVORPHANOL2,5359272,77-07-6,D007981,cas,Levorphanol,verified,CAS 일치 77-07-6,True
+C220,METOPON,5359353,143-52-2,C046877,cas,metopon,verified,CAS 일치 143-52-2,True
+C221,DIHYDROMORPHINE,5359421,509-60-4,D004090,cas,Dihydromorphine,verified,CAS 일치 509-60-4,True
+C222,LEVOMETHORPHAN2,5362449,125-70-2,C000728178,name_exact,levomethorphan,verified,역조회 CID 일치 5362449,True
+C223,DESOMORPHINE,5362456,427-00-9,C000599494,name_exact,desomorphine,verified,역조회 CID 일치 5362456,True
+C224,MYROPHINE,5362457,467-18-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C225,PHENOMORPHAN,5362458,468-07-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C226,MORPHINE-N-OXIDE,5362459,639-46-3,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C227,NICOMORPHINE,5362460,639-48-5,C008549,cas,nicomorphine,verified,CAS 일치 639-48-5,True
+C228,LEVOPHENACYLMORPHAN,5362482,10061-32-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C229,BENZYLMORPHINE,5362507,14297-87-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C230,METHYLDESORPHINE,5362518,16008-36-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C231,ORIPAVINE,5462306,467-04-9,C005283,cas,oripavine,verified,CAS 일치 467-04-9,True
+C232,HEROIN,5462328,561-27-3,D003932,name_exact,Heroin,verified,역조회 CID 일치 5462328,True
+C233,NORMORPHINE,5462508,466-97-7,C010616,cas,normorphine,verified,CAS 일치 466-97-7,True
+C234,NORLEVORPHANOL,5463854,1531-12-0,C054116,cas,norlevorphanol,verified,CAS 일치 1531-12-0,True
+C235,HYDROMORPHINOL,5463858,2183-56-4,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C236,DROTEBANOL,5463863,3176-03-2,C001387,cas,drotebanol,verified,CID 일치 5463863,True
+C237,NICOCODINE,5463872,3688-66-2,C021063,cas,nicocodine,verified,CAS 일치 3688-66-2,True
+C238,ACETYLDIHYDROCODEINE,5463874,3861-72-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C239,METHYLDIHYDROMORPHINE,5464303,509-56-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C240,NICODICODINE,5464304,808-24-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C241,2-METHYL-AP-237,6447699,98608-61-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C242,MESOCARB,9551611,34262-84-5,C009257,cas,sidnocarb,verified,CID 일치 9551611,True
+C243,NORCODEINE,9925873,467-15-2,C010414,cas,norcodeine,verified,CAS 일치 467-15-2,True
+C244,25B-NBOMe,9977044,,C000595926,name_exact,"2-(4-bromo-2,5-dimethoxyphenyl)-N-((2-methoxyphenyl)methyl)ethanamine",verified,CID 일치 9977044,True
+C245,BETAMETHADOL,10064061,17199-55-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C246,25I-NBOMe,10251906,,C554181,name_exact,"2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine",verified,CID 일치 10251906,True
+C247,ACRYLOYLFENTANYL (ACRYLFENTANYL),10314851,82003-75-6,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C248,flualprazolam,10359044,28910-91-0,C000657336,name_exact,flualprazolam,verified,역조회 CID 일치 10359044,True
+C249,"JWH-018, AM-678",10382701,209414-07-3,C552597,name_exact,1-pentyl-3-(1-naphthoyl)indole,verified,CID 일치 10382701,True
+C250,LEVOMORAMIDE,10453145,5666-11-5,C018992,cas,levomoramide,verified,CAS 일치 5666-11-5,True
+C251,CROTONYLFENTANYL,10472960,760930-59-4,C000629955,name_exact,crotonylfentanyl,verified,역조회 CID 일치 10472960,True
+C252,alpha-PVP 7,11148955,14530-33-7,C000592273,name_exact,1-phenyl-2-(1-pyrrolidinyl)-1-pentanone,verified,CID 일치 11148955,True
+C253,THEBACON,11508377,466-90-0,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C254,3-Methoxy phencyclidine,11778080,72242-03-6,C583486,name_exact,1-(1-(3-methoxyphenyl)cyclohexyl)piperidine,verified,역조회 CID 일치 11778080,True
+C255,BETAMEPRODINE,12218309,468-50-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C256,clonazolam,12317881,33887-0-4,C000656631,name_exact,clonazolam,verified,역조회 CID 일치 12317881,True
+C257,bromazolam,12562546,71368-80-4,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C258,U-47700,13544015,121348-98-9,C000614521,name_exact,U-47700,backcheck_failed,역조회 우리=13544015 'U-47700'=71719125,False
+C259,FURANYLFENTANYL,13653606,101345-66-8,C000620436,name_exact,furanyl fentanyl,verified,역조회 CID 일치 13653606,True
+C260,2-fluorodeschloroketamine 6,13771618,111982-50-4,C000721495,name_exact,2-fluorodeschloroketamine,verified,역조회 CID 일치 13771618,True
+C261,ACETORPHINE,20055090,25333-77-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C262,"MDPV, 3,4-methylenedioxypyrovalerone",20111961,687603-66-3,D000094982,name_exact,Synthetic Cathinone,verified,CID 일치 20111961,True
+C263,"para-Methyl-4-methylaminorex, 4,4’-DMAR",20741615,1445569-01-6,C000598109,name_exact,para-methyl-4-methylaminorex,verified,CID 일치 20741615,True
+C264,VALERYLFENTANYL,21595398,122882-90-0,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C265,flubromazolam,21930924,612526-40-6,C000628386,name_exact,flubromazolam,verified,역조회 CID 일치 21930924,True
+C266,AB-CHMINACA,44206133,1185887-21-1,C000606289,name_exact,N-(1-(aminocarbonyl)-2-methylpropyl)-1-(cyclohexylmethyl)-1H-indazole-3-carboxamide,backcheck_failed,역조회 우리=44206133 'N-(1-(aminocarbonyl)-2-methylpropyl)-1-(cyclohexylmethyl)-1H-indazole-3-carboxamide'=70969900,False
+C267,UR-144,44626619,1199943-44-6,C586710,name_exact,"(1-pentyl-1H-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)methanone",verified,CID 일치 44626619,True
+C268,N-ethyl norpentylone,44719567,952016-47-6,C000621430,name_exact,N-ethylpentylone,conflict,CID 우리=44719567 CTD=57359308,False
+C269,"mephedrone, 4-methylmethcathinone",45266826,1189805-46-6,C548233,name_exact,mephedrone,verified,CID 일치 45266826,True
+C270,"methylone, beta-keto-MDMA",45789647,186028-79-5,C400939,name_exact,methylone,verified,CID 일치 45789647,True
+C271,25C-NBOMe,46856354,,C000601106,name_exact,"2-(4-chloro-2,5-dimethoxyphenyl)-N-((2-methoxyphenyl)methyl)ethanamine",verified,CID 일치 46856354,True
+C272,3-chloromethcathinone (3-CMC),50999285,1049677-59-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C273,"methoxetamine, MXE",52911279,1239943-76-0,C569113,name_exact,2-(3-methoxyphenyl)-2-(ethylamino)cyclohexanone,verified,CID 일치 52911279,True
+C274,"4-methylethcathinone, 4-MEC",52988259,1225617-18-4,C585202,name_exact,4-methylethcathinone,verified,CID 일치 52988259,True
+C275,METONITAZENE,53316366,14680-51-4,C000722656,name_exact,metonitazene,verified,CID 일치 53316366,True
+C276,"AM-2201, JWH-2201",53393997,335161-24-5,C582337,name_exact,1-(5-fluoropentyl)-3-(1-naphthoyl)indole,verified,CID 일치 53393997,True
+C277,ethylone,57252245,1112937-64-0,C000599434,name_exact,"2-ethylammonio-1-(3,4-methylenedioxyphenyl)propane-1-one chloride",verified,역조회 CID 일치 57252245,True
+C278,CODOXIME,57358582,7125-76-0,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C279,eutylone,57360686,802855-66-9,C000731447,name_exact,eutylone,verified,역조회 CID 일치 57360686,True
+C280,XLR-11,57501498,1364933-54-9,C585106,name_exact,XLR-11,verified,CID 일치 57501498,True
+C281,pentedrone,57501499,879722-57-3,C572410,name_exact,pentedrone,verified,CID 일치 57501499,True
+C282,AB-FUBINACA,58124325,1185282-01-2,C000615602,name_exact,AB-FUBINACA,verified,CID 일치 58124325,True
+C283,alpha-PiHP,59809191,2181620-71-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C284,"ADB-CHMINACA, MAB-CHMINACA",68894304,1185887-13-1,C000614303,name_exact,MAB-CHMINACA,verified,CID 일치 68894304,True
+C285,ADB-FUBINACA,70969086,1445583-51-6,C000613078,name_exact,ADB-FUBINACA,conflict,CID 우리=70969086 CTD=58124399,False
+C286,AB-PINACA,71301472,1445752-09-9,C000599671,name_exact,N-(1-amino-3-methyl-1-oxobutan-2-yl)-1-pentyl-1H-indazole-3-carboxamide,conflict,CID 우리=71301472 CTD=86567422,False
+C287,"5F-APINACA, 5F-AKB-48",71711119,1400742-13-3,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C288,3-MMC,71741532,1246816-62-5,C000595610,name_exact,3-methylmethcathinone,verified,역조회 CID 일치 71741532,True
+C289,5F-PB-22,72710774,1400742-41-7,C000620621,name_exact,1-pentyfluoro-1H-indole-3-carboxylic acid 8-quinolinyl ester,verified,CID 일치 72710774,True
+C290,4-CMC (4-chloromethcathinone),82100418,1225843-86-6,C000602662,name_exact,clephedrone,verified,역조회 CID 일치 82100418,True
+C291,PARAFLUOROBUTYRYLFENTANYL,86280430,244195-31-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C292,"4-FLUOROISOBUTYRFENTANYL (4-FIBF, pFIBF)",100974914,244195-32-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C293,alpha-PHP,102107923,13415-86-6,C000628262,name_exact,alpha-pyrrolidinohexanophenone,verified,CID 일치 102107923,True
+C294,CUMYL-4CN-BINACA,117650402,1631074-54-8,C000625623,name_exact,1-(4-cyanobutyl)-N-(2-phenylpropan-2-yl)-1H-indazole-3-carboxamide,verified,CID 일치 117650402,True
+C295,"5F-AMB, 5F-AMB-PINACA",119025812,1801552-03-3,C000614253,name_exact,methyl (1-(5-fluoropentyl)-1H-indazole-3-carbonyl)valinate,verified,CID 일치 119025812,True
+C296,"FUB-AMB, MMB-FUBINACA, AMB-FUBINACA",119026173,1971007-92-7,C000613980,name_exact,methyl 2-(1-(4-fluorobenzyl)-1H-indazole-3-carboxamido)-3-methylbutanoate,verified,CID 일치 119026173,True
+C297,dipentylone,119057570,803614-36-0,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C298,"5F-ADB, 5F-MDMB-PINACA",121491649,1715016-75-3,C000616976,name_exact,5F-ADB cannabinoid,verified,CID 일치 121491649,True
+C299,5F-MDMB-PICA,129597835,1971007-88-1,C000710668,name_exact,5F-MDMB-PICA,verified,CID 일치 129597835,True
+C300,MDMB-CHMICA,129844472,1863065-84-2,C000610109,name_exact,"methyl 2-(1-(cyclohexylmethyl)-1H-indole-3-carboxamido)-3,3-dimethylbutanoate",verified,역조회 CID 일치 129844472,True
+C301,CUMYL-PEGACLONE,134818034,2160555-55-3,C000706933,name_exact,CUMYL-PEGACLONE,verified,CID 일치 134818034,True
+C302,N-ethylhexedrone,134822125,802857-66-5,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C303,CYCLOPROPYLFENTANYL,137332271,1169-68-2,C000629975,name_exact,cyclopropylfentanyl,verified,역조회 CID 일치 137332271,True
+C304,TETRAHYDROFURANYLFENTANYL (THF-F),137332293,,C000620436,name_exact,furanyl fentanyl,backcheck_failed,역조회 우리=137332293 'furanyl fentanyl'=13653606,False
+C305,ORTHOFLUOROFENTANYL,137699872,2306825-26-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C306,4F-MDMB-BINACA,145707216,2390036-46-9,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C307,ISOTONITAZENE,145721979,14188-81-9,C000710769,name_exact,isotonitazene,verified,CID 일치 145721979,True
+C308,BRORPHINE,145975294,2244737-98-0,C000713089,name_exact,brorphine,verified,CID 일치 145975294,True
+C309,ETAZENE,149797386,14030-76-3,C000723012,name_exact,etazene,verified,CID 일치 149797386,True
+C310,MDMB-4en-PINACA,155804661,2504100-70-1,C000713090,name_exact,MDMB-4en-PINACA,verified,CID 일치 155804661,True
+C311,ETONITAZEPYNE,155804760,2785346-75-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C312,ADB-BUTINACA,155907792,2682867-55-4,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C313,BUTONITAZENE,156588955,95810-54-1,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C314,PROTONITAZENE,156589001,95958-84-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C315,N-DESETHYL ETONITAZENE,162623580,2732926-26-8,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C316,ETONITAZEPIPNE,162623834,734496-28-7,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C317,N-DESETHYL ISOTONITAZENE,162623899,2732926-24-6,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C318,N-PYRROLIDINO ISOTONITAZENE,168322631,3053113-12-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C319,N-PYRROLIDINO PROTONITAZENE,168322728,3038401-95-2,,unmatched,,unmatched,CTD에서 찾지 못함,False
+C320,N-PYRROLIDINO METONITAZENE,168323127,,,unmatched,,unmatched,CTD에서 찾지 못함,False

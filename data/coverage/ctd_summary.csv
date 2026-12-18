@@ -1,0 +1,321 @@
+﻿compound_id,name_inn,ctd_mesh_id,match_method,verdict,ctd_name,ctd_gene_rows,ctd_genes_unique,ctd_genes_human,ctd_disease_rows,ctd_disease_direct
+C059,(+)-LYSERGIDE,D008238,name_exact,verified,Lysergic Acid Diethylamide,6,3,2,52,11
+C241,2-METHYL-AP-237,,unmatched,unmatched,,0,0,0,0,0
+C260,2-fluorodeschloroketamine 6,C000721495,name_exact,verified,2-fluorodeschloroketamine,0,0,0,0,0
+C244,25B-NBOMe,C000595926,name_exact,verified,"2-(4-bromo-2,5-dimethoxyphenyl)-N-((2-methoxyphenyl)methyl)ethanamine",17,9,9,131,0
+C271,25C-NBOMe,C000601106,name_exact,verified,"2-(4-chloro-2,5-dimethoxyphenyl)-N-((2-methoxyphenyl)methyl)ethanamine",12,7,6,91,0
+C246,25I-NBOMe,C554181,name_exact,verified,"2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine",19,11,11,171,0
+C180,2C-B,C079321,name_exact,verified,"2-(4-bromo-2,5-dimethoxyphenyl)ethylamine",6,3,3,50,4
+C148,3-METHYLFENTANYL,C030592,cas,verified,3-methylfentanyl,0,0,0,1,1
+C155,3-METHYLTHIOFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C288,3-MMC,C000595610,name_exact,verified,3-methylmethcathinone,0,0,0,0,0
+C254,3-Methoxy phencyclidine,C583486,name_exact,verified,1-(1-(3-methoxyphenyl)cyclohexyl)piperidine,0,0,0,0,0
+C272,3-chloromethcathinone (3-CMC),,unmatched,unmatched,,0,0,0,0,0
+C290,4-CMC (4-chloromethcathinone),C000602662,name_exact,verified,clephedrone,0,0,0,0,0
+C292,"4-FLUOROISOBUTYRFENTANYL (4-FIBF, pFIBF)",,unmatched,unmatched,,0,0,0,0,0
+C186,4-MTA,C078956,name_exact,verified,4-methylthioamphetamine,22,7,7,109,3
+C078,"4-fluoroamphetamine, 4-FA",C040639,cas,verified,4-fluoroamphetamine,7,3,3,46,0
+C177,4-methylaminorex,C000081,name_exact,verified,4-methylaminorex,9,3,3,49,3
+C274,"4-methylethcathinone, 4-MEC",C585202,name_exact,verified,4-methylethcathinone,3,3,0,61,0
+C306,4F-MDMB-BINACA,,unmatched,unmatched,,0,0,0,0,0
+C298,"5F-ADB, 5F-MDMB-PINACA",C000616976,name_exact,verified,5F-ADB cannabinoid,12,2,2,63,0
+C295,"5F-AMB, 5F-AMB-PINACA",C000614253,name_exact,verified,methyl (1-(5-fluoropentyl)-1H-indazole-3-carbonyl)valinate,6,2,2,65,2
+C287,"5F-APINACA, 5F-AKB-48",,unmatched,unmatched,,0,0,0,0,0
+C299,5F-MDMB-PICA,C000710668,name_exact,verified,5F-MDMB-PICA,8,2,2,65,2
+C289,5F-PB-22,C000620621,name_exact,verified,1-pentyfluoro-1H-indole-3-carboxylic acid 8-quinolinyl ester,15,6,3,79,0
+C266,AB-CHMINACA,,name_exact,backcheck_failed,N-(1-(aminocarbonyl)-2-methylpropyl)-1-(cyclohexylmethyl)-1H-indazole-3-carboxamide,0,0,0,0,0
+C282,AB-FUBINACA,C000615602,name_exact,verified,AB-FUBINACA,40,29,9,753,11
+C286,AB-PINACA,,name_exact,conflict,N-(1-amino-3-methyl-1-oxobutan-2-yl)-1-pentyl-1H-indazole-3-carboxamide,0,0,0,0,0
+C261,ACETORPHINE,,unmatched,unmatched,,0,0,0,0,0
+C157,ACETYL-ALPHA-METHYLFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C238,ACETYLDIHYDROCODEINE,,unmatched,unmatched,,0,0,0,0,0
+C197,ACETYLFENTANYL,C000594854,name_exact,verified,N-(1-phenethylpiperidin-4-yl)-N-phenylacetamide,0,0,0,0,0
+C086,ACETYLMETHADOL,D008692,cas,verified,Methadyl Acetate,11,4,1,49,8
+C247,ACRYLOYLFENTANYL (ACRYLFENTANYL),,unmatched,unmatched,,0,0,0,0,0
+C312,ADB-BUTINACA,,unmatched,unmatched,,0,0,0,0,0
+C284,"ADB-CHMINACA, MAB-CHMINACA",C000614303,name_exact,verified,MAB-CHMINACA,2,2,2,63,0
+C285,ADB-FUBINACA,,name_exact,conflict,ADB-FUBINACA,0,0,0,0,0
+C187,AH-7921,C006215,cas,verified,AH 7921,0,0,0,0,0
+C135,ALFENTANIL,D015760,cas,verified,Alfentanil,11,6,5,91,49
+C062,ALLOBARBITAL,C084828,cas,verified,allobarbital,0,0,0,2,2
+C122,ALLYLPRODINE,,unmatched,unmatched,,0,0,0,0,0
+C154,ALPHA-METHYLFENTANYL,C031638,cas,verified,alpha-methylfentanyl,0,0,0,1,1
+C158,ALPHA-METHYLTHIOFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C107,ALPHACETYLMETHADOL,,name_exact,conflict,Methadyl Acetate,0,0,0,0,0
+C140,ALPHAMEPRODINE,,unmatched,unmatched,,0,0,0,0,0
+C166,ALPHAMETHADOL,,unmatched,unmatched,,0,0,0,0,0
+C185,ALPHAPRODINE,D000522,cas,verified,Alphaprodine,0,0,0,4,4
+C005,ALPRAZOLAM,D000525,cas,verified,Alprazolam,18,15,9,289,80
+C276,"AM-2201, JWH-2201",C582337,name_exact,verified,1-(5-fluoropentyl)-3-(1-naphthoyl)indole,15,6,6,91,5
+C175,AMFEPRAMONE,,name_exact,conflict,Diethylpropion,0,0,0,0,0
+C020,AMFETAMINE,D000661,cas,verified,Amphetamine,2542,2251,33,7354,211
+C125,AMINEPTINE,C011597,name_exact,verified,amineptin,0,0,0,17,17
+C101,AMINOREX,D000635,cas,verified,Aminorex,3,3,0,50,4
+C006,AMOBARBITAL,D000654,cas,verified,Amobarbital,5,5,3,284,13
+C073,ANILERIDINE,C100232,cas,verified,anileridine,0,0,0,3,3
+C007,BARBITAL,D001462,cas,verified,Barbital,5,4,0,135,15
+C164,BENZETHIDINE,,unmatched,unmatched,,0,0,0,0,0
+C215,BENZFETAMINE,D001589,cas,verified,Benzphetamine,6,5,2,49,0
+C229,BENZYLMORPHINE,,unmatched,unmatched,,0,0,0,0,0
+C153,BETA-HYDROXY-3-METHYLFENTANYL,C037016,cas,verified,F 7302,0,0,0,0,0
+C152,BETA-HYDROXYFENTANYL,C000706834,name_exact,verified,beta-hydroxyfentanyl,0,0,0,0,0
+C167,BETACETYLMETHADOL,,unmatched,unmatched,,0,0,0,0,0
+C255,BETAMEPRODINE,,unmatched,unmatched,,0,0,0,0,0
+C245,BETAMETHADOL,,unmatched,unmatched,,0,0,0,0,0
+C208,BETAPRODINE,,unmatched,unmatched,,0,0,0,0,0
+C146,BEZITRAMIDE,C004461,name_exact,verified,bezitramide,0,0,0,0,0
+C149,BROLAMFETAMINE,C003943,name_exact,verified,"2,5-dimethoxy-4-bromoamphetamine",1,1,0,7,1
+C008,BROMAZEPAM,D001960,cas,verified,Bromazepam,2,2,1,73,20
+C308,BRORPHINE,C000713089,name_exact,verified,brorphine,2,1,1,22,0
+C009,BROTIZOLAM,C020960,name_exact,verified,brotizolam,2,1,1,7,0
+C201,BUPRENORPHINE,D002047,cas,verified,Buprenorphine,34,18,13,430,78
+C011,BUTALBITAL,C004470,cas,verified,butalbital,0,0,0,0,0
+C313,BUTONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C200,BUTYRFENTANYL,C000610976,name_exact,verified,butyrfentanyl,0,0,0,0,0
+C129,CAMAZEPAM,C084596,cas,verified,camazepam,0,0,0,0,0
+C150,CARFENTANIL,C017114,cas,verified,carfentanil,20,17,5,167,10
+C012,CARISOPRODOL,D002328,cas,verified,Carisoprodol,8,4,4,37,8
+C192,CATHINE,,name_exact,conflict,norpseudoephedrine,0,0,0,0,0
+C151,CATHINONE,C023665,name_exact,verified,cathinone,1,1,0,28,5
+C013,CHLORDIAZEPOXIDE,D002707,cas,verified,Chlordiazepoxide,4,4,1,83,53
+C014,CLOBAZAM,D000078306,cas,verified,Clobazam,11,8,3,127,22
+C015,CLONAZEPAM,D002998,cas,verified,Clonazepam,7,7,2,284,103
+C165,CLONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C016,CLORAZEPATE,,name_exact,conflict,Clorazepate Dipotassium,0,0,0,0,0
+C017,CLOTIAZEPAM,C084599,cas,verified,clotiazepam,0,0,0,3,3
+C018,CLOXAZOLAM,C005522,cas,verified,cloxazolam,4,4,4,37,1
+C195,COCAINE,D003042,cas,verified,Cocaine,2885,1497,295,8444,725
+C207,CODEINE,D003061,cas,verified,Codeine,21,11,7,291,74
+C278,CODOXIME,,unmatched,unmatched,,0,0,0,0,0
+C251,CROTONYLFENTANYL,C000629955,name_exact,verified,crotonylfentanyl,0,0,0,0,0
+C294,CUMYL-4CN-BINACA,C000625623,name_exact,verified,1-(4-cyanobutyl)-N-(2-phenylpropan-2-yl)-1H-indazole-3-carboxamide,51,40,0,1320,1
+C301,CUMYL-PEGACLONE,C000706933,name_exact,verified,CUMYL-PEGACLONE,2,1,1,41,0
+C061,CYCLOBARBITAL,C084639,cas,verified,cyclobarbital,2,2,0,25,0
+C303,CYCLOPROPYLFENTANYL,C000629975,name_exact,verified,cyclopropylfentanyl,0,0,0,0,0
+C103,DELORAZEPAM,C013434,cas,verified,chlordesmethyldiazepam,0,0,0,4,4
+C223,DESOMORPHINE,C000599494,name_exact,verified,desomorphine,0,0,0,0,0
+C064,DET,,name_exact,backcheck_failed,DEET,0,0,0,0,0
+C060,DEXAMFETAMINE,D003913,cas,verified,Dextroamphetamine,415,194,15,2198,113
+C178,DEXTROMORAMIDE,D003916,cas,verified,Dextromoramide,0,0,0,3,3
+C083,DEXTROPROPOXYPHENE,D011431,cas,verified,Dextropropoxyphene,14,8,3,98,33
+C159,DIAMPROMIDE,,unmatched,unmatched,,0,0,0,0,0
+C022,DIAZEPAM,D003975,cas,verified,Diazepam,167,85,37,1678,309
+C068,DIETHYLTHIAMBUTENE,C100144,cas,verified,thiambutene,0,0,0,0,0
+C124,DIFENOXIN,C100010,cas,verified,difenoxin,0,0,0,0,0
+C209,DIHYDROCODEINE,C014481,cas,verified,dihydrocodeine,0,0,0,17,17
+C184,DIHYDROETORPHINE,C034765,cas,verified,"18,19-dihydroetorphine",0,0,0,0,0
+C221,DIHYDROMORPHINE,D004090,cas,verified,Dihydromorphine,0,0,0,0,0
+C102,DIMENOXADOL,C005016,cas,verified,dimenoxadol,0,0,0,0,0
+C113,DIMEPHEPTANOL,,name_exact,conflict,Methadyl Acetate,0,0,0,0,0
+C088,DIMETHYLTHIAMBUTENE,,unmatched,unmatched,,0,0,0,0,0
+C134,DIOXAPHETYL BUTYRATE,,unmatched,unmatched,,0,0,0,0,0
+C094,DIPHENOXYLATE,D004157,cas,verified,Diphenoxylate,1,1,1,93,0
+C092,DIPIPANONE,C007527,cas,verified,dipipanone,0,0,0,4,4
+C169,DMA,,name_exact,backcheck_failed,Cacodylic Acid,0,0,0,0,0
+C126,DMHP,C007472,name_exact,verified,"3-(1,2-dimethylheptyl)-7,8,9,10-tetrahydro-6,6,9-trimethyl-6H-dibenzo(b,d)pyran-1-ol",0,0,0,0,0
+C063,DMT,,name_exact,backcheck_failed,dimethyl 4-phthalate,0,0,0,0,0
+C198,DOC,,name_exact,backcheck_failed,Docetaxel,0,0,0,0,0
+C112,DOET,C001014,name_exact,verified,"2,5-dimethoxy-4-ethylamphetamine",0,0,0,0,0
+C236,DROTEBANOL,C001387,cas,verified,drotebanol,0,0,0,1,1
+C176,ECGONINE,C005617,cas,verified,ecgonine,0,0,0,1,1
+C023,ESTAZOLAM,D004949,cas,verified,Estazolam,6,6,4,63,2
+C309,ETAZENE,C000723012,name_exact,verified,etazene,0,0,0,1,1
+C206,ETHCHLORVYNOL,D004984,cas,verified,Ethchlorvynol,0,0,0,8,8
+C024,ETHINAMATE,C100198,cas,verified,ethinamate,0,0,0,0,0
+C025,ETHYL LOFLAZEPATE,C029617,cas,verified,ethyl loflazepate,0,0,0,2,2
+C133,ETHYLMETHYLTHIAMBUTENE,,unmatched,unmatched,,0,0,0,0,0
+C218,ETHYLMORPHINE,D005036,cas,verified,Ethylmorphine,0,0,0,1,1
+C100,ETICYCLIDINE,C023851,name_exact,verified,N-ethyl-1-phenylcyclohexylamine,0,0,0,0,0
+C077,ETILAMFETAMINE,C016434,cas,verified,ethylamphetamine,0,0,0,0,0
+C026,ETIZOLAM,C044610,cas,verified,etizolam,4,4,0,21,3
+C093,ETONITAZENE,C084835,cas,verified,etonitazene,9,4,0,37,3
+C316,ETONITAZEPIPNE,,unmatched,unmatched,,0,0,0,0,0
+C311,ETONITAZEPYNE,,unmatched,unmatched,,0,0,0,0,0
+C202,ETORPHINE,D005048,cas,verified,Etorphine,1,1,0,23,16
+C143,ETOXERIDINE,,unmatched,unmatched,,0,0,0,0,0
+C071,ETRYPTAMINE,C038034,name_exact,verified,etryptamine,0,0,0,0,0
+C096,FENCAMFAMIN,C020900,cas,verified,fencamfamine,0,0,0,0,0
+C104,FENETYLLINE,C004518,cas,verified,fenethylline,22,11,0,674,3
+C147,FENPROPOREX,C026013,cas,verified,fenproporex,4,4,4,61,0
+C027,FENTANYL,D005283,cas,verified,Fentanyl,130,114,14,1763,145
+C028,FLUDIAZEPAM,C006107,cas,verified,fludiazepam,0,0,0,0,0
+C029,FLUNITRAZEPAM,D005445,cas,verified,Flunitrazepam,42,21,17,288,38
+C030,FLURAZEPAM,D005479,cas,verified,Flurazepam,6,5,1,63,19
+C296,"FUB-AMB, MMB-FUBINACA, AMB-FUBINACA",C000613980,name_exact,verified,methyl 2-(1-(4-fluorobenzyl)-1H-indazole-3-carboxamido)-3-methylbutanoate,22,5,5,80,3
+C259,FURANYLFENTANYL,C000620436,name_exact,verified,furanyl fentanyl,0,0,0,0,0
+C144,FURETHIDINE,,unmatched,unmatched,,0,0,0,0,0
+C031,GLUTETHIMIDE,D005984,cas,verified,Glutethimide,15,4,0,140,8
+C118,HALAZEPAM,C010175,name_exact,verified,halazepam,0,0,0,1,1
+C032,HALOXAZOLAM,C018779,cas,verified,haloxazolam,0,0,0,0,0
+C232,HEROIN,D003932,name_exact,verified,Heroin,75,57,45,1025,88
+C196,HEXAHYDROCANNABINOL (HHC),C070893,cas,verified,C(11)-methyl-hexahydrocannabinol,0,0,0,0,0
+C210,HYDROCODONE,D006853,cas,verified,Hydrocodone,4,3,0,36,5
+C235,HYDROMORPHINOL,,unmatched,unmatched,,0,0,0,0,0
+C211,HYDROMORPHONE,D004091,cas,verified,Hydromorphone,6,3,2,56,29
+C141,HYDROXYPETHIDINE,,unmatched,unmatched,,0,0,0,0,0
+C079,ISOMETHADONE,C008191,cas,verified,isomethadone,0,0,0,0,0
+C307,ISOTONITAZENE,C000710769,name_exact,verified,isotonitazene,6,2,1,33,0
+C249,"JWH-018, AM-678",C552597,name_exact,verified,1-pentyl-3-(1-naphthoyl)indole,45,9,9,123,13
+C123,KETAZOLAM,C002072,cas,verified,ketazolam,0,0,0,0,0
+C084,KETOBEMIDONE,C012394,cas,verified,ketobemidone,1,1,0,24,2
+C194,LEFETAMINE,C011896,cas,verified,lephetamine,5,5,5,72,0
+C121,LEVAMFETAMINE,,name_exact,conflict,Amphetamine,0,0,0,0,0
+C127,LEVMETAMFETAMINE,,unmatched,unmatched,,0,0,0,0,0
+C222,LEVOMETHORPHAN2,C000728178,name_exact,verified,levomethorphan,0,0,0,0,0
+C250,LEVOMORAMIDE,C018992,cas,verified,levomoramide,0,0,0,0,0
+C228,LEVOPHENACYLMORPHAN,,unmatched,unmatched,,0,0,0,0,0
+C219,LEVORPHANOL2,D007981,cas,verified,Levorphanol,10,4,0,61,6
+C204,LOPRAZOLAM,C020168,name_exact,verified,triazulenone,0,0,0,1,1
+C034,LORAZEPAM,D008140,cas,verified,Lorazepam,6,5,0,122,99
+C091,LORMETAZEPAM,C023842,cas,verified,lormetazepam,0,0,0,5,5
+C035,MAZINDOL,D008454,cas,verified,Mazindol,13,5,4,115,24
+C004,MDMA,D018817,name_exact,verified,"N-Methyl-3,4-methylenedioxyamphetamine",3866,3222,43,7857,114
+C310,MDMB-4en-PINACA,C000713090,name_exact,verified,MDMB-4en-PINACA,2,2,1,37,2
+C300,MDMB-CHMICA,C000610109,name_exact,verified,"methyl 2-(1-(cyclohexylmethyl)-1H-indole-3-carboxamido)-3,3-dimethylbutanoate",6,2,2,64,1
+C262,"MDPV, 3,4-methylenedioxypyrovalerone",D000094982,name_exact,verified,Synthetic Cathinone,3,3,0,65,4
+C075,MECLOQUALONE,C100281,cas,verified,mecloqualone,0,0,0,0,0
+C036,MEDAZEPAM,D008472,cas,verified,Medazepam,7,6,6,61,3
+C105,MEFENOREX,C000450,cas,verified,mefenorex,0,0,0,0,0
+C038,MEPROBAMATE,D008620,cas,verified,Meprobamate,2,1,1,43,32
+C242,MESOCARB,C009257,cas,verified,sidnocarb,2,2,0,36,1
+C089,METAMFETAMINE,D008694,cas,verified,Methamphetamine,6759,4549,194,13721,303
+C001,METAMFETAMINE RACEMATE,,unmatched,unmatched,,0,0,0,0,0
+C193,METAZOCINE,C047238,cas,verified,metazocine,1,1,0,24,0
+C040,METHADONE,D008691,cas,verified,Methadone,73,40,18,1390,145
+C117,METHADONE INTERMEDIATE,,unmatched,unmatched,,0,0,0,0,0
+C065,METHAQUALONE,D008702,cas,verified,Methaqualone,0,0,0,3,3
+C203,METHOXYACETYLFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C230,METHYLDESORPHINE,,unmatched,unmatched,,0,0,0,0,0
+C239,METHYLDIHYDROMORPHINE,,unmatched,unmatched,,0,0,0,0,0
+C041,METHYLPHENIDATE,D008774,cas,verified,Methylphenidate,238,172,9,1530,147
+C069,METHYLPHENOBARBITAL,D008618,cas,verified,Mephobarbital,2,2,2,31,5
+C042,METHYPRYLON,C084583,name_exact,verified,methyprylon,0,0,0,0,0
+C275,METONITAZENE,C000722656,name_exact,verified,metonitazene,0,0,0,2,2
+C220,METOPON,C046877,cas,verified,metopon,0,0,0,0,0
+C043,MIDAZOLAM,D008874,cas,verified,Midazolam,234,54,8,1131,135
+C110,MMDA,C008534,name_exact,verified,MMDA,0,0,0,0,0
+C199,MORAMIDE INTERMEDIATE,,unmatched,unmatched,,0,0,0,0,0
+C142,MORPHERIDINE,,unmatched,unmatched,,0,0,0,0,0
+C214,MORPHINE,D009020,cas,verified,Morphine,1197,491,82,5890,325
+C226,MORPHINE-N-OXIDE,,unmatched,unmatched,,0,0,0,0,0
+C145,MPPP,C026733,cas,verified,4-propionyloxy-4-phenyl-N-methylpiperidine,0,0,0,2,2
+C189,MT-45,,name_exact,conflict,"(+,-)-1-cyclohexyl-4-(1,2-diphenylethyl)piperazine",0,0,0,0,0
+C224,MYROPHINE,,unmatched,unmatched,,0,0,0,0,0
+C315,N-DESETHYL ETONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C317,N-DESETHYL ISOTONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C318,N-PYRROLIDINO ISOTONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C320,N-PYRROLIDINO METONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C319,N-PYRROLIDINO PROTONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C171,"N-benzyl piperazine, benzylpiperazine, BZP",C006737,cas,verified,1-benzylpiperazine,12,8,7,182,1
+C183,"N-ethyl MDA, MDEA",C051800,name_exact,verified,"3,4-methylenedioxyethamphetamine",4,2,2,65,0
+C268,N-ethyl norpentylone,,name_exact,conflict,N-ethylpentylone,0,0,0,0,0
+C302,N-ethylhexedrone,,unmatched,unmatched,,0,0,0,0,0
+C181,N-hydroxy MDA,C062690,name_exact,verified,"N-hydroxy-1-(3,4-methylenedioxyphenyl)-2-aminopropane",0,0,0,0,0
+C237,NICOCODINE,C021063,cas,verified,nicocodine,0,0,0,0,0
+C240,NICODICODINE,,unmatched,unmatched,,0,0,0,0,0
+C227,NICOMORPHINE,C008549,cas,verified,nicomorphine,0,0,0,0,0
+C044,NIMETAZEPAM,C002714,cas,verified,nimetazepam,6,4,4,43,0
+C045,NITRAZEPAM,D009567,cas,verified,Nitrazepam,10,8,8,149,27
+C098,NORACYMETHADOL,C020783,cas,verified,paracymethadol,0,0,0,0,0
+C243,NORCODEINE,C010414,cas,verified,norcodeine,2,2,1,8,0
+C019,NORDAZEPAM,D003708,cas,verified,Nordazepam,1,1,1,8,1
+C234,NORLEVORPHANOL,C054116,cas,verified,norlevorphanol,3,2,1,29,0
+C082,NORMETHADONE,C005845,cas,verified,normethadone,0,0,0,0,0
+C233,NORMORPHINE,C010616,cas,verified,normorphine,0,0,0,2,2
+C108,NORPIPANONE,,unmatched,unmatched,,0,0,0,0,0
+C136,OCFENTANIL,C071395,cas,verified,ocfentanil,0,0,0,0,0
+C231,ORIPAVINE,C005283,cas,verified,oripavine,0,0,0,0,0
+C305,ORTHOFLUOROFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C046,OXAZEPAM,D010076,cas,verified,Oxazepam,42,34,3,373,36
+C047,OXAZOLAM,C000425,cas,verified,oxazolam,0,0,0,0,0
+C212,OXYCODONE,D010098,cas,verified,Oxycodone,226,179,13,1557,50
+C213,OXYMORPHONE,D010111,cas,verified,Oxymorphone,6,3,0,87,22
+C156,PARA-FLUOROFENTANYL,C412892,cas,verified,4-fluorofentanyl,0,0,0,0,0
+C291,PARAFLUOROBUTYRYLFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C048,PEMOLINE,D010389,cas,verified,Pemoline,0,0,0,42,42
+C191,PENTAZOCINE,D010423,cas,verified,Pentazocine,9,4,0,162,99
+C049,PENTOBARBITAL,,cas,conflict,Pentobarbital,0,0,0,0,0
+C139,PEPAP,,unmatched,unmatched,,0,0,0,0,0
+C037,PETHIDINE,D008614,cas,verified,Meperidine,5,4,2,118,80
+C163,PETHIDINE INTERMEDIATE A,,unmatched,unmatched,,0,0,0,0,0
+C120,PETHIDINE INTERMEDIATE B,C002752,cas,verified,normeperidine,0,0,0,13,13
+C182,PETHIDINE INTERMEDIATE C,,unmatched,unmatched,,0,0,0,0,0
+C081,PHENADOXONE,,unmatched,unmatched,,0,0,0,0,0
+C072,PHENAMPROMIDE,,unmatched,unmatched,,0,0,0,0,0
+C097,PHENAZOCINE,D010620,cas,verified,Phenazocine,0,0,0,7,7
+C066,PHENCYCLIDINE,D010622,cas,verified,Phencyclidine,162,95,15,1275,20
+C115,PHENDIMETRAZINE,,name_exact,conflict,phendimetrazine,0,0,0,0,0
+C050,PHENMETRAZINE,D010633,cas,verified,Phenmetrazine,0,0,0,18,18
+C051,PHENOBARBITAL,D010634,cas,verified,Phenobarbital,9751,5038,1225,15499,288
+C225,PHENOMORPHAN,,unmatched,unmatched,,0,0,0,0,0
+C090,PHENOPERIDINE,D010638,cas,verified,Phenoperidine,0,0,0,1,1
+C052,PHENTERMINE,D010645,cas,verified,Phentermine,8,6,0,335,51
+C216,PHOLCODINE,C008872,cas,verified,pholcodine,0,0,0,1,1
+C106,PIMINODINE,C470591,cas,verified,piminodine,0,0,0,0,0
+C131,PINAZEPAM,C010763,name_exact,verified,pinazepam,0,0,0,0,0
+C080,PIPRADROL,C084823,cas,verified,pipradrol,0,0,0,0,0
+C074,PIRITRAMIDE,D010892,cas,verified,Pirinitramide,0,0,0,2,2
+C119,PMA,,name_exact,conflict,Phenylmercuric Acetate,0,0,0,0,0
+C174,PMMA,,name_exact,unconfirmed,Polymethyl Methacrylate,0,0,0,0,0
+C053,PRAZEPAM,D011222,cas,verified,Prazepam,0,0,0,2,2
+C138,PROHEPTAZINE,,unmatched,unmatched,,0,0,0,0,0
+C160,PROPERIDINE,,unmatched,unmatched,,0,0,0,0,0
+C111,PROPIRAM,C002107,cas,verified,propiram,0,0,0,0,0
+C314,PROTONITAZENE,,unmatched,unmatched,,0,0,0,0,0
+C087,PSILOCYBINE,D011562,name_exact,verified,Psilocybin,5,3,2,36,2
+C095,PYROVALERONE,C005719,cas,verified,pyrovalerone,0,0,0,0,0
+C021,RACEMETHORPHAN4,,unmatched,unmatched,,0,0,0,0,0
+C076,RACEMORAMIDE,,unmatched,unmatched,,0,0,0,0,0
+C033,RACEMORPHAN4,,unmatched,unmatched,,0,0,0,0,0
+C137,REMIFENTANIL,D000077208,name_exact,verified,Remifentanil,21,6,1,102,42
+C162,ROLICYCLIDINE,,unmatched,unmatched,,0,0,0,0,0
+C010,SECBUTABARBITAL,C084833,cas,verified,secbutabarbital,0,0,0,0,0
+C055,SECOBARBITAL,D012631,cas,verified,Secobarbital,10,9,7,213,7
+C173,"STP, DOM",,name_exact,unconfirmed,"DOM 2,5-Dimethoxy-4-Methylamphetamine",0,0,0,0,0
+C132,SUFENTANIL,D017409,cas,verified,Sufentanil,20,11,11,460,40
+C056,TEMAZEPAM,D013693,cas,verified,Temazepam,2,1,1,31,24
+C003,TENAMFETAMINE,D015104,name_exact,verified,"3,4-Methylenedioxyamphetamine",34,14,10,286,2
+C168,TENOCYCLIDINE,C012058,name_exact,verified,tenocyclidine,0,0,0,2,2
+C099,TETRAHYDRO-CANNABINOL,D013759,name_exact,verified,Dronabinol,5854,4294,1616,13380,158
+C304,TETRAHYDROFURANYLFENTANYL (THF-F),,name_exact,backcheck_failed,furanyl fentanyl,0,0,0,0,0
+C109,TETRAZEPAM,C005245,name_exact,verified,tetrazepam,0,0,0,0,0
+C253,THEBACON,,unmatched,unmatched,,0,0,0,0,0
+C217,THEBAINE,D013797,cas,verified,Thebaine,0,0,0,0,0
+C161,THIOFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C114,TILIDINE,D013993,cas,verified,Tilidine,0,0,0,1,1
+C116,TMA,,name_exact,backcheck_failed,trimellitic anhydride,0,0,0,0,0
+C057,TRIAZOLAM,D014229,cas,verified,Triazolam,18,11,3,164,49
+C179,TRIMEPERIDINE,D011396,cas,verified,Promedol,0,0,0,0,0
+C258,U-47700,,name_exact,backcheck_failed,U-47700,0,0,0,0,0
+C267,UR-144,C586710,name_exact,verified,"(1-pentyl-1H-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)methanone",24,8,5,157,4
+C264,VALERYLFENTANYL,,unmatched,unmatched,,0,0,0,0,0
+C170,VINYLBITAL,C013334,cas,verified,butylvinal,0,0,0,0,0
+C280,XLR-11,C585106,name_exact,verified,XLR-11,21,4,4,101,6
+C128,ZIPEPROL,C013341,cas,verified,zipeprol,0,0,0,0,0
+C058,ZOLPIDEM,D000077334,name_exact,verified,Zolpidem,37,19,6,290,39
+C293,alpha-PHP,C000628262,name_exact,verified,alpha-pyrrolidinohexanophenone,0,0,0,0,0
+C252,alpha-PVP 7,C000592273,name_exact,verified,1-phenyl-2-(1-pyrrolidinyl)-1-pentanone,11,8,3,583,0
+C283,alpha-PiHP,,unmatched,unmatched,,0,0,0,0,0
+C257,bromazolam,,unmatched,unmatched,,0,0,0,0,0
+C067,butobarbital,C027712,cas,verified,butobarbital,0,0,0,1,1
+C256,clonazolam,C000656631,name_exact,verified,clonazolam,0,0,0,0,0
+C172,"diclazepam, chlorodiazepam",C020967,cas,verified,2-chlorodiazepam,0,0,0,0,0
+C297,dipentylone,,unmatched,unmatched,,0,0,0,0,0
+C188,diphenidine,C000599677,name_exact,verified,diphenidine,0,0,0,0,0
+C277,ethylone,C000599434,name_exact,verified,"2-ethylammonio-1-(3,4-methylenedioxyphenyl)propane-1-one chloride",0,0,0,0,0
+C205,ethylphenidate,C042400,name_exact,verified,ethylphenidate,1,1,1,7,0
+C279,eutylone,C000731447,name_exact,verified,eutylone,0,0,0,0,0
+C248,flualprazolam,C000657336,name_exact,verified,flualprazolam,0,0,0,0,0
+C265,flubromazolam,C000628386,name_exact,verified,flubromazolam,0,0,0,0,0
+C085,gamma-HYDROXYBUTIRIC ACID,C111420,cas,verified,4-hydroxybutyric acid,4,2,2,32,6
+C269,"mephedrone, 4-methylmethcathinone",C548233,name_exact,verified,mephedrone,25,15,1,886,24
+C039,mescaline,D008635,name_exact,verified,Mescaline,1,1,0,5,1
+C002,methcathinone,C047806,name_exact,verified,monomethylpropion,38,38,38,240,4
+C190,"methiopropamine, MPA",C583008,name_exact,verified,1-(2-thienyl)-2-(methylamino)propane,31,11,0,183,1
+C273,"methoxetamine, MXE",C569113,name_exact,verified,2-(3-methoxyphenyl)-2-(ethylamino)cyclohexanone,9,3,3,46,0
+C270,"methylone, beta-keto-MDMA",C400939,name_exact,verified,methylone,6,6,3,81,3
+C263,"para-Methyl-4-methylaminorex, 4,4’-DMAR",C000598109,name_exact,verified,para-methyl-4-methylaminorex,23,6,4,80,2
+C070,parahexyl,C005747,name_exact,verified,synhexyl,0,0,0,0,0
+C281,pentedrone,C572410,name_exact,verified,pentedrone,3,3,0,61,0
+C130,"phenazepam, fenazepam",C017928,cas,verified,phenazepam,2,2,2,21,3
+C054,"psilocine, psilotsin",C009105,name_exact,verified,psilocin,8,3,3,29,0

@@ -1,0 +1,321 @@
+﻿compound_id,cid,name_incb,pubchem_title,query_name,query_name_source,name_differs,retrieved_at
+C059,5761,(+)-LYSERGIDE,(+)-Lysergic acid diethylamide,(+)-lysergic acid diethylamide,pubchem_title,True,2026-12-18T03:33:17Z
+C241,6447699,2-METHYL-AP-237,Methyl-AP-237,methyl-ap-237,pubchem_title,True,2026-12-18T03:33:17Z
+C260,13771618,2-fluorodeschloroketamine 6,2-Fluorodeschloroketamine,2-fluorodeschloroketamine,pubchem_title,True,2026-12-18T03:33:17Z
+C244,9977044,25B-NBOMe,Cimbi-36,cimbi-36,pubchem_title,True,2026-12-18T03:33:17Z
+C271,46856354,25C-NBOMe,"2-(4-chloro-2,5-dimethoxyphenyl)-N-((2-methoxyphenyl)methyl)ethanamine","2-(4-chloro-2,5-dimethoxyphenyl)-n-((2-methoxyphenyl)methyl)ethanamine",pubchem_title,True,2026-12-18T03:33:17Z
+C246,10251906,25I-NBOMe,25I-NBOMe,25i-nbome,pubchem_title,False,2026-12-18T03:33:17Z
+C180,98527,2C-B,"4-Bromo-2,5-Dimethoxyphenethylamine","4-bromo-2,5-dimethoxyphenethylamine",pubchem_title,True,2026-12-18T03:33:17Z
+C148,61996,3-METHYLFENTANYL,3-Methylfentanyl,3-methylfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C155,62296,3-METHYLTHIOFENTANYL,3-Methylthiofentanyl,3-methylthiofentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C288,71741532,3-MMC,3-Methylmethcathinone,3-methylmethcathinone,pubchem_title,True,2026-12-18T03:33:17Z
+C254,11778080,3-Methoxy phencyclidine,1-(1-(3-Methoxyphenyl)cyclohexyl)piperidine,1-(1-(3-methoxyphenyl)cyclohexyl)piperidine,pubchem_title,True,2026-12-18T03:33:17Z
+C272,50999285,3-chloromethcathinone (3-CMC),1-(3-Chlorophenyl)-2-(methylamino)-1-propanone,1-(3-chlorophenyl)-2-(methylamino)-1-propanone,pubchem_title,True,2026-12-18T03:33:17Z
+C290,82100418,4-CMC (4-chloromethcathinone),Clephedrone,clephedrone,pubchem_title,True,2026-12-18T03:33:17Z
+C292,100974914,"4-FLUOROISOBUTYRFENTANYL (4-FIBF, pFIBF)",4-Fluoroisobutyryl fentanyl,4-fluoroisobutyryl fentanyl,pubchem_title,True,2026-12-18T03:33:17Z
+C186,151900,4-MTA,4-Methylthioamphetamine,4-methylthioamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C078,9986,"4-fluoroamphetamine, 4-FA",(+-)-p-Fluoroamphetamine,(+-)-p-fluoroamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C177,92196,4-methylaminorex,"4,5-Dihydro-4-methyl-5-phenyl-2-oxazolamine","4,5-dihydro-4-methyl-5-phenyl-2-oxazolamine",pubchem_title,True,2026-12-18T03:33:17Z
+C274,52988259,"4-methylethcathinone, 4-MEC",4-Methylethcathinone,4-methylethcathinone,pubchem_title,True,2026-12-18T03:33:17Z
+C306,145707216,4F-MDMB-BINACA,4F-Mdmb-binaca,4f-mdmb-binaca,pubchem_title,False,2026-12-18T03:33:17Z
+C298,121491649,"5F-ADB, 5F-MDMB-PINACA",5F-Adb,5f-adb,pubchem_title,True,2026-12-18T03:33:17Z
+C295,119025812,"5F-AMB, 5F-AMB-PINACA",methyl (1-(5-fluoropentyl)-1H-indazole-3-carbonyl)valinate,methyl (1-(5-fluoropentyl)-1h-indazole-3-carbonyl)valinate,pubchem_title,True,2026-12-18T03:33:17Z
+C287,71711119,"5F-APINACA, 5F-AKB-48",5-Fluoro-apinaca,5-fluoro-apinaca,pubchem_title,True,2026-12-18T03:33:17Z
+C299,129597835,5F-MDMB-PICA,"L-Valine, N-((1-(5-fluoropentyl)-1H-indol-3-yl)carbonyl)-3-methyl-, methyl ester","l-valine, n-((1-(5-fluoropentyl)-1h-indol-3-yl)carbonyl)-3-methyl-, methyl ester",pubchem_title,True,2026-12-18T03:33:17Z
+C289,72710774,5F-PB-22,5-fluoro-PB-22,5-fluoro-pb-22,pubchem_title,True,2026-12-18T03:33:17Z
+C266,44206133,AB-CHMINACA,AB-Chminaca,ab-chminaca,pubchem_title,False,2026-12-18T03:33:17Z
+C282,58124325,AB-FUBINACA,N-((1S)-1-(Aminocarbonyl)-2-methylpropyl)-1-((4-fluorophenyl)methyl)-1H-indazole-3-carboxamide,n-((1s)-1-(aminocarbonyl)-2-methylpropyl)-1-((4-fluorophenyl)methyl)-1h-indazole-3-carboxamide,pubchem_title,True,2026-12-18T03:33:17Z
+C286,71301472,AB-PINACA,AB-Pinaca,ab-pinaca,pubchem_title,False,2026-12-18T03:33:17Z
+C261,20055090,ACETORPHINE,Acetorphine,acetorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C157,62307,ACETYL-ALPHA-METHYLFENTANYL,N-(1-(1-Methyl-2-phenylethyl)-4-piperidinyl)-N-phenylacetamide,n-(1-(1-methyl-2-phenylethyl)-4-piperidinyl)-n-phenylacetamide,pubchem_title,True,2026-12-18T03:33:17Z
+C238,5463874,ACETYLDIHYDROCODEINE,Acetyldihydrocodeine,acetyldihydrocodeine,pubchem_title,False,2026-12-18T03:33:17Z
+C197,527015,ACETYLFENTANYL,Acetylfentanyl,acetylfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C086,10517,ACETYLMETHADOL,Methadyl Acetate,methadyl acetate,pubchem_title,True,2026-12-18T03:33:17Z
+C247,10314851,ACRYLOYLFENTANYL (ACRYLFENTANYL),N-Phenyl-N-(1-(2-phenylethyl)-4-piperidinyl)-2-propenamide,n-phenyl-n-(1-(2-phenylethyl)-4-piperidinyl)-2-propenamide,pubchem_title,True,2026-12-18T03:33:17Z
+C312,155907792,ADB-BUTINACA,Adb-butinaca,adb-butinaca,pubchem_title,False,2026-12-18T03:33:17Z
+C284,68894304,"ADB-CHMINACA, MAB-CHMINACA",Adb-chminaca,adb-chminaca,pubchem_title,True,2026-12-18T03:33:17Z
+C285,70969086,ADB-FUBINACA,"N-(1-(Aminocarbonyl)-2,2-dimethylpropyl)-1-((4-fluorophenyl)methyl)-1H-indazole-3-carboxamide","n-(1-(aminocarbonyl)-2,2-dimethylpropyl)-1-((4-fluorophenyl)methyl)-1h-indazole-3-carboxamide",pubchem_title,True,2026-12-18T03:33:17Z
+C187,187760,AH-7921,"3,4-Dichloro-N-((1-(dimethylamino)cyclohexyl)methyl)benzamide","3,4-dichloro-n-((1-(dimethylamino)cyclohexyl)methyl)benzamide",pubchem_title,True,2026-12-18T03:33:17Z
+C135,51263,ALFENTANIL,Alfentanil,alfentanil,pubchem_title,False,2026-12-18T03:33:17Z
+C062,5842,ALLOBARBITAL,Allobarbital,allobarbital,pubchem_title,False,2026-12-18T03:33:17Z
+C122,32938,ALLYLPRODINE,Allylprodine,allylprodine,pubchem_title,False,2026-12-18T03:33:17Z
+C154,62281,ALPHA-METHYLFENTANYL,alpha-Methylfentanyl,alpha-methylfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C158,62309,ALPHA-METHYLTHIOFENTANYL,alpha-Methylthiofentanyl,alpha-methylthiofentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C107,22308,ALPHACETYLMETHADOL,Alphacetylmethadol,alphacetylmethadol,pubchem_title,False,2026-12-18T03:33:17Z
+C140,61119,ALPHAMEPRODINE,Alphameprodine,alphameprodine,pubchem_title,False,2026-12-18T03:33:17Z
+C166,62709,ALPHAMETHADOL,Alphamethadol,alphamethadol,pubchem_title,False,2026-12-18T03:33:17Z
+C185,120738,ALPHAPRODINE,Alphaprodine,alphaprodine,pubchem_title,False,2026-12-18T03:33:17Z
+C005,2118,ALPRAZOLAM,Alprazolam,alprazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C276,53393997,"AM-2201, JWH-2201",AM 2201,am 2201,pubchem_title,True,2026-12-18T03:33:17Z
+C175,91442,AMFEPRAMONE,Diethylpropion Hydrochloride,diethylpropion hydrochloride,pubchem_title,True,2026-12-18T03:33:17Z
+C020,3007,AMFETAMINE,Amphetamine,amphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C125,34870,AMINEPTINE,Amineptine,amineptine,pubchem_title,False,2026-12-18T03:33:17Z
+C101,16630,AMINOREX,Aminorex,aminorex,pubchem_title,False,2026-12-18T03:33:17Z
+C006,2164,AMOBARBITAL,Amobarbital,amobarbital,pubchem_title,False,2026-12-18T03:33:17Z
+C073,8944,ANILERIDINE,Anileridine,anileridine,pubchem_title,False,2026-12-18T03:33:17Z
+C007,2294,BARBITAL,Barbital,barbital,pubchem_title,False,2026-12-18T03:33:17Z
+C164,62516,BENZETHIDINE,Benzethidine,benzethidine,pubchem_title,False,2026-12-18T03:33:17Z
+C215,5311017,BENZFETAMINE,Benzphetamine,benzphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C229,5362507,BENZYLMORPHINE,Benzylmorphine,benzylmorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C153,62279,BETA-HYDROXY-3-METHYLFENTANYL,Ohmefentanyl,ohmefentanyl,pubchem_title,True,2026-12-18T03:33:17Z
+C152,62278,BETA-HYDROXYFENTANYL,beta-Hydroxyfentanyl,beta-hydroxyfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C167,62710,BETACETYLMETHADOL,Betacetylmethadol,betacetylmethadol,pubchem_title,False,2026-12-18T03:33:17Z
+C255,12218309,BETAMEPRODINE,Betameprodine,betameprodine,pubchem_title,False,2026-12-18T03:33:17Z
+C245,10064061,BETAMETHADOL,Betamethadol,betamethadol,pubchem_title,False,2026-12-18T03:33:17Z
+C208,5284516,BETAPRODINE,Betaprodine,betaprodine,pubchem_title,False,2026-12-18T03:33:17Z
+C146,61791,BEZITRAMIDE,Bezitramide,bezitramide,pubchem_title,False,2026-12-18T03:33:17Z
+C149,62065,BROLAMFETAMINE,"2,5-Dimethoxy-4-bromoamphetamine","2,5-dimethoxy-4-bromoamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C008,2441,BROMAZEPAM,Bromazepam,bromazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C308,145975294,BRORPHINE,Brorphine,brorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C009,2451,BROTIZOLAM,Brotizolam,brotizolam,pubchem_title,False,2026-12-18T03:33:17Z
+C201,644073,BUPRENORPHINE,Buprenorphine,buprenorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C011,2481,BUTALBITAL,Butalbital,butalbital,pubchem_title,False,2026-12-18T03:33:17Z
+C313,156588955,BUTONITAZENE,Butonitazene,butonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C200,621174,BUTYRFENTANYL,N-Phenyl-N-(1-(2-phenylethyl)-4-piperidinyl)butanamide,n-phenyl-n-(1-(2-phenylethyl)-4-piperidinyl)butanamide,pubchem_title,True,2026-12-18T03:33:17Z
+C129,37367,CAMAZEPAM,Camazepam,camazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C150,62156,CARFENTANIL,Carfentanil,carfentanil,pubchem_title,False,2026-12-18T03:33:17Z
+C012,2576,CARISOPRODOL,Carisoprodol,carisoprodol,pubchem_title,False,2026-12-18T03:33:17Z
+C192,441457,CATHINE,Cathine,cathine,pubchem_title,False,2026-12-18T03:33:17Z
+C151,62258,CATHINONE,Cathinone,cathinone,pubchem_title,False,2026-12-18T03:33:17Z
+C013,2712,CHLORDIAZEPOXIDE,"7-Chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4H-1,4-benzodiazepin-4-ol","7-chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4h-1,4-benzodiazepin-4-ol",pubchem_title,True,2026-12-18T03:33:17Z
+C014,2789,CLOBAZAM,Clobazam,clobazam,pubchem_title,False,2026-12-18T03:33:17Z
+C015,2802,CLONAZEPAM,Clonazepam,clonazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C165,62528,CLONITAZENE,Clonitazene,clonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C016,2809,CLORAZEPATE,Clorazepate,clorazepate,pubchem_title,False,2026-12-18T03:33:17Z
+C017,2811,CLOTIAZEPAM,Clotiazepam,clotiazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C018,2816,CLOXAZOLAM,Cloxazolam,cloxazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C195,446220,COCAINE,Cocaine,cocaine,pubchem_title,False,2026-12-18T03:33:17Z
+C207,5284371,CODEINE,Codeine,codeine,pubchem_title,False,2026-12-18T03:33:17Z
+C278,57358582,CODOXIME,"((((5alpha)-4,5-Epoxy-3-methoxy-17-methylmorphinan-6-ylidene)amino)oxy)acetic acid","((((5alpha)-4,5-epoxy-3-methoxy-17-methylmorphinan-6-ylidene)amino)oxy)acetic acid",pubchem_title,True,2026-12-18T03:33:17Z
+C251,10472960,CROTONYLFENTANYL,Crotonyl fentanyl,crotonyl fentanyl,pubchem_title,True,2026-12-18T03:33:17Z
+C294,117650402,CUMYL-4CN-BINACA,1-(4-cyanobutyl)-N-(2-phenylpropan-2-yl)-1H-indazole-3-carboxamide,1-(4-cyanobutyl)-n-(2-phenylpropan-2-yl)-1h-indazole-3-carboxamide,pubchem_title,True,2026-12-18T03:33:17Z
+C301,134818034,CUMYL-PEGACLONE,CUMYL-PeGACLONE,cumyl-pegaclone,pubchem_title,False,2026-12-18T03:33:17Z
+C061,5838,CYCLOBARBITAL,Cyclobarbital,cyclobarbital,pubchem_title,False,2026-12-18T03:33:17Z
+C303,137332271,CYCLOPROPYLFENTANYL,Cyclopropylfentanyl,cyclopropylfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C103,17925,DELORAZEPAM,Delorazepam,delorazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C223,5362456,DESOMORPHINE,Desomorphine,desomorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C064,6090,DET,"N,N-Diethyltryptamine","n,n-diethyltryptamine",pubchem_title,True,2026-12-18T03:33:17Z
+C060,5826,DEXAMFETAMINE,Dextroamphetamine,dextroamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C178,92943,DEXTROMORAMIDE,Dextromoramide,dextromoramide,pubchem_title,False,2026-12-18T03:33:17Z
+C083,10100,DEXTROPROPOXYPHENE,Propoxyphene,propoxyphene,pubchem_title,True,2026-12-18T03:33:17Z
+C159,62370,DIAMPROMIDE,Diampromide,diampromide,pubchem_title,False,2026-12-18T03:33:17Z
+C022,3016,DIAZEPAM,Diazepam,diazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C068,6833,DIETHYLTHIAMBUTENE,Diethylthiambutene,diethylthiambutene,pubchem_title,False,2026-12-18T03:33:17Z
+C124,34328,DIFENOXIN,Difenoxin,difenoxin,pubchem_title,False,2026-12-18T03:33:17Z
+C209,5284543,DIHYDROCODEINE,Dihydrocodeine,dihydrocodeine,pubchem_title,False,2026-12-18T03:33:17Z
+C184,107765,DIHYDROETORPHINE,Dihydroetorphine,dihydroetorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C221,5359421,DIHYDROMORPHINE,Dihydromorphine,dihydromorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C102,17036,DIMENOXADOL,Dimenoxadol,dimenoxadol,pubchem_title,False,2026-12-18T03:33:17Z
+C113,28397,DIMEPHEPTANOL,"3-Heptanol, 6-(dimethylamino)-4,4-diphenyl-","3-heptanol, 6-(dimethylamino)-4,4-diphenyl-",pubchem_title,True,2026-12-18T03:33:17Z
+C088,10668,DIMETHYLTHIAMBUTENE,Dimethylthiambutene,dimethylthiambutene,pubchem_title,False,2026-12-18T03:33:17Z
+C134,48194,DIOXAPHETYL BUTYRATE,Dioxaphetyl Butyrate,dioxaphetyl butyrate,pubchem_title,False,2026-12-18T03:33:17Z
+C094,13505,DIPHENOXYLATE,Diphenoxylate,diphenoxylate,pubchem_title,False,2026-12-18T03:33:17Z
+C092,13331,DIPIPANONE,Dipipanone,dipipanone,pubchem_title,False,2026-12-18T03:33:17Z
+C169,62787,DMA,"(+-)-2,5-Dimethoxyamphetamine","(+-)-2,5-dimethoxyamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C126,36276,DMHP,"3-(1,2-dimethylheptyl)-7,8,9,10-tetrahydro-6,6,9-trimethyl-6H-dibenzo(b,d)pyran-1-ol","3-(1,2-dimethylheptyl)-7,8,9,10-tetrahydro-6,6,9-trimethyl-6h-dibenzo(b,d)pyran-1-ol",pubchem_title,True,2026-12-18T03:33:17Z
+C063,6089,DMT,"N,N-Dimethyltryptamine","n,n-dimethyltryptamine",pubchem_title,True,2026-12-18T03:33:17Z
+C198,542036,DOC,"2,5-Dimethoxy-4-chloroamphetamine","2,5-dimethoxy-4-chloroamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C112,27402,DOET,"2,5-Dimethoxy-4-ethylamphetamine","2,5-dimethoxy-4-ethylamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C236,5463863,DROTEBANOL,Drotebanol,drotebanol,pubchem_title,False,2026-12-18T03:33:17Z
+C176,91460,ECGONINE,Ecgonine,ecgonine,pubchem_title,False,2026-12-18T03:33:17Z
+C023,3261,ESTAZOLAM,Estazolam,estazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C309,149797386,ETAZENE,Etodesnitazene,etodesnitazene,pubchem_title,True,2026-12-18T03:33:17Z
+C206,5281077,ETHCHLORVYNOL,Ethchlorvynol,ethchlorvynol,pubchem_title,False,2026-12-18T03:33:17Z
+C024,3284,ETHINAMATE,Ethinamate,ethinamate,pubchem_title,False,2026-12-18T03:33:17Z
+C025,3299,ETHYL LOFLAZEPATE,Ethyl Loflazepate,ethyl loflazepate,pubchem_title,False,2026-12-18T03:33:17Z
+C133,46424,ETHYLMETHYLTHIAMBUTENE,Ethylmethylthiambutene,ethylmethylthiambutene,pubchem_title,False,2026-12-18T03:33:17Z
+C218,5359271,ETHYLMORPHINE,Ethylmorphine,ethylmorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C100,16622,ETICYCLIDINE,N-ethyl-1-phenylcyclohexanamine,n-ethyl-1-phenylcyclohexanamine,pubchem_title,True,2026-12-18T03:33:17Z
+C077,9982,ETILAMFETAMINE,N-Ethylamphetamine,n-ethylamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C026,3307,ETIZOLAM,Etizolam,etizolam,pubchem_title,False,2026-12-18T03:33:17Z
+C093,13493,ETONITAZENE,Etonitazene,etonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C316,162623834,ETONITAZEPIPNE,Etonitazepipne,etonitazepipne,pubchem_title,False,2026-12-18T03:33:17Z
+C311,155804760,ETONITAZEPYNE,Etonitazepyne,etonitazepyne,pubchem_title,False,2026-12-18T03:33:17Z
+C202,644209,ETORPHINE,Etorphine,etorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C143,61122,ETOXERIDINE,Etoxeridine,etoxeridine,pubchem_title,False,2026-12-18T03:33:17Z
+C071,8367,ETRYPTAMINE,Alpha-Ethyltryptamine,alpha-ethyltryptamine,pubchem_title,True,2026-12-18T03:33:17Z
+C096,14584,FENCAMFAMIN,Fencamfamine,fencamfamine,pubchem_title,True,2026-12-18T03:33:17Z
+C104,19527,FENETYLLINE,Fenethylline,fenethylline,pubchem_title,True,2026-12-18T03:33:17Z
+C147,61810,FENPROPOREX,Fenproporex,fenproporex,pubchem_title,False,2026-12-18T03:33:17Z
+C027,3345,FENTANYL,Fentanyl,fentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C028,3369,FLUDIAZEPAM,Fludiazepam,fludiazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C029,3380,FLUNITRAZEPAM,Flunitrazepam,flunitrazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C030,3393,FLURAZEPAM,Flurazepam,flurazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C296,119026173,"FUB-AMB, MMB-FUBINACA, AMB-FUBINACA",Amb-fubinaca,amb-fubinaca,pubchem_title,True,2026-12-18T03:33:17Z
+C259,13653606,FURANYLFENTANYL,Furanylfentanyl,furanylfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C144,61306,FURETHIDINE,Furethidine,furethidine,pubchem_title,False,2026-12-18T03:33:17Z
+C031,3487,GLUTETHIMIDE,Glutethimide,glutethimide,pubchem_title,False,2026-12-18T03:33:17Z
+C118,31640,HALAZEPAM,Halazepam,halazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C032,3563,HALOXAZOLAM,Haloxazolam,haloxazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C232,5462328,HEROIN,Heroin,heroin,pubchem_title,False,2026-12-18T03:33:17Z
+C196,522237,HEXAHYDROCANNABINOL (HHC),C(11)-Methyl-hexahydrocannabinol,c(11)-methyl-hexahydrocannabinol,pubchem_title,True,2026-12-18T03:33:17Z
+C210,5284569,HYDROCODONE,Hydrocodone,hydrocodone,pubchem_title,False,2026-12-18T03:33:17Z
+C235,5463858,HYDROMORPHINOL,Hydromorphinol,hydromorphinol,pubchem_title,False,2026-12-18T03:33:17Z
+C211,5284570,HYDROMORPHONE,Hydromorphone,hydromorphone,pubchem_title,False,2026-12-18T03:33:17Z
+C141,61120,HYDROXYPETHIDINE,Hydroxypethidine,hydroxypethidine,pubchem_title,False,2026-12-18T03:33:17Z
+C079,10072,ISOMETHADONE,Isomethadone,isomethadone,pubchem_title,False,2026-12-18T03:33:17Z
+C307,145721979,ISOTONITAZENE,"N,N-Diethyl-2-((4-(1-methylethoxy)phenyl)methyl)-5-nitro-1H-benzimidazole-1-ethanamine","n,n-diethyl-2-((4-(1-methylethoxy)phenyl)methyl)-5-nitro-1h-benzimidazole-1-ethanamine",pubchem_title,True,2026-12-18T03:33:17Z
+C249,10382701,"JWH-018, AM-678",Jwh 018,jwh 018,pubchem_title,True,2026-12-18T03:33:17Z
+C123,33746,KETAZOLAM,Ketazolam,ketazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C084,10101,KETOBEMIDONE,Ketobemidone,ketobemidone,pubchem_title,False,2026-12-18T03:33:17Z
+C194,443970,LEFETAMINE,Lefetamine,lefetamine,pubchem_title,False,2026-12-18T03:33:17Z
+C121,32893,LEVAMFETAMINE,(-)-Amphetamine,(-)-amphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C127,36604,LEVMETAMFETAMINE,Levmetamfetamine,levmetamfetamine,pubchem_title,False,2026-12-18T03:33:17Z
+C222,5362449,LEVOMETHORPHAN2,Levomethorphan,levomethorphan,pubchem_title,True,2026-12-18T03:33:17Z
+C250,10453145,LEVOMORAMIDE,"1-((3R)-3-Methyl-4-(4-morpholinyl)-1-oxo-2,2-diphenylbutyl)pyrrolidine","1-((3r)-3-methyl-4-(4-morpholinyl)-1-oxo-2,2-diphenylbutyl)pyrrolidine",pubchem_title,True,2026-12-18T03:33:17Z
+C228,5362482,LEVOPHENACYLMORPHAN,Levophenacylmorphan,levophenacylmorphan,pubchem_title,False,2026-12-18T03:33:17Z
+C219,5359272,LEVORPHANOL2,Levorphanol,levorphanol,pubchem_title,True,2026-12-18T03:33:17Z
+C204,3033860,LOPRAZOLAM,Loprazolam,loprazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C034,3958,LORAZEPAM,Lorazepam,lorazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C091,13314,LORMETAZEPAM,Lormetazepam,lormetazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C035,4020,MAZINDOL,Mazindol,mazindol,pubchem_title,False,2026-12-18T03:33:17Z
+C004,1615,MDMA,"3,4-Methylenedioxymethamphetamine","3,4-methylenedioxymethamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C310,155804661,MDMB-4en-PINACA,MDMB-4en-PINACA,mdmb-4en-pinaca,pubchem_title,False,2026-12-18T03:33:17Z
+C300,129844472,MDMB-CHMICA,"methyl 2-(1-(cyclohexylmethyl)-1H-indole-3-carboxamido)-3,3-dimethylbutanoate","methyl 2-(1-(cyclohexylmethyl)-1h-indole-3-carboxamido)-3,3-dimethylbutanoate",pubchem_title,True,2026-12-18T03:33:17Z
+C262,20111961,"MDPV, 3,4-methylenedioxypyrovalerone",Methylenedioxypyrovalerone,methylenedioxypyrovalerone,pubchem_title,True,2026-12-18T03:33:17Z
+C075,9567,MECLOQUALONE,Mecloqualone,mecloqualone,pubchem_title,False,2026-12-18T03:33:17Z
+C036,4041,MEDAZEPAM,Medazepam,medazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C105,21777,MEFENOREX,Mefenorex,mefenorex,pubchem_title,False,2026-12-18T03:33:17Z
+C038,4064,MEPROBAMATE,Meprobamate,meprobamate,pubchem_title,False,2026-12-18T03:33:17Z
+C242,9551611,MESOCARB,Mesocarb,mesocarb,pubchem_title,False,2026-12-18T03:33:17Z
+C089,10836,METAMFETAMINE,Methamphetamine,methamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C001,1206,METAMFETAMINE RACEMATE,DL-methamphetamine,dl-methamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C193,443404,METAZOCINE,Metazocine,metazocine,pubchem_title,False,2026-12-18T03:33:17Z
+C040,4095,METHADONE,Methadone,methadone,pubchem_title,False,2026-12-18T03:33:17Z
+C117,31331,METHADONE INTERMEDIATE,Didiavalo,didiavalo,pubchem_title,True,2026-12-18T03:33:17Z
+C065,6292,METHAQUALONE,Methaqualone,methaqualone,pubchem_title,False,2026-12-18T03:33:17Z
+C203,968688,METHOXYACETYLFENTANYL,Methoxyacetylfentanyl,methoxyacetylfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C230,5362518,METHYLDESORPHINE,Methyldesorphine,methyldesorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C239,5464303,METHYLDIHYDROMORPHINE,Methyldihydromorphine,methyldihydromorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C041,4158,METHYLPHENIDATE,Methylphenidate,methylphenidate,pubchem_title,False,2026-12-18T03:33:17Z
+C069,8271,METHYLPHENOBARBITAL,Mephobarbital,mephobarbital,pubchem_title,True,2026-12-18T03:33:17Z
+C042,4162,METHYPRYLON,Methyprylon,methyprylon,pubchem_title,False,2026-12-18T03:33:17Z
+C275,53316366,METONITAZENE,Metonitazene,metonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C220,5359353,METOPON,Metopon,metopon,pubchem_title,False,2026-12-18T03:33:17Z
+C043,4192,MIDAZOLAM,Midazolam,midazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C110,26175,MMDA,"3-Methoxy-4,5-methylenedioxyamphetamine","3-methoxy-4,5-methylenedioxyamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C199,567581,MORAMIDE INTERMEDIATE,"beta-Methyl-alpha,alpha-diphenyl-4-morpholinebutanoic acid","beta-methyl-alpha,alpha-diphenyl-4-morpholinebutanoic acid",pubchem_title,True,2026-12-18T03:33:17Z
+C142,61121,MORPHERIDINE,Morpheridine,morpheridine,pubchem_title,False,2026-12-18T03:33:17Z
+C214,5288826,MORPHINE,Morphine,morphine,pubchem_title,False,2026-12-18T03:33:17Z
+C226,5362459,MORPHINE-N-OXIDE,"(17S)-7,8-Didehydro-4,5alpha-epoxy-17-methylmorphinan-3,6alpha-diol 17-oxide","(17s)-7,8-didehydro-4,5alpha-epoxy-17-methylmorphinan-3,6alpha-diol 17-oxide",pubchem_title,True,2026-12-18T03:33:17Z
+C145,61583,MPPP,4-propionyloxy-4-phenyl-N-methylpiperidine,4-propionyloxy-4-phenyl-n-methylpiperidine,pubchem_title,True,2026-12-18T03:33:17Z
+C189,431865,MT-45,MT-45,mt-45,pubchem_title,False,2026-12-18T03:33:17Z
+C224,5362457,MYROPHINE,Myrophine,myrophine,pubchem_title,False,2026-12-18T03:33:17Z
+C315,162623580,N-DESETHYL ETONITAZENE,N-Desethyletonitazene,n-desethyletonitazene,pubchem_title,True,2026-12-18T03:33:17Z
+C317,162623899,N-DESETHYL ISOTONITAZENE,N-Desethylisotonitazene,n-desethylisotonitazene,pubchem_title,True,2026-12-18T03:33:17Z
+C318,168322631,N-PYRROLIDINO ISOTONITAZENE,N-Pyrrolidino Isotonitazene,n-pyrrolidino isotonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C320,168323127,N-PYRROLIDINO METONITAZENE,N-Pyrrolidino Metonitazene,n-pyrrolidino metonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C319,168322728,N-PYRROLIDINO PROTONITAZENE,N-Pyrrolidino Protonitazene,n-pyrrolidino protonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C171,75994,"N-benzyl piperazine, benzylpiperazine, BZP",1-Benzylpiperazine,1-benzylpiperazine,pubchem_title,True,2026-12-18T03:33:17Z
+C183,105039,"N-ethyl MDA, MDEA",Methylenedioxyethamphetamine,methylenedioxyethamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C268,44719567,N-ethyl norpentylone,"1,3-Benzodioxolyl-N-ethylpentanamine","1,3-benzodioxolyl-n-ethylpentanamine",pubchem_title,True,2026-12-18T03:33:17Z
+C302,134822125,N-ethylhexedrone,N-Ethylhexedrone,n-ethylhexedrone,pubchem_title,False,2026-12-18T03:33:17Z
+C181,98528,N-hydroxy MDA,"N-hydroxy-3,4-methylenedioxyamphetamine","n-hydroxy-3,4-methylenedioxyamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C237,5463872,NICOCODINE,Nicocodine,nicocodine,pubchem_title,False,2026-12-18T03:33:17Z
+C240,5464304,NICODICODINE,Nicodicodine,nicodicodine,pubchem_title,False,2026-12-18T03:33:17Z
+C227,5362460,NICOMORPHINE,Nicomorphine,nicomorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C044,4496,NIMETAZEPAM,Nimetazepam,nimetazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C045,4506,NITRAZEPAM,Nitrazepam,nitrazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C098,15129,NORACYMETHADOL,Noracymethadol,noracymethadol,pubchem_title,False,2026-12-18T03:33:17Z
+C243,9925873,NORCODEINE,Norcodeine,norcodeine,pubchem_title,False,2026-12-18T03:33:17Z
+C019,2997,NORDAZEPAM,Nordiazepam,nordiazepam,pubchem_title,True,2026-12-18T03:33:17Z
+C234,5463854,NORLEVORPHANOL,(-)-3-Hydroxymorphinan,(-)-3-hydroxymorphinan,pubchem_title,True,2026-12-18T03:33:17Z
+C082,10090,NORMETHADONE,Normethadone,normethadone,pubchem_title,False,2026-12-18T03:33:17Z
+C233,5462508,NORMORPHINE,Normorphine,normorphine,pubchem_title,False,2026-12-18T03:33:17Z
+C108,22391,NORPIPANONE,Norpipanone,norpipanone,pubchem_title,False,2026-12-18T03:33:17Z
+C136,60575,OCFENTANIL,Ocfentanil,ocfentanil,pubchem_title,False,2026-12-18T03:33:17Z
+C231,5462306,ORIPAVINE,Oripavine,oripavine,pubchem_title,False,2026-12-18T03:33:17Z
+C305,137699872,ORTHOFLUOROFENTANYL,ortho-Fluorofentanyl hydrochloride,ortho-fluorofentanyl hydrochloride,pubchem_title,True,2026-12-18T03:33:17Z
+C046,4616,OXAZEPAM,Oxazepam,oxazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C047,4617,OXAZOLAM,Oxazolam,oxazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C212,5284603,OXYCODONE,Oxycodone,oxycodone,pubchem_title,False,2026-12-18T03:33:17Z
+C213,5284604,OXYMORPHONE,Oxymorphone,oxymorphone,pubchem_title,False,2026-12-18T03:33:17Z
+C156,62300,PARA-FLUOROFENTANYL,N-(4-fluorophenyl)-N-(1-(2-phenylethyl)-4-piperidinyl)propanamide,n-(4-fluorophenyl)-n-(1-(2-phenylethyl)-4-piperidinyl)propanamide,pubchem_title,True,2026-12-18T03:33:17Z
+C291,86280430,PARAFLUOROBUTYRYLFENTANYL,4-Fluorobutyrfentanyl,4-fluorobutyrfentanyl,pubchem_title,True,2026-12-18T03:33:17Z
+C048,4723,PEMOLINE,Pemoline,pemoline,pubchem_title,False,2026-12-18T03:33:17Z
+C191,441278,PENTAZOCINE,Pentazocine,pentazocine,pubchem_title,False,2026-12-18T03:33:17Z
+C049,4737,PENTOBARBITAL,Pentobarbital,pentobarbital,pubchem_title,False,2026-12-18T03:33:17Z
+C139,60977,PEPAP,1-(-2-Phenethyl)-4-phenyl-4-acetoxypiperidine,1-(-2-phenethyl)-4-phenyl-4-acetoxypiperidine,pubchem_title,True,2026-12-18T03:33:17Z
+C037,4058,PETHIDINE,Meperidine,meperidine,pubchem_title,True,2026-12-18T03:33:17Z
+C163,62513,PETHIDINE INTERMEDIATE A,1-Methyl-4-phenylpiperidine-4-carbonitrile,1-methyl-4-phenylpiperidine-4-carbonitrile,pubchem_title,True,2026-12-18T03:33:17Z
+C120,32414,PETHIDINE INTERMEDIATE B,Normeperidine,normeperidine,pubchem_title,True,2026-12-18T03:33:17Z
+C182,101106,PETHIDINE INTERMEDIATE C,Meperidine acid,meperidine acid,pubchem_title,True,2026-12-18T03:33:17Z
+C081,10089,PHENADOXONE,Phenadoxone,phenadoxone,pubchem_title,False,2026-12-18T03:33:17Z
+C072,8523,PHENAMPROMIDE,Phenampromide,phenampromide,pubchem_title,False,2026-12-18T03:33:17Z
+C097,14707,PHENAZOCINE,Phenazocine,phenazocine,pubchem_title,False,2026-12-18T03:33:17Z
+C066,6468,PHENCYCLIDINE,Phencyclidine,phencyclidine,pubchem_title,False,2026-12-18T03:33:17Z
+C115,30487,PHENDIMETRAZINE,Phendimetrazine,phendimetrazine,pubchem_title,False,2026-12-18T03:33:17Z
+C050,4762,PHENMETRAZINE,Phenmetrazine,phenmetrazine,pubchem_title,False,2026-12-18T03:33:17Z
+C051,4763,PHENOBARBITAL,Phenobarbital,phenobarbital,pubchem_title,False,2026-12-18T03:33:17Z
+C225,5362458,PHENOMORPHAN,Phenomorphan,phenomorphan,pubchem_title,False,2026-12-18T03:33:17Z
+C090,11226,PHENOPERIDINE,Phenoperidine,phenoperidine,pubchem_title,False,2026-12-18T03:33:17Z
+C052,4771,PHENTERMINE,Phentermine,phentermine,pubchem_title,False,2026-12-18T03:33:17Z
+C216,5311356,PHOLCODINE,Pholcodine,pholcodine,pubchem_title,False,2026-12-18T03:33:17Z
+C106,21950,PIMINODINE,Piminodine,piminodine,pubchem_title,False,2026-12-18T03:33:17Z
+C131,40391,PINAZEPAM,Pinazepam,pinazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C080,10083,PIPRADROL,Pipradrol,pipradrol,pubchem_title,False,2026-12-18T03:33:17Z
+C074,9331,PIRITRAMIDE,Piritramide,piritramide,pubchem_title,False,2026-12-18T03:33:17Z
+C119,31721,PMA,(+-)-p-Methoxyamphetamine,(+-)-p-methoxyamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C174,90766,PMMA,4-Methoxymethamphetamine,4-methoxymethamphetamine,pubchem_title,True,2026-12-18T03:33:17Z
+C053,4890,PRAZEPAM,Prazepam,prazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C138,60969,PROHEPTAZINE,Proheptazine,proheptazine,pubchem_title,False,2026-12-18T03:33:17Z
+C160,62373,PROPERIDINE,Properidine,properidine,pubchem_title,False,2026-12-18T03:33:17Z
+C111,26216,PROPIRAM,Propiram,propiram,pubchem_title,False,2026-12-18T03:33:17Z
+C314,156589001,PROTONITAZENE,Protonitazene,protonitazene,pubchem_title,False,2026-12-18T03:33:17Z
+C087,10624,PSILOCYBINE,Psilocybin,psilocybin,pubchem_title,True,2026-12-18T03:33:17Z
+C095,14373,PYROVALERONE,Pyrovalerone,pyrovalerone,pubchem_title,False,2026-12-18T03:33:17Z
+C021,3008,RACEMETHORPHAN4,(+-)-3-Methoxy-17-methylmorphinan,(+-)-3-methoxy-17-methylmorphinan,pubchem_title,True,2026-12-18T03:33:17Z
+C076,9648,RACEMORAMIDE,Racemoramide,racemoramide,pubchem_title,False,2026-12-18T03:33:17Z
+C033,3918,RACEMORPHAN4,Orphan,orphan,pubchem_title,True,2026-12-18T03:33:17Z
+C137,60815,REMIFENTANIL,Remifentanil,remifentanil,pubchem_title,False,2026-12-18T03:33:17Z
+C162,62436,ROLICYCLIDINE,Rolicyclidine,rolicyclidine,pubchem_title,False,2026-12-18T03:33:17Z
+C010,2479,SECBUTABARBITAL,Butabarbital,butabarbital,pubchem_title,True,2026-12-18T03:33:17Z
+C055,5193,SECOBARBITAL,Secobarbital,secobarbital,pubchem_title,False,2026-12-18T03:33:17Z
+C173,85875,"STP, DOM","2,5-Dimethoxy-4-Methylamphetamine","2,5-dimethoxy-4-methylamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C132,41693,SUFENTANIL,Sufentanil,sufentanil,pubchem_title,False,2026-12-18T03:33:17Z
+C056,5391,TEMAZEPAM,Temazepam,temazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C003,1614,TENAMFETAMINE,"3,4-Methylenedioxyamphetamine","3,4-methylenedioxyamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C168,62751,TENOCYCLIDINE,Tenocyclidine,tenocyclidine,pubchem_title,False,2026-12-18T03:33:17Z
+C099,16078,TETRAHYDRO-CANNABINOL,Tetrahydrocannabinol,tetrahydrocannabinol,pubchem_title,True,2026-12-18T03:33:17Z
+C304,137332293,TETRAHYDROFURANYLFENTANYL (THF-F),Tetrahydrofuranyl fentanyl,tetrahydrofuranyl fentanyl,pubchem_title,True,2026-12-18T03:33:17Z
+C109,25215,TETRAZEPAM,Tetrazepam,tetrazepam,pubchem_title,False,2026-12-18T03:33:17Z
+C253,11508377,THEBACON,Thebacon,thebacon,pubchem_title,False,2026-12-18T03:33:17Z
+C217,5324289,THEBAINE,Thebaine,thebaine,pubchem_title,False,2026-12-18T03:33:17Z
+C161,62380,THIOFENTANYL,Thiofentanyl,thiofentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C114,30131,TILIDINE,Tilidine,tilidine,pubchem_title,False,2026-12-18T03:33:17Z
+C116,31016,TMA,"3,4,5-Trimethoxyamphetamine","3,4,5-trimethoxyamphetamine",pubchem_title,True,2026-12-18T03:33:17Z
+C057,5556,TRIAZOLAM,Triazolam,triazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C179,98520,TRIMEPERIDINE,Promedol,promedol,pubchem_title,True,2026-12-18T03:33:17Z
+C258,13544015,U-47700,"3,4-Dichloro-N-(2-(dimethylamino)cyclohexyl)-N-methylbenzamide","3,4-dichloro-n-(2-(dimethylamino)cyclohexyl)-n-methylbenzamide",pubchem_title,True,2026-12-18T03:33:17Z
+C267,44626619,UR-144,"(1-pentyl-1H-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)methanone","(1-pentyl-1h-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)methanone",pubchem_title,True,2026-12-18T03:33:17Z
+C264,21595398,VALERYLFENTANYL,Valerylfentanyl,valerylfentanyl,pubchem_title,False,2026-12-18T03:33:17Z
+C170,72135,VINYLBITAL,Vinylbital,vinylbital,pubchem_title,False,2026-12-18T03:33:17Z
+C280,57501498,XLR-11,Xlr 11,xlr 11,pubchem_title,True,2026-12-18T03:33:17Z
+C128,36910,ZIPEPROL,Zipeprol,zipeprol,pubchem_title,False,2026-12-18T03:33:17Z
+C058,5732,ZOLPIDEM,Zolpidem,zolpidem,pubchem_title,False,2026-12-18T03:33:17Z
+C293,102107923,alpha-PHP,alpha-PHP,alpha-php,pubchem_title,False,2026-12-18T03:33:17Z
+C252,11148955,alpha-PVP 7,Alpha-Pyrrolidinopentiophenone,alpha-pyrrolidinopentiophenone,pubchem_title,True,2026-12-18T03:33:17Z
+C283,59809191,alpha-PiHP,4-Methyl-1-phenyl-2-(pyrrolidin-1-yl)pentan-1-one,4-methyl-1-phenyl-2-(pyrrolidin-1-yl)pentan-1-one,pubchem_title,True,2026-12-18T03:33:17Z
+C257,12562546,bromazolam,Bromazolam,bromazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C067,6473,butobarbital,Butobarbital,butobarbital,pubchem_title,False,2026-12-18T03:33:17Z
+C256,12317881,clonazolam,Clonazolam,clonazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C172,76168,"diclazepam, chlorodiazepam",Chlorodiazepam,chlorodiazepam,pubchem_title,True,2026-12-18T03:33:17Z
+C297,119057570,dipentylone,Dipentylone,dipentylone,pubchem_title,False,2026-12-18T03:33:17Z
+C188,206666,diphenidine,Diphenidine,diphenidine,pubchem_title,False,2026-12-18T03:33:17Z
+C277,57252245,ethylone,Ethylone,ethylone,pubchem_title,False,2026-12-18T03:33:17Z
+C205,3080846,ethylphenidate,Ethylphenidate,ethylphenidate,pubchem_title,False,2026-12-18T03:33:17Z
+C279,57360686,eutylone,Eutylone,eutylone,pubchem_title,False,2026-12-18T03:33:17Z
+C248,10359044,flualprazolam,"8-chloro-6-(2-fluorophenyl)-1-methyl-4H-(1,2,4)triazolo(4,3-a)(1,4)benzodiazepine","8-chloro-6-(2-fluorophenyl)-1-methyl-4h-(1,2,4)triazolo(4,3-a)(1,4)benzodiazepine",pubchem_title,True,2026-12-18T03:33:17Z
+C265,21930924,flubromazolam,Flubromazolam,flubromazolam,pubchem_title,False,2026-12-18T03:33:17Z
+C085,10413,gamma-HYDROXYBUTIRIC ACID,4-Hydroxybutyric Acid,4-hydroxybutyric acid,pubchem_title,True,2026-12-18T03:33:17Z
+C269,45266826,"mephedrone, 4-methylmethcathinone",Mephedrone,mephedrone,pubchem_title,True,2026-12-18T03:33:17Z
+C039,4076,mescaline,Mescaline,mescaline,pubchem_title,False,2026-12-18T03:33:17Z
+C002,1576,methcathinone,Monomethylpropion,monomethylpropion,pubchem_title,True,2026-12-18T03:33:17Z
+C190,436156,"methiopropamine, MPA",Methiopropamine,methiopropamine,pubchem_title,True,2026-12-18T03:33:17Z
+C273,52911279,"methoxetamine, MXE",2-(3-Methoxyphenyl)-2-(ethylamino)cyclohexanone,2-(3-methoxyphenyl)-2-(ethylamino)cyclohexanone,pubchem_title,True,2026-12-18T03:33:17Z
+C270,45789647,"methylone, beta-keto-MDMA",Methylone,methylone,pubchem_title,True,2026-12-18T03:33:17Z
+C263,20741615,"para-Methyl-4-methylaminorex, 4,4’-DMAR","4,4'-Dimethylaminorex","4,4'-dimethylaminorex",pubchem_title,True,2026-12-18T03:33:17Z
+C070,8334,parahexyl,Synhexyl,synhexyl,pubchem_title,True,2026-12-18T03:33:17Z
+C281,57501499,pentedrone,Pentedrone,pentedrone,pubchem_title,False,2026-12-18T03:33:17Z
+C130,40113,"phenazepam, fenazepam",Phenazepam,phenazepam,pubchem_title,True,2026-12-18T03:33:17Z
+C054,4980,"psilocine, psilotsin",Psilocin,psilocin,pubchem_title,True,2026-12-18T03:33:17Z

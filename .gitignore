@@ -1,0 +1,15 @@
+# CTD 원본 일괄 리포트 (218 MB). 해시는 .cache/ctd/MANIFEST.tsv 에 기록되어 있고
+# data/coverage/fetch_ctd.py 로 다시 받을 수 있다.
+.cache/
+
+# 중간 추출본 — 너무 커서 보고서 작성 모델의 컨텍스트에 들어가지 않는다.
+# (교수 예시 프로젝트의 CSV는 전부 0.4~4 KB)
+# 대상 물질로 좁힌 작은 집계표만 저장소에 넣는다.
+data/coverage/ctd_chem_gene.csv
+data/coverage/ctd_chem_disease.csv
+
+# 실패한 1차 시도의 부분 산출물 (내용은 experiment/attempt_log.md 에 요약)
+data/coverage/_attempt1_partial/
+
+__pycache__/
+*.pyc
