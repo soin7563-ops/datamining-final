@@ -32,6 +32,17 @@ Files used: `CTD_chem_gene_ixns.csv.gz`, `CTD_chemicals_diseases.csv.gz`,
 `CTD_chemicals.csv.gz`, `CTD_diseases.csv.gz`. SHA-256 checksums and retrieval
 timestamps are in `data/coverage/`.
 
+### KEGG should be cited too
+
+The pathway level in §5 is built on KEGG's human gene-to-pathway map, so KEGG is
+a data source and not merely a coverage check. Cite it in the reference list:
+
+> Kanehisa M, Goto S. KEGG: Kyoto Encyclopedia of Genes and Genomes.
+> *Nucleic Acids Res.* 2000;28(1):27–30.
+
+Endpoints used: `rest.kegg.jp/link/pathway/hsa` and `rest.kegg.jp/list/pathway/hsa`,
+retrieved December 2026.
+
 **Retrieval window for every database: December 2026.** State this once in §2.
 
 ---

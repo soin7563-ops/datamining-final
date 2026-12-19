@@ -166,6 +166,33 @@ to repeat it, and it attributes the figures, which the rubric asks about.
 No table of contents — at this length it wastes a page. The safety note from
 `skill/SOURCES.md` §5 goes at the end of section 1.
 
+### The report is one argument, not nine topics
+
+This is the difference between a report a reader follows and a report a reader
+has to assemble. **Each section exists because the previous one made it
+necessary.** Write the chain, do not let the sections sit side by side:
+
+| | The section | Why it has to come next |
+|---|---|---|
+| 1 → 2 | Summary → Databases | The claim is about what *joined public records* show, so the records come first |
+| 2 → 3 | Databases → Linking | Ten databases write the same substance ten ways; nothing can be counted until they are joined |
+| 3 → 4 | Linking → Coverage | Once joined, it is possible to ask what the network actually covers — and what it does not |
+| 4 → 5 | Coverage → The grid | Inside that covered range, every pair is counted |
+| 5 → 6 | The grid → The combination | The grid shows *which level works*; the pair is then selected on that level |
+| 6 → 7, 8 | The combination → Bonus | Two questions the same data answers beyond the pair |
+| → 9 | → Limits | Where all of it stops |
+
+Two concrete requirements, because "flow" is otherwise unenforceable:
+
+- **Every section after §1 opens by standing on the previous one**, in its first
+  sentence, and that sentence still leads with a finding — not with a signpost.
+  ✗ "This section examines the grid." ✓ "With the records joined, all 4,453 pairs
+  can be counted at once — and the two levels disagree."
+- **Never explain the same thing twice in two sections.** If the reader needs a
+  fact in §6 that §3 established, refer to it in four words; do not re-derive it.
+  Repetition is the main way an AI-written report grows past its budget, and the
+  rubric explicitly rewards controlling that.
+
 ### What each section argues
 
 **§1 Summary.** The thesis sentence; the numbers that carry it (**3.6% gene, 9.3%
