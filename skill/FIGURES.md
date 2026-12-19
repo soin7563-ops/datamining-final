@@ -9,6 +9,22 @@ not what the axes are.
 Every figure needs a sentence in the body that refers to it by number before it
 appears.
 
+### Write the path with `../`
+
+The headings below give each file as `experiment/fig_name.png`, which is its path
+from the repository root. **The report lives in `report/`, so in `report.md` the
+link is one level up:**
+
+```markdown
+![Figure 1. Ten databases, unequal coverage of the same 320 substances. ChEMBL
+holds a record for 251; iLINCS for 22. Four compounds appear in none of the
+ten.](../experiment/fig_coverage_by_db.png)
+```
+
+The caption goes inside the square brackets, the path inside the parentheses.
+`report/check_report.py` resolves these paths and fails on any that do not exist,
+so a missing `../` is caught before the document is built.
+
 ---
 
 ## Figure 1 — `experiment/fig_coverage_by_db.png` → §2

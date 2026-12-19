@@ -27,11 +27,16 @@ def read(p):
         return list(csv.DictReader(f))
 
 
+# 스킬 문서는 형식을 설명하려고 가짜 경로를 보여 준다. 그것까지 찾으면 안 된다.
+PLACEHOLDER = ("fig_name.png", "section_N.md", "table_*.csv", "fig_*.png")
+
 print("=== 1. 스킬이 가리키는 파일이 전부 있는가 ===")
 text = {p.name: p.read_text(encoding="utf-8") for p in SK.glob("*.md")}
 refs = set()
 for body in text.values():
-    refs |= set(re.findall(r"`((?:data|experiment|skill)/[A-Za-z0-9_./*-]+)`", body))
+    refs |= set(re.findall(r"`(?:\.\./)?((?:data|experiment|skill)/[A-Za-z0-9_./*-]+)`", body))
+    refs |= set(re.findall(r"\]\((?:\.\./)?((?:data|experiment|skill)/[A-Za-z0-9_./-]+)\)", body))
+refs = {r for r in refs if not any(r.endswith(p) for p in PLACEHOLDER)}
 missing = []
 for r in sorted(refs):
     if "*" in r:
@@ -42,7 +47,8 @@ for r in sorted(refs):
 check(f"경로 참조 {len(refs)}건", not missing, "없는 파일: " + ", ".join(missing) if missing else "전부 존재")
 
 print("\n=== 2. FIGURES.md 가 지정한 그림이 전부 있는가 ===")
-figs = re.findall(r"`(experiment/fig_[a-z_]+\.png)`", text["FIGURES.md"])
+figs = [f for f in re.findall(r"(?:\.\./)?(experiment/fig_[a-z_]+\.png)", text["FIGURES.md"])
+        if not f.endswith("fig_name.png")]
 gone = [f for f in figs if not (ROOT / f).exists()]
 check(f"그림 {len(set(figs))}장", not gone, ", ".join(gone) if gone else "전부 존재")
 have = {p.name for p in (ROOT / "experiment").glob("fig_*.png")}

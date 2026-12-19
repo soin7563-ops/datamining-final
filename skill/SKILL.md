@@ -13,12 +13,11 @@ need is in this repository. Read this file first, then follow it exactly.
 | **Reasoning** | `reasoning_effort: high` |
 | **Context** | Use the maximum available (512K). |
 
-`high` is the setting the submitted report was generated with, and it is the
-setting to reproduce at. Some front-ends expose `max`; this project does not use
-it, because a report generated at one setting and reproduced at another is not a
-reproduction. A run at `medium` also satisfies this skill and reaches the same
-conclusions, but the section budgets and the banned-construction list in
-`STYLE.md` are followed more closely at `high`.
+**Reproduce at `high`.** That is the setting the submitted report was generated
+with, and the only thing that makes the two comparable. Some interfaces expose
+`xhigh` or `max` above it; this project does not use them. A report produced at one
+setting and reproduced at another is not a reproduction, so a higher setting is a
+worse match here even though it is a stronger model configuration.
 
 `reasoning_effort` is **off by default** in this API. If it is not set explicitly,
 the report is written without reasoning and the argument in Section 5 will come out
@@ -121,7 +120,11 @@ show is pharmacokinetic competition — the same metabolising enzyme.
 
 Hold to these. The totals are limits.
 
-| § | Section | Words | Figures / tables |
+**The section headings are fixed text.** Copy them exactly. The reproducibility
+test compares the structure of two reports, so a heading that drifts is a
+difference the grader has to account for. Write them as `## 1. Summary` and so on.
+
+| § | Heading — copy verbatim | Words | Figures / tables |
 |---|---|---:|---|
 | 1 | Summary | 300 | — |
 | 2 | Databases and what was extracted | 650 | Fig. 1, Fig. 2, Table 1 |
@@ -134,8 +137,25 @@ Hold to these. The totals are limits.
 | 9 | Limits, errors, and how to reproduce this | 450 | Table 5 |
 | | **Total** | **≈ 4,350** | 9 figures, 5 tables |
 
-Add a title, a one-line scope statement, and the safety note from
-`skill/SOURCES.md`. No table of contents — at this length it wastes a page.
+**The title is fixed too**, so that two runs can be laid side by side:
+
+```
+# Shared Biological Nodes Between Opioids and Sedatives:
+# An Evidence Network Built from Ten Public Databases
+```
+
+Write it as one `# ` line. Directly under it, one italic line and nothing else:
+
+```
+*An analysis of public records for INCB-controlled substances. Data retrieved
+December 2026. Figures produced with matplotlib by the scripts in `experiment/`.*
+```
+
+That line is not decoration. It states the retrieval window once so no section has
+to repeat it, and it attributes the figures, which the rubric asks about.
+
+No table of contents — at this length it wastes a page. The safety note from
+`skill/SOURCES.md` §5 goes at the end of section 1.
 
 ### What each section argues
 
@@ -165,16 +185,49 @@ which invert cleanly and were chosen before any result was seen.
 
 **§6 The combination.** Why fentanyl and midazolam, under the declared rule. The
 CYP3A4 mechanism, with the evidence table. Then the ABCB1 asymmetry — state it;
-do not bury it. The combination is an illustration of what the network records,
-not a clinical claim.
+do not bury it.
+
+Two things in this section are easy to get wrong, and both are graded:
+
+- **Do not call it the strongest combination.** Two pairs score higher on the
+  declared metric and were excluded for sharing no mechanistically classified
+  gene. The rule picks the strongest pair *visible at both levels*. Say that, and
+  give the morphine × diazepam numbers from `FINDINGS.md` §6 — 68 shared outcome
+  nodes against the selected pair's 37, excluded by C4 alone. It is the clearest
+  demonstration in the report that the thesis holds, because the pairs that
+  converge hardest on outcomes are precisely the ones with no gene-level trace.
+- **Do not call it first without the qualifier.** Re-ranked on non-hub nodes it
+  is second, by 0.0018. Top group: robust. First place: metric-dependent.
+
+The combination is an illustration of what the network records, not a clinical
+claim.
 
 **§7–8 Bonus.** Keep each to one page. §8 must make the connection to §5 explicit:
 the gene where interactions converge is a gene whose activity differs between
 people, and the gene with the most pharmacogenomic annotation is one the method
 structurally cannot see.
 
-**§9 Limits.** Table 5 from `FINDINGS.md`. Then the reproduction instructions in
-three lines, pointing at `README.md`.
+**§9 Limits.** Table 5 from `FINDINGS.md`, then the attempts-and-mistakes material
+from `FINDINGS.md` §10 — pick four or five, not all ten, and favour the ones where
+the project caught itself. Close with reproduction in three sentences: the
+repository holds every script, `README.md` lists them in order with timings, and
+`skill/FINDINGS.md` pins the conclusions a regenerated report must still reach.
+You do not need to read `README.md` to write that.
+
+### Prose is the thing to cut, not figures
+
+Criterion 3 of the rubric reads: *use matplotlib to express varied experimental
+results as appropriate visualisations; reduce the text and place figures and
+tables well.* So:
+
+- A section that is one figure, its caption, and three sentences of argument is
+  **correct**, not thin. §4 and §7 should look like that.
+- Never narrate a figure. If the bars show the gradient, do not also describe the
+  gradient — say what it means that the gradient exists.
+- Every figure here came from a matplotlib script in `experiment/`, and the
+  subtitle line under the title says so. Do not repeat it per figure.
+- If a paragraph could be a table, make it a table. Five tables is the floor, not
+  the ceiling; a sixth small table that replaces prose is an improvement.
 
 ---
 

@@ -24,6 +24,9 @@ generated report contradicts one of them, the run is wrong.
   [C3] from a direction fixed before any result was seen.
 - **[C5]** Under the rule fixed before the grid was computed, the selected
   combination is **fentanyl × midazolam**, and its mechanism rests on CYP3A4.
+- **[C5b]** The rule selects the strongest pair *visible at both levels*, not the
+  strongest pair. The two pairs with higher outcome-level overlap were excluded
+  because they share no mechanistically classified gene — which is [C3] holding.
 - **[C6]** Counting shared nodes is blind to direction. 37 of 241 shared-gene cases
   are discordant, and the selected pair's second shared gene, ABCB1, is one of them.
 - **[C7]** Node count is not evidence volume. 968 of phenobarbital's 1,225 human
@@ -229,6 +232,50 @@ shows the order (`adf6e01` and `4824186` precede `3966f89`).
 | C4 — at least one shared gene is classified pharmacokinetic or pharmacodynamic | **50** |
 
 Ranked by disease-level Jaccard, the first is **FENTANYL × MIDAZOLAM** (0.2761).
+
+### What the rule actually selects — say this plainly
+
+Two pairs score **higher** on the declared metric and were excluded. Neither is a
+small-denominator artefact; both are well documented on both sides.
+
+| Pair | Disease Jaccard | Shared disease nodes (non-hub) | Shared genes | Excluded by |
+|---|---:|---:|---|---|
+| Pethidine × midazolam | **0.2885** | 30 (15) | **none** | C1, C4 |
+| Morphine × diazepam | **0.2857** | **68 (46)** | CXCL8, FGF2, RELA — all `other` | C4 |
+| *Fentanyl × midazolam* | *0.2761* | *37 (18)* | *ABCB1, CYP3A4* | *selected* |
+
+Morphine × diazepam shares 68 outcome nodes, nearly twice the selected pair's 37,
+and 46 of them survive hub removal. It fails only because its three shared genes
+are inflammatory and signalling genes that the mechanism classifier does not place
+in either category.
+
+**This is not a defect in the rule; it is [C3] appearing in the selection itself.**
+Opioids act at OPRM1, benzodiazepines at GABRA1, so the pairs that converge most
+strongly on shared outcomes are exactly the pairs that leave no mechanistic gene
+node. C1–C4 therefore select **the strongest pair visible at both levels**, not the
+strongest pair. The report must make that distinction in so many words; writing
+"fentanyl × midazolam is the strongest combination" would be false.
+
+### How much of the ranking is hub-driven
+
+Re-ranking the 50 qualifying pairs on non-hub shared nodes alone:
+
+| | Declared metric | Non-hub only |
+|---|---|---|
+| 1 | Fentanyl × midazolam (0.2761) | Methadone × diazepam (0.1202) |
+| 2 | Morphine × midazolam (0.2388) | **Fentanyl × midazolam (0.1184)** |
+
+The selected pair falls to second by 0.0018. Membership of the top group is robust
+to the choice of metric; being first is not. Report it that way.
+
+### The grid is complete
+
+Of the 97 compounds excluded at the CTD mapping stage (74 unmatched, 13 conflict,
+8 failed back-check, 2 unconfirmed), **none** has a name suggesting an opioid or a
+sedative. No axis member was lost to a mapping failure.
+
+*Source for this subsection: `experiment/audit_logic.py`,
+`experiment/table_audit_logic.csv`.*
 
 | | Fentanyl | Midazolam | Shared |
 |---|---:|---:|---:|
