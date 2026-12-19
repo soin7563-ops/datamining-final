@@ -51,18 +51,38 @@ report says.
 | `skill/FIGURES.md` | Which figure goes in which section, and its caption. |
 | `skill/SOURCES.md` | External citations and the database citation obligations. |
 
-**Then the project's own record.**
+**Those five files are sufficient.** `FINDINGS.md` carries every number the report
+may contain, including the attempts and mistakes that Section 9 needs. You can
+write the whole report from this folder alone — about 12,000 tokens of input.
 
-| File | Why |
+### Optional, and only if a specific question remains
+
+| File | What it adds |
 |---|---|
-| `experiment/selection_criteria.md` | The pre-registration. Section 5 of the report rests on this. Korean. |
-| `experiment/attempt_log.md` | 47 numbered attempts, mistakes and fixes. Source for Section 9. Korean. |
-| `README.md` | Pipeline, labelling rules, known limits. Korean. |
+| `experiment/selection_criteria.md` | The pre-registration in full, with the amendment history. Korean. |
+| `README.md` | Pipeline and labelling rules. Korean. |
+| `experiment/grid_axes.csv` | The axis roster, one compound per line (7 KB). |
+| `experiment/table_controls.csv` | The three reference pairs (1 KB). |
 
-**Then the data, only if you need a specific value that `FINDINGS.md` does not give.**
-`experiment/table_*.csv` and `data/coverage/*.csv`. The large files
-`ctd_chem_gene.csv` and `ctd_chem_disease.csv` are not in the repository by design;
-everything derived from them is already in `experiment/`.
+### Do not open these
+
+| File | Size | Why not |
+|---|---:|---|
+| `experiment/table_grid_pairs.csv` | 473 KB | All 4,453 rows. Every figure it holds is already in `FINDINGS.md` §5. |
+| `experiment/table_psychiatric_pairs.csv` | 172 KB | Summarised in §7. |
+| `experiment/table_final_evidence.csv` | 106 KB | All 230 rows. The five records the report quotes are in §6 and `SOURCES.md` §4. |
+| `experiment/table_coverage.csv` | 127 KB | Summarised in §2. |
+| `data/coverage/ctd_disease_tree.csv` | 976 KB | A lookup table, not prose material. |
+| `data/coverage/clinpgx_annotations.csv` | 422 KB | Summarised in §8. |
+| `data/coverage/query_log.tsv` | 499 KB | One row per API call. |
+| `data/incb_all_rows.csv` | 183 KB | The input list, not a result. |
+
+Opening all of them would be roughly 760,000 tokens — past the context window, and
+it would buy nothing, because each one is already summarised in `FINDINGS.md`. Cite
+these files by path when the report should point a reader at them. Do not read them.
+
+`data/coverage/ctd_chem_gene.csv` and `ctd_chem_disease.csv` are not in the
+repository at all, by design; `README.md` says how to regenerate them.
 
 ---
 

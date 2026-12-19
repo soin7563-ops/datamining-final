@@ -398,7 +398,30 @@ covers exactly these genes — CYP2D6, OPRM1 and COMT — for opioid therapy.
 
 ---
 
-## 10. Things that are true and must not be overstated
+## 10. Attempts and mistakes, for section 9
+
+The full record is 47 numbered entries in `experiment/attempt_log.md`. These are the
+ones the report uses. **Do not read the log file for this; the table is enough.**
+
+| What went wrong | How it showed | What we did |
+|---|---|---|
+| CTD's dictionary writes `MESH:D009020`, its interaction file writes `D009020` | Zero rows matched | Strip the prefix; the alternative conclusion would have been "controlled substances are absent from CTD" |
+| `PMA`, `DET`, `DOC` and four more acronyms matched unrelated chemicals | 17,489 false gene rows; a rare designer drug outranked morphine | Reverse-verify every mapping against the compound's own identifiers |
+| KEGG DRUG writes `Fentanyl (JAN/USP/INN)` | 8 of 320 matched instead of 165 | Strip pharmacopoeia tags before matching |
+| Grid axes were derived by regular expressions over compound names | The same method we had just called unreliable; and axes were gated on having evidence, contradicting our own rule | Replaced with a hand-curated roster, one compound per line with reasons, including five disclosed exclusions |
+| Psychiatric outcomes were classified by keywords in the disease name | "Substance-induced psychosis" and "psychomotor agitation" were being treated alike | Replaced with MeSH tree numbers from CTD's own vocabulary; all 5,075 nodes resolved |
+| The hub filter removes the clinically central outcomes | Respiratory insufficiency, coma, apnea and hypoxia all rank in the top 24 | Not patched. Both filtered and unfiltered counts are reported, with a sensitivity test at 12, 24 and 48 |
+| Gate C3 calls an overlap independent when each side cites a different paper, even if one side's evidence is one paper | Phenobarbital: 968 of 1,225 genes from PMID 19159669, yet C3 passes | Deliberately **not** promoted to a new gate, because changing a rule after seeing results is what the pre-registration prevents. Reported as a robustness table instead |
+| 23% of CTD gene rows have a third chemical as grammatical subject | `tariquidar inhibits the reaction [ABCB1 ... Fentanyl]` | Keep the raw sentence in the evidence table rather than a summarised action type |
+| We nearly claimed the ClinPGx cross-reference let us link what names could not | Audit found 0 genes where identifiers matched and symbols did not | Rewrote the claim: the cross-reference verified the join rather than widening it |
+| Counting shared nodes ignores direction | Fentanyl is an ABCB1 substrate; midazolam is an ABCB1 inducer | Added a direction verdict per shared gene; the mechanism argument now rests on CYP3A4 alone |
+
+The order of the commits is itself part of the record: the selection rule was
+committed before the grid that chose with it.
+
+---
+
+## 11. Things that are true and must not be overstated
 
 - The combination is **what the databases record**, not a clinical finding, and not
   a new discovery — fentanyl × midazolam is a recognised interaction. That is the
