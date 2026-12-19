@@ -1,0 +1,191 @@
+"""생성된 보고서가 스킬이 시킨 대로 나왔는가.
+
+왜 코드로 보는가
+  공지는 "문체가 자연스럽지 않으면 사람이 보고서를 고치지 말고 skill 을 고치라"고
+  했다. 그러려면 무엇이 어긋났는지가 먼저 보여야 한다. 눈으로 4,350 단어를 세는
+  대신 이 스크립트가 센다.
+
+단어 예산과 금지 표현은 **여기에 적지 않고 스킬에서 읽어 온다.**
+두 곳에 적으면 언젠가 서로 달라지고, 그때 검사기는 거짓말을 시작한다.
+
+사용법
+  python report/check_report.py [경로]      기본값 report/report.md
+종료 코드
+  0 통과 / 1 위반 있음 / 2 보고서 없음
+"""
+import io
+import pathlib
+import re
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+SK = ROOT / "skill"
+DOC = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "report" / "report.md"
+
+# 결론 C1–C9 가 본문에 살아 있는지 보는 지문.
+# 표현은 실행마다 달라져도 되지만, 이 값들이 사라지면 결론이 바뀐 것이다.
+# 근거: skill/FINDINGS.md §0
+CONCLUSIONS = {
+    "C1 두 층위의 비율":            [["3.6"], ["13.2"]],
+    "C2 공통 유전자는 약동학":       [["CYP3A4"], ["128"], ["KCNH2"]],
+    "C3 구조적 이유":               [["OPRM1"], ["GABRA1"]],
+    "C4 대조군이 뒤집힌다":          [["flunitrazepam", "Flunitrazepam"]],
+    "C5 지목된 조합":               [["entanyl"], ["idazolam"]],
+    "C6 방향을 보지 않는다":         [["ABCB1"], ["37"], ["induc"]],
+    "C7 노드 수 != 근거량":          [["henobarbital"], ["968", "79%"]],
+    "C8 결과층은 신경계가 아니다":    [["353"], ["F03"], ["C10"]],
+    "C9 격자가 못 보는 유전자":       [["OPRM1"], ["ClinPGx"]],
+}
+
+if not DOC.exists():
+    print(f"보고서가 없다: {DOC}")
+    print("solar-pro-4 가 skill/SKILL.md 를 읽고 report/report.md 를 써야 한다.")
+    sys.exit(2)
+
+text = DOC.read_text(encoding="utf-8")
+lines = text.splitlines()
+bad = []
+
+
+def fault(msg):
+    bad.append(msg)
+
+
+# ---- 스킬에서 예산을 읽어 온다 -------------------------------------------------
+skill = (SK / "SKILL.md").read_text(encoding="utf-8")
+budget = {}
+for m in re.finditer(r"^\|\s*(\d)\s*\|\s*([^|]+?)\s*\|\s*(\d+)\s*\|", skill, re.M):
+    budget[int(m.group(1))] = (m.group(2).strip(), int(m.group(3)))
+total_budget = sum(w for _, w in budget.values())
+
+# ---- 스킬에서 금지 표현을 읽어 온다 ---------------------------------------------
+style = (SK / "STYLE.md").read_text(encoding="utf-8")
+banned = []
+block = style.split("## Banned constructions", 1)
+if len(block) == 2:
+    for row in block[1].split("## ")[0].splitlines():
+        if row.startswith("|") and row.count("|") >= 3:
+            for phrase in re.findall(r'"([^"]+)"', row.split("|")[1]):
+                banned.append(phrase)
+
+print(f"검사 대상: {DOC}")
+print(f"예산 출처: skill/SKILL.md ({len(budget)}개 절, 합계 {total_budget:,} 단어)")
+print(f"금지 표현: skill/STYLE.md ({len(banned)}개)\n")
+
+# ---- 1. 구조 -----------------------------------------------------------------
+print("=== 1. 구조 ===")
+if not lines or not lines[0].startswith("# "):
+    fault("첫 줄이 '# 제목'이 아니다")
+heads = [(i + 1, m.group(1), m.group(2).strip())
+         for i, ln in enumerate(lines)
+         if (m := re.match(r"^##\s+(\d)\.\s+(.+)$", ln))]
+nums = [int(n) for _, n, _ in heads]
+print(f"  제목           {'OK' if lines and lines[0].startswith('# ') else 'FAIL'}")
+print(f"  번호 붙은 절   {len(heads)}개 — {nums}")
+if nums != list(range(1, 10)):
+    fault(f"절은 '## 1.' ~ '## 9.' 9개여야 한다 (현재 {nums})")
+if "## References" not in text:
+    fault("'## References' 절이 없다")
+if re.search(r"^---\s*$", text[:200], re.M) or text.lstrip().startswith("---"):
+    fault("YAML front matter 로 보이는 블록이 있다 — 쓰지 않기로 했다")
+if "<" in text and re.search(r"<(div|span|table|img|br|p)\b", text, re.I):
+    fault("HTML 태그가 섞여 있다 — Markdown 만 쓴다")
+
+# ---- 2. 절별 단어 수 ------------------------------------------------------------
+print("\n=== 2. 절별 단어 수 (예산 대비) ===")
+bounds = [h[0] for h in heads] + [len(lines) + 1]
+ref_at = next((i + 1 for i, ln in enumerate(lines) if ln.startswith("## References")), None)
+if ref_at:
+    bounds[-1] = ref_at
+total = 0
+for k, (ln_no, n, title) in enumerate(heads):
+    body = "\n".join(lines[ln_no:bounds[k + 1] - 1])
+    body = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", body)      # 그림 캡션은 세지 않는다
+    body = re.sub(r"^\|.*\|$", "", body, flags=re.M)      # 표 안의 값도 세지 않는다
+    w = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’%.\-]*", body))
+    total += w
+    exp = budget.get(int(n))
+    if not exp:
+        print(f"  §{n} {title[:38]:<38} {w:>5}  (예산 없음)")
+        continue
+    over = w - exp[1]
+    # 초과만 보면 절을 통째로 빼먹은 보고서가 통과한다. 미달도 본다.
+    # 짧은 것 자체는 미덕이지만(배점 5), 예산의 1/3도 못 채웠다면 쓴 게 아니라 뺀 것이다.
+    if w < exp[1] * 0.35:
+        mark = "FAIL"
+        fault(f"§{n} 이 예산의 35%에 못 미친다 ({w}/{exp[1]}) — 내용이 빠진 것으로 본다")
+    elif over <= 0:
+        mark = "OK  "
+    elif over <= exp[1] * 0.15:
+        mark = "WARN"
+    else:
+        mark = "FAIL"
+        fault(f"§{n} 이 예산을 {over}단어 초과 (15% 넘음)")
+    print(f"  §{n} {title[:38]:<38} {w:>5} / {exp[1]:<5} {mark} {over:+}")
+print(f"  {'합계':<42} {total:>5} / {total_budget}")
+if total > total_budget * 1.15:
+    fault(f"전체가 예산을 {total - total_budget}단어 초과")
+est = total / 400 + len(re.findall(r"!\[", text)) * 0.45
+print(f"  쪽수 추정 약 {est:.1f}쪽 (본문 400단어/쪽 + 그림 0.45쪽 가정, 참고용)")
+if est > 20:
+    fault(f"20쪽 상한을 넘을 것으로 보인다 (추정 {est:.1f}쪽)")
+
+# ---- 3. 금지 표현 ---------------------------------------------------------------
+print("\n=== 3. 금지 표현 ===")
+hits = []
+for ph in banned:
+    for i, ln in enumerate(lines, 1):
+        if ph.lower() in ln.lower():
+            hits.append((i, ph))
+if hits:
+    for i, ph in hits[:20]:
+        print(f"  FAIL  {i}행: \"{ph}\"")
+    if len(hits) > 20:
+        print(f"  … 외 {len(hits) - 20}건")
+    fault(f"금지 표현 {len(hits)}건 — STYLE.md 를 고쳐 다시 생성한다")
+else:
+    print("  OK    없음")
+
+# ---- 4. 그림 -------------------------------------------------------------------
+print("\n=== 4. 그림 ===")
+figs = re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", text)
+missing = [p for _, p in figs if not (DOC.parent / p).resolve().exists()]
+print(f"  참조 {len(figs)}장" + (f" — 없는 파일: {', '.join(missing)}" if missing else " — 전부 존재"))
+if missing:
+    fault(f"없는 그림을 참조한다: {', '.join(missing)}")
+if len(figs) < 8:
+    fault(f"그림이 {len(figs)}장뿐이다 — FIGURES.md 는 9장을 배치하라고 한다")
+nocap = [c for c, _ in figs if not re.match(r"\s*Figure \d", c)]
+if nocap:
+    fault(f"캡션이 'Figure N.' 으로 시작하지 않는 그림 {len(nocap)}장")
+
+# ---- 5. 결론 C1–C9 --------------------------------------------------------------
+print("\n=== 5. 결론 C1–C9 가 본문에 남아 있는가 ===")
+for name, groups in CONCLUSIONS.items():
+    lost = [g for g in groups if not any(tok in text for tok in g)]
+    ok = not lost
+    print(f"  {'OK  ' if ok else 'FAIL'}  {name}"
+          + ("" if ok else f" — 빠진 것: {', '.join('/'.join(g) for g in lost)}"))
+    if not ok:
+        fault(f"{name} 가 본문에서 사라졌다 — 재현성 기준 위반")
+
+# ---- 6. 금지된 표현 방식 ---------------------------------------------------------
+print("\n=== 6. 이 프로젝트가 하지 않기로 한 말 ===")
+for word, why in [("predict", "예측 모형이 아니다"),
+                  ("machine learning", "학습하지 않는다"),
+                  ("risk score", "점수를 매기지 않는다")]:
+    n = len(re.findall(word, text, re.I))
+    print(f"  {'OK  ' if n == 0 else 'FAIL'}  \"{word}\" {n}회 — {why}")
+    if n:
+        fault(f"\"{word}\" 가 {n}회 쓰였다 — {why}")
+
+print("\n" + "=" * 60)
+if bad:
+    print(f"FAIL {len(bad)}건\n")
+    for b in bad:
+        print(f"  · {b}")
+    print("\n보고서를 손으로 고치지 않는다. skill/ 을 고치고 다시 생성한다.")
+    sys.exit(1)
+print("PASS — 보고서가 스킬을 지켰다. python report/build_report.py 로 DOCX 생성.")

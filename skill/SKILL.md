@@ -13,6 +13,10 @@ need is in this repository. Read this file first, then follow it exactly.
 | **Reasoning** | `reasoning_effort: max` |
 | **Context** | Use the maximum available (512K). |
 
+A run at `medium` also satisfies this skill and reaches the same conclusions; `max`
+is specified because the section budgets and the banned-construction list in
+`STYLE.md` are followed more closely at that setting.
+
 `reasoning_effort` is **off by default** in this API. If it is not set explicitly,
 the report is written without reasoning and the argument in Section 5 will come out
 shallow. Set it.
@@ -177,7 +181,40 @@ reproducibility is a graded criterion.
 
 ---
 
-## 9. Reproducibility note for whoever runs this
+## 9. What to write out, and in what shape
+
+**Write one file: `report/report.md`.** Do not write the DOCX yourself. The
+repository converts it:
+
+```bash
+python report/check_report.py      # budgets, banned constructions, pinned conclusions
+python report/build_report.py      # report.md -> report/report.docx
+```
+
+Markdown is the source of truth because a diff between two runs is readable, which
+is what makes the reproducibility claim checkable at all.
+
+**The checker parses your file, so its shape is not optional.**
+
+| Rule | Form |
+|---|---|
+| Title | a single `# ` line, first line of the file |
+| Sections | exactly nine, `## 1. Summary` … `## 9. Limits, errors, and reproduction` — the number, a full stop, then the title |
+| Figures | `![Figure N. Caption text](../experiment/fig_name.png)` — caption inside the link text, copied from `FIGURES.md` |
+| Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above |
+| References | a final `## References` section, numbered, after section 9 |
+| Safety note | the verbatim block from `SOURCES.md` §5, in section 1 or as the last block before References |
+
+Nothing else. No YAML front matter, no HTML, no table of contents.
+
+Run `python report/check_report.py` and fix what it reports **before** returning.
+It prints each section's word count against its budget, every banned construction
+it found with a line number, and whether each of the nine conclusions C1–C9 is
+still traceable in the text. A report that fails the checker is not finished.
+
+---
+
+## 10. Reproducibility note for whoever runs this
 
 This report is generated, so two runs will differ in wording. They must not differ
 in conclusion. The conclusions are pinned in `skill/FINDINGS.md`; if a regenerated
