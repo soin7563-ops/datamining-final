@@ -127,15 +127,15 @@ difference the grader has to account for. Write them as `## 1. Summary` and so o
 | § | Heading — copy verbatim | Words | Figures / tables |
 |---|---|---:|---|
 | 1 | Summary | 300 | — |
-| 2 | Databases and what was extracted | 650 | Fig. 1, Fig. 2, Table 1 |
-| 3 | How records from different databases were joined | 550 | Table 2 |
-| 4 | What the network covers, and where it is empty | 400 | Fig. 3 |
-| 5 | The grid: 4,453 pairs at two levels | 650 | Fig. 4, Fig. 5, Fig. 6 |
-| 6 | The selected combination and its evidence | 650 | Fig. 7, Table 3, Table 4 |
-| 7 | Psychiatric association | 350 | Fig. 8 |
-| 8 | Individual variation in adverse effects | 350 | Fig. 9 |
+| 2 | Databases and what was extracted | 620 | Fig. 1, Fig. 2, Table 1 |
+| 3 | How records from different databases were joined | 470 | **Fig. 3**, Table 2 |
+| 4 | What the network covers, and where it is empty | 380 | Fig. 4 |
+| 5 | The grid: 4,453 pairs at two levels | 650 | Fig. 5, Fig. 6, Fig. 7 |
+| 6 | The selected combination and its evidence | 650 | Fig. 8, Table 3, Table 4 |
+| 7 | Psychiatric association | 350 | Fig. 9 |
+| 8 | Individual variation in adverse effects | 350 | Fig. 10 |
 | 9 | Limits, errors, and how to reproduce this | 450 | Table 5 |
-| | **Total** | **≈ 4,350** | 9 figures, 5 tables |
+| | **Total** | **≈ 4,220** | 10 figures, 5 tables |
 
 **The title is fixed too**, so that two runs can be laid side by side:
 
@@ -169,15 +169,18 @@ Lead with the coverage table. Say plainly that four of the labels mean different
 things — a record, a confirmed absence, an unresolved identifier, and a failed
 request — and that collapsing them would have produced false conclusions.
 
-**§3 Linking.** This is one of the two highest-weighted criteria. Cover: matching
-on CID, InChIKey, CAS and GeneID rather than on names; the three times name
-matching failed here and what each cost; the counter-example where name lookup beat
-identifier lookup because the database had left its identifier fields empty; and
-the ClinPGx-to-CTD bridge, including the honest finding that it confirmed the
-symbol match rather than beating it.
+**§3 Linking.** One of the two highest-weighted criteria. **Figure 3 carries it** —
+the diagram states the method faster than prose can, so use the words for what the
+diagram cannot show: why identifiers rather than names; what each of the three
+name-matching failures cost; the counter-example where name lookup beat identifier
+lookup because iLINCS had left its identifier fields empty; and the ClinPGx-to-CTD
+bridge, including the honest finding that it confirmed the symbol match rather than
+beating it. Do not narrate the diagram.
 
 **§4 Coverage.** The gradient by substance family. Nitazenes are the sharpest case.
-State that four compounds appear in no database at all.
+State that four compounds appear in no database at all. Keep this section about
+*breadth*; the quality statistics (16.3% of CTD rows human, 5.4% binding) belong in
+§2, where the extraction is described, or in §9 among the limits — not here.
 
 **§5 The grid.** The pre-registration first — the rule was fixed before the numbers
 existed, and git history shows the order. Then the two levels, then the controls,

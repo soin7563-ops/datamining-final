@@ -155,8 +155,8 @@ missing = [p for _, p in figs if not (DOC.parent / p).resolve().exists()]
 print(f"  참조 {len(figs)}장" + (f" — 없는 파일: {', '.join(missing)}" if missing else " — 전부 존재"))
 if missing:
     fault(f"없는 그림을 참조한다: {', '.join(missing)}")
-if len(figs) < 8:
-    fault(f"그림이 {len(figs)}장뿐이다 — FIGURES.md 는 9장을 배치하라고 한다")
+if len(figs) < 9:
+    fault(f"그림이 {len(figs)}장뿐이다 — FIGURES.md 는 10장을 배치하라고 한다")
 nocap = [c for c, _ in figs if not re.match(r"\s*Figure \d", c)]
 if nocap:
     fault(f"캡션이 'Figure N.' 으로 시작하지 않는 그림 {len(nocap)}장")
