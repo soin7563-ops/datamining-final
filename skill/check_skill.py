@@ -113,7 +113,7 @@ check("F03 61개 (원본 재계산)", n_f03 == 61, f"재계산 {n_f03}")
 print("\n=== 4. 공지가 요구한 것이 스킬에 들어 있는가 ===")
 S = text["SKILL.md"]
 for want, label in [("solar-pro-4", "모델명 solar-pro-4"),
-                    ("reasoning_effort: max", "추론 수준 max"),
+                    ("reasoning_effort: high", "추론 수준 high"),
                     ("English", "영문 지정"),
                     ("20 pages", "20쪽 상한")]:
     check(label, want in S)

@@ -10,7 +10,7 @@ INCB 통제 물질을 대상으로, 여러 공개 데이터베이스의 기록�
 
 ## 보고서를 생성하려면 — 먼저 읽을 곳
 
-보고서는 **`solar-pro-4`** 가 **`reasoning_effort: max`** 로 작성한다.
+보고서는 **`solar-pro-4`** 가 **`reasoning_effort: high`** 로 작성한다.
 그 모델에게 줄 지시는 전부 **[`skill/SKILL.md`](skill/SKILL.md)** 에 있다.
 
 | 파일 | 역할 |

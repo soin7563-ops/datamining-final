@@ -10,12 +10,15 @@ need is in this repository. Read this file first, then follow it exactly.
 | | |
 |---|---|
 | **Model** | `solar-pro-4` |
-| **Reasoning** | `reasoning_effort: max` |
+| **Reasoning** | `reasoning_effort: high` |
 | **Context** | Use the maximum available (512K). |
 
-A run at `medium` also satisfies this skill and reaches the same conclusions; `max`
-is specified because the section budgets and the banned-construction list in
-`STYLE.md` are followed more closely at that setting.
+`high` is the setting the submitted report was generated with, and it is the
+setting to reproduce at. Some front-ends expose `max`; this project does not use
+it, because a report generated at one setting and reproduced at another is not a
+reproduction. A run at `medium` also satisfies this skill and reaches the same
+conclusions, but the section budgets and the banned-construction list in
+`STYLE.md` are followed more closely at `high`.
 
 `reasoning_effort` is **off by default** in this API. If it is not set explicitly,
 the report is written without reasoning and the argument in Section 5 will come out

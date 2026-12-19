@@ -13,6 +13,23 @@
 
 ---
 
+## 먼저 — "이 저장소"라고 쓰면 못 알아듣는다
+
+실제로 한 번 실패했다. Solar 가 `C:\Users\csb75` 에서 돌고 있었고 거기엔
+저장소가 없어서, "이 저장소의 skill/SKILL.md" 를 찾다가 포기했다.
+
+**둘 중 하나를 반드시 한다.**
+
+1. 저장소 안에서 실행한다 — 세션을 시작하기 전에
+   `cd C:\Users\csb75\datamining_final`
+2. 또는 프롬프트에 **절대경로**를 적는다 (아래 프롬프트는 이쪽으로 써 두었다)
+
+상대경로를 쓰면 모델의 작업 디렉터리가 어디냐에 따라 결과가 갈린다.
+교수님이 재현할 때는 저장소를 받아 그 안에서 돌릴 테니 상대경로가 맞지만,
+우리 쪽 실행에서는 절대경로가 안전하다.
+
+---
+
 ## 한 번 돌릴 때 얼마나 드는가
 
 `skill/` 5개 문서만 읽으면 입력 약 **12,000 토큰**, 보고서 출력 약 **6,100 토큰**.
@@ -40,9 +57,14 @@
 모델 `solar-pro-4`, `reasoning_effort` 는 `skill/SKILL.md` 에 적힌 값.
 
 ```
-이 저장소의 skill/SKILL.md 를 읽고, 거기 적힌 대로 최종 보고서를 작성해줘.
-skill/ 의 나머지 문서(FINDINGS.md, STYLE.md, FIGURES.md, SOURCES.md)와
-experiment/, data/ 의 산출물을 근거로 쓰고, 결과는 report/report.md 로 저장해줘.
+C:\Users\csb75\datamining_final 가 프로젝트 폴더야.
+
+C:\Users\csb75\datamining_final\skill\SKILL.md 를 읽고, 거기 적힌 대로
+최종 보고서를 작성해줘. 같은 폴더의 FINDINGS.md, STYLE.md, FIGURES.md,
+SOURCES.md 도 함께 읽어. SKILL.md 3절에 "열지 말 파일" 목록이 있으니
+그건 지켜줘.
+
+결과는 C:\Users\csb75\datamining_final\report\report.md 로 저장해줘.
 ```
 
 끝나면:
@@ -60,10 +82,14 @@ python report/build_report.py      # report.md -> report.docx
 §1 은 요약, §6 은 가장 어려운 서술(기전 + 반대 방향 유전자)이라 문제가 다 드러난다.
 
 ```
-이 저장소의 skill/SKILL.md 와 skill/STYLE.md, skill/FINDINGS.md 를 읽고,
-보고서의 1절(Summary)과 6절(The selected combination and its evidence)
-두 개만 작성해줘. 분량과 문체 규칙은 그대로 지켜줘.
-결과는 report/probe.md 로 저장해줘.
+C:\Users\csb75\datamining_final 가 프로젝트 폴더야.
+
+C:\Users\csb75\datamining_final\skill\ 의 SKILL.md, STYLE.md, FINDINGS.md,
+FIGURES.md 를 읽고, 보고서의 1절(Summary)과 6절(The selected combination
+and its evidence) 두 개만 작성해줘. 다른 절은 쓰지 마.
+분량과 문체 규칙은 그대로 지켜줘. SKILL.md 3절의 "열지 말 파일" 목록은 지켜줘.
+
+결과는 C:\Users\csb75\datamining_final\report\probe.md 로 저장해줘.
 ```
 
 ```bash
@@ -83,10 +109,13 @@ python report/check_report.py report/probe.md   # 절이 2개뿐이라 구조 FA
 먼저 `skill/` 에서 그 절과 관련된 파일을 고친 뒤:
 
 ```
-이 저장소의 skill/SKILL.md, skill/STYLE.md, skill/FINDINGS.md, skill/FIGURES.md 를
-읽고, 보고서의 N절만 다시 작성해줘. 기존 report/report.md 의 N절을 대체할
-내용이고, 다른 절은 건드리지 마. 분량·문체 규칙은 그대로.
-결과는 report/section_N.md 로 저장해줘.
+C:\Users\csb75\datamining_final 가 프로젝트 폴더야.
+
+C:\Users\csb75\datamining_final\skill\ 의 SKILL.md, STYLE.md, FINDINGS.md,
+FIGURES.md 를 읽고, 보고서의 N절만 다시 작성해줘. 기존 report\report.md 의
+N절을 대체할 내용이고, 다른 절은 건드리지 마. 분량·문체 규칙은 그대로.
+
+결과는 C:\Users\csb75\datamining_final\report\section_N.md 로 저장해줘.
 ```
 
 받은 뒤 `report/report.md` 의 해당 `## N.` 블록을 통째로 바꾸고 다시 검사한다.
