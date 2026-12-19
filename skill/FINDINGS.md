@@ -17,9 +17,17 @@ generated report contradicts one of them, the run is wrong.
   in 3.6% of pairs and at the outcome level in 13.2%.
 - **[C2]** Almost every shared gene is pharmacokinetic. CYP3A4 is shared by 128
   pairs; the only pharmacodynamic gene shared by any pair is KCNH2, in 4.
-- **[C3]** The reason is structural, not a data gap. Opioids act at OPRM1 and
-  benzodiazepines at GABRA1, so convergence on one outcome through different
-  receptors leaves no shared gene node.
+- **[C3]** The reason is structural, not a data gap. The receptors are present in
+  the data — 6 opioid receptor genes recorded only for opioids, 10 GABA and
+  related receptor genes recorded only for sedatives, **and not one recorded for
+  both**. Convergence on one outcome through different receptors leaves no shared
+  gene node.
+- **[C3b]** Counting the same 4,453 pairs on a third, intermediate layer —
+  KEGG pathways — gives **3.6% → 9.3% → 13.2%** across gene, pathway and outcome.
+  The convergence the gene layer cannot see begins to appear one level up: 257
+  pairs share a pathway while sharing no gene, and 90 share
+  `hsa04080 Neuroactive ligand-receptor interaction`, the pathway that contains
+  both OPRM1 and GABRA1.
 - **[C4]** The two pre-registered controls invert on the two levels, confirming
   [C3] from a direction fixed before any result was seen.
 - **[C5]** Under the rule fixed before the grid was computed, the selected
@@ -89,7 +97,7 @@ Ten databases, 320 compounds, 2,670 logged queries over 105.6 minutes.
 This mattered. Four UniChem failures were retried and **three of the four turned out
 to hold real records**; recording them as `0` would have been wrong.
 
-### Coverage is not evenly distributed (Fig. 2)
+### Coverage is not evenly distributed (Fig. 4)
 
 CTD inclusion by family: benzodiazepines 97%, barbiturates 90%, synthetic cathinones
 79%, synthetic cannabinoids 71%, fentanyl analogues 59%, **nitazenes 27%**. Newer
@@ -166,7 +174,7 @@ needed and why it is hard to validate.
 
 ---
 
-## 5. The grid (Fig. 4, Fig. 5, Fig. 6)
+## 5. The grid (Fig. 5, Fig. 6, Fig. 7, Fig. 8)
 
 Axes are an explicit roster, one compound per line, in `experiment/grid_axes.csv`,
 with five borderline compounds listed as excluded with reasons. **73 opioids × 61
@@ -194,7 +202,7 @@ kept in the axes, because the distribution is itself a result.
 **Pharmacodynamic: KCNH2 only, 4 pairs.** KCNH2 is a cardiac channel, not a CNS
 target. No pair in the grid shares a receptor. This is [C2] and [C3].
 
-### The pre-registered controls (Fig. 4)
+### The pre-registered controls (Fig. 7)
 
 | Pair | Role | Gene Jaccard | Disease Jaccard |
 |---|---|---:|---:|
@@ -205,7 +213,7 @@ target. No pair in the grid shares a receptor. This is [C2] and [C3].
 The controls were fixed before any result was seen. They invert: shared targets show
 up as shared genes, shared outcomes reached by different targets do not. This is [C4].
 
-### Hub removal, and what it costs (Fig. 6)
+### Hub removal, and what it costs (Fig. 10, placed in §6)
 
 The top 24 disease nodes by how many axis compounds carry them include **respiratory
 insufficiency (6th, 22 compounds), coma (7th, 21), apnea (15th, 15) and hypoxia
@@ -218,7 +226,85 @@ Sensitivity: removing the top 12 leaves 397 pairs with a shared disease node, th
 
 ---
 
-## 6. The selected combination (Table 3, Table 4)
+## 5b. The third level: pathways (Fig. 5, Fig. 6, Table 3)
+
+The two-level result raises an obvious question — **if the outcome level sees the
+convergence and the gene level does not, where between them does it become
+visible?** Pathways are that intermediate level, and the course brief names
+`pathway` in both of its data-collection items.
+
+### How the pathway sets were built
+
+Compound → human CTD genes → KEGG human pathways. The whole human gene-to-pathway
+map was taken in two KEGG calls: **40,087 links, 9,498 human genes, 373 pathways**
+(`data/coverage/kegg_gene_pathway.csv`). Of the **1,379 distinct human genes**
+recorded for the axis compounds, **841 (61.0%)** carry at least one KEGG pathway,
+giving pathway sets for **46 of the 134** axis compounds.
+
+**Say this in the report, do not bury it.** The pathway layer is *derived from the
+gene layer*. It is not an independent observation; it is the same records
+re-projected onto a coarser map. That is precisely what makes "different
+receptors, same system" expressible — and it also means the pathway layer cannot
+confirm the gene layer, because it has no evidence the gene layer does not have.
+
+**Why KEGG's drug pathways were not used.** KEGG also assigns pathways directly to
+drugs, but for fentanyl (`D00320`) those are `map07039 Opioid analgesics` and
+`map07224 Opioid receptor agonists` — a drug *classification*, not biology.
+Counting shared nodes on those would have shown that opioids share an "opioid
+analgesics" category with each other. That is circular, and it was rejected. The
+route through genes is the non-circular one.
+
+### The three levels, same 4,453 pairs (Table 3)
+
+| Level | Pairs with ≥1 shared node | | With top-24 hubs removed | |
+|---|---:|---:|---:|---:|
+| Gene | 160 | 3.6% | 160 | 3.6% |
+| **Pathway** | **413** | **9.3%** | **220** | **4.9%** |
+| Outcome (disease) | 587 | 13.2% | 307 | 6.9% |
+
+The gradient is monotonic **with or without** hub removal, so it is not an artefact
+of a few very common nodes. (No hub filter was ever defined at the gene level, so
+that row is unchanged by construction — state this rather than leaving the reader
+to assume the filter did nothing.)
+
+- **257 pairs share a pathway while sharing no gene.** This is the convergence the
+  gene level cannot represent, made countable.
+- **90 pairs share `hsa04080 Neuroactive ligand-receptor interaction`**, the
+  pathway that contains both OPRM1 and GABRA1; **56 of those 90 share no gene.**
+- The selected pair, fentanyl × midazolam, has 178 and 31 pathways, **24 shared**
+  (10 after hub removal), and does share `hsa04080`.
+- Fifteen nervous-system pathways are recorded for both drug classes, including
+  `hsa05032 Morphine addiction` (7 opioids, 6 sedatives), which is **not** a hub.
+
+### The receptors are present, and never shared (Fig. 6)
+
+This is the direct evidence for [C3], which until now the report could only assert
+from background pharmacology.
+
+| | Genes | Recorded for opioids | Recorded for sedatives |
+|---|---:|---:|---:|
+| Opioid receptors (OPRM1, OPRD1, OPRK1, OPRL1) | 4 | 1–7 compounds each | **0** |
+| GABA-A subunits (GABRA1, GABRG2, GABRB3, +5) | 8 | **0** | 1–4 compounds each |
+| Other (HTR3A, DRD2) | 2 | 1–4 | 0 |
+| Other (SLC6A16) | 1 | 0 | 1 |
+| **Overlap** | **0** | | |
+
+OPRM1 is recorded for **7 opioids and no sedative**; GABRA1 for **4 sedatives and
+no opioid**. The receptors were in the collected data the whole time. They simply
+never co-occur, which is why counting shared genes cannot find this combination.
+Full table: `experiment/table_receptors.csv`.
+
+### What this adds, and what it does not
+
+It adds an answer to "where does it start to show": one level above the gene. It
+does **not** add independent evidence, and it does **not** change the selected
+pair — the selection rule C1–C4 was pre-registered on the gene and outcome levels
+and was **not** re-run on pathways. The pathway layer was built after the pair was
+chosen and is reported as analysis, not as part of the selection.
+
+---
+
+## 6. The selected combination (Table 4, Table 5)
 
 The rule was written and committed **before** the grid was computed; git history
 shows the order (`adf6e01` and `4824186` precede `3966f89`).
@@ -349,7 +435,7 @@ threshold:
 A 0.70 ceiling eliminates every phenobarbital pair, which is evidence that the
 measure detects the bias it was meant to detect.
 
-### The final evidence table (Table 4)
+### The final evidence table (Table 5)
 
 230 rows for this pair — 110 gene, 105 disease, 15 variant — citing **357 distinct
 papers**, each row carrying its identifier, species, relation type, raw CTD sentence,
@@ -365,7 +451,7 @@ third-party interaction studies.
 
 ---
 
-## 7. Psychiatric association (Fig. 7)
+## 7. Psychiatric association (Fig. 11)
 
 Classified by **MeSH tree number** from CTD's own disease vocabulary, not by keywords
 in the disease name. F03 is mental disorders, C10 nervous-system diseases. All 5,075
@@ -393,7 +479,7 @@ disorders, substance withdrawal syndrome.
 
 ---
 
-## 8. Individual variation in adverse effects (Fig. 8)
+## 8. Individual variation in adverse effects (Fig. 12)
 
 From ClinPGx clinical annotations, which give variant → gene → drug → evidence level.
 
@@ -425,7 +511,7 @@ covers exactly these genes — CYP2D6, OPRM1 and COMT — for opioid therapy.
 
 ---
 
-## 9. Limits (Table 5)
+## 9. Limits (Table 6)
 
 | Limit | Magnitude |
 |---|---|
@@ -447,8 +533,10 @@ covers exactly these genes — CYP2D6, OPRM1 and COMT — for opioid therapy.
 
 ## 10. Attempts and mistakes, for section 9
 
-The full record is 47 numbered entries in `experiment/attempt_log.md`. These are the
+The full record is 50 numbered entries in `experiment/attempt_log.md`. These are the
 ones the report uses. **Do not read the log file for this; the table is enough.**
+Pick four or five rows, not all of them, and favour the ones where the project
+caught itself.
 
 | What went wrong | How it showed | What we did |
 |---|---|---|
@@ -462,6 +550,9 @@ ones the report uses. **Do not read the log file for this; the table is enough.*
 | 23% of CTD gene rows have a third chemical as grammatical subject | `tariquidar inhibits the reaction [ABCB1 ... Fentanyl]` | Keep the raw sentence in the evidence table rather than a summarised action type |
 | We nearly claimed the ClinPGx cross-reference let us link what names could not | Audit found 0 genes where identifiers matched and symbols did not | Rewrote the claim: the cross-reference verified the join rather than widening it |
 | Counting shared nodes ignores direction | Fentanyl is an ABCB1 substrate; midazolam is an ABCB1 inducer | Added a direction verdict per shared gene; the mechanism argument now rests on CYP3A4 alone |
+| The declared rule excludes the purest case of our own thesis | Morphine × diazepam shares 68 outcome nodes against the selected pair's 37, and fails C4 alone | Rule and selected pair left unchanged; recorded as conclusion C5b — C1–C4 select the strongest pair *visible at both levels*, which is the thesis appearing inside the selection step |
+| KEGG assigns pathways to drugs directly, and they are a classification | Fentanyl's KEGG pathways are "Opioid analgesics" and "Opioid receptor agonists" — counting those would prove only that opioids are opioids | Routed through genes instead: compound → human CTD gene → KEGG human pathway. The circular route is named in the report as a rejected option |
+| Selecting a gene family by name prefix — the same acronym mistake, a second time | Filtering on `HTR` pulled in HTRA1, a serine protease, as a "serotonin receptor" | Prefixes pinned to the numbered symbols (`HTR1`–`HTR7`, `DRD1`–`DRD5`, nine GABA receptor families). The earlier 17,489-row incident is cited in the code comment |
 
 The order of the commits is itself part of the record: the selection rule was
 committed before the grid that chose with it.

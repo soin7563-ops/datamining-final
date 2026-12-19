@@ -15,7 +15,7 @@ from a database listed below.
 | **UniChem** | InChIKey → ChEMBL and DrugBank identifiers | <https://www.ebi.ac.uk/unichem/> |
 | **ChEMBL** | Presence of a compound record | <https://www.ebi.ac.uk/chembl/> |
 | **DrugBank** | Presence of a drug record (identifier via UniChem) | <https://go.drugbank.com/> |
-| **KEGG** COMPOUND and DRUG | Metabolic-pathway context; target and metabolism annotation | <https://www.kegg.jp/> |
+| **KEGG** COMPOUND, DRUG and PATHWAY | Presence of a compound and a drug record; and the complete human gene-to-pathway map (40,087 links, 9,498 genes, 373 pathways) used to build the pathway level | KEGG REST, <https://www.kegg.jp/> |
 | **CTD** | Chemical–gene and chemical–disease records; the MeSH disease vocabulary | <https://ctdbase.org/> |
 | **ClinicalTrials.gov** | Count of registered studies naming the substance | <https://clinicaltrials.gov/> |
 | **ClinPGx** (formerly PharmGKB) | Variant-level clinical annotations and CPIC guideline annotations | <https://www.clinpgx.org/> |

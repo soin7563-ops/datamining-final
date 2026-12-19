@@ -24,13 +24,14 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 SK = ROOT / "skill"
 DOC = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "report" / "report.md"
 
-# 결론 C1–C9 가 본문에 살아 있는지 보는 지문.
+# 결론 C1–C9(+C3b)가 본문에 살아 있는지 보는 지문.
 # 표현은 실행마다 달라져도 되지만, 이 값들이 사라지면 결론이 바뀐 것이다.
 # 근거: skill/FINDINGS.md §0
 CONCLUSIONS = {
     "C1 두 층위의 비율":            [["3.6"], ["13.2"]],
     "C2 공통 유전자는 약동학":       [["CYP3A4"], ["128"], ["KCNH2"]],
     "C3 구조적 이유":               [["OPRM1"], ["GABRA1"]],
+    "C3b 세 층위와 경로":            [["9.3"], ["athway"], ["hsa04080", "Neuroactive"]],
     "C4 대조군이 뒤집힌다":          [["flunitrazepam", "Flunitrazepam"]],
     "C5 지목된 조합":               [["entanyl"], ["idazolam"]],
     "C6 방향을 보지 않는다":         [["ABCB1"], ["37"], ["induc"]],
@@ -155,8 +156,8 @@ missing = [p for _, p in figs if not (DOC.parent / p).resolve().exists()]
 print(f"  참조 {len(figs)}장" + (f" — 없는 파일: {', '.join(missing)}" if missing else " — 전부 존재"))
 if missing:
     fault(f"없는 그림을 참조한다: {', '.join(missing)}")
-if len(figs) < 9:
-    fault(f"그림이 {len(figs)}장뿐이다 — FIGURES.md 는 10장을 배치하라고 한다")
+if len(figs) < 11:
+    fault(f"그림이 {len(figs)}장뿐이다 — FIGURES.md 는 12장을 배치하라고 한다")
 nocap = [c for c, _ in figs if not re.match(r"\s*Figure \d", c)]
 if nocap:
     fault(f"캡션이 'Figure N.' 으로 시작하지 않는 그림 {len(nocap)}장")

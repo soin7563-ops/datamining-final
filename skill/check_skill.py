@@ -74,6 +74,45 @@ check("근거표 230행", len(ev) == 230 and "230" in F, f"산출물 {len(ev)}")
 pm = {x for r in ev for x in (r["pmids"] or "").split("|") if x}
 check("논문 357편", len(pm) == 357 and "357" in F, f"산출물 {len(pm)}")
 
+# 세 번째 층위. FINDINGS §5b 의 숫자가 산출물과 맞는지 본다.
+pp = read(ROOT / "experiment" / "table_pathway_pairs.csv")
+n_path = sum(1 for r in pp if int(r["shared_paths"]) > 0)
+n_nohub = sum(1 for r in pp if int(r["shared_paths_nonhub"]) > 0)
+n_nogene = sum(1 for r in pp if int(r["shared_paths"]) > 0
+               and int(r["shared_genes"]) == 0)
+n_4080 = sum(1 for r in pp if r["shares_hsa04080"] == "1")
+n_4080_ng = sum(1 for r in pp if r["shares_hsa04080"] == "1"
+                and int(r["shared_genes"]) == 0)
+check("경로 층 413쌍 (9.3%)", n_path == 413 and "413" in F and "9.3" in F,
+      f"산출물 {n_path}")
+check("허브 제외 220쌍 (4.9%)", n_nohub == 220 and "220" in F and "4.9" in F,
+      f"산출물 {n_nohub}")
+check("공통 유전자 0인데 공통 경로 257쌍", n_nogene == 257 and "257" in F,
+      f"산출물 {n_nogene}")
+check("hsa04080 공유 90쌍 중 56쌍은 유전자 0",
+      n_4080 == 90 and n_4080_ng == 56 and "90" in F and "56" in F,
+      f"산출물 {n_4080}/{n_4080_ng}")
+
+rc = read(ROOT / "experiment" / "table_receptors.csv")
+shared_rec = sum(1 for r in rc if r["shared"] == "1")
+op_only = sum(1 for r in rc if int(r["n_opioid"]) and not int(r["n_sedative"]))
+se_only = sum(1 for r in rc if int(r["n_sedative"]) and not int(r["n_opioid"]))
+oprm1 = next((r for r in rc if r["gene_symbol"] == "OPRM1"), None)
+gabra1 = next((r for r in rc if r["gene_symbol"] == "GABRA1"), None)
+check("수용체 15개 · 오피오이드 전용 6 · 진정제 전용 9",
+      len(rc) == 15 and op_only == 6 and se_only == 9,
+      f"산출물 {len(rc)}/{op_only}/{se_only}")
+# 이 프로젝트 주장의 핵심. 하나라도 공유되면 C3 가 무너진다.
+check("수용체 교집합 0 (C3 의 근거)", shared_rec == 0, f"산출물 {shared_rec}")
+check("OPRM1 오피오이드 7종·진정제 0종",
+      oprm1 is not None and oprm1["n_opioid"] == "7" and oprm1["n_sedative"] == "0"
+      and "7 opioids" in F,
+      f"산출물 {oprm1['n_opioid']}/{oprm1['n_sedative']}" if oprm1 else "행 없음")
+check("GABRA1 진정제 4종·오피오이드 0종",
+      gabra1 is not None and gabra1["n_sedative"] == "4"
+      and gabra1["n_opioid"] == "0" and "4 sedatives" in F,
+      f"산출물 {gabra1['n_opioid']}/{gabra1['n_sedative']}" if gabra1 else "행 없음")
+
 dc = read(ROOT / "experiment" / "table_direction_check.csv")
 disc = sum(int(r["discordant"]) for r in dc)
 conc = sum(int(r["concordant"]) for r in dc)

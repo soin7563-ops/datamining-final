@@ -40,11 +40,13 @@ INCB 통제 물질을 대상으로, 여러 공개 데이터베이스의 기록�
 | 7 | **격자 전수 계산** — 오피오이드 73 × 진정제 61 = 4,453쌍 | 완료 |
 | 8 | 가산점 — 정신질환(MeSH F03) · 개인별 부작용 차이(ClinPGx) | 완료 |
 | 9a | 최종 근거표 230행 (논문 357편) + 공통 유전자 **방향 판정** | 완료 |
-| 9b | `skill/` 5개 문서 — 모델 지시·숫자·문체·그림·출처 | 완료 |
+| 9b | **세 번째 층위** — KEGG 사람 경로 + 수용체 분리 확인 | 완료 |
+| 9c | `skill/` 5개 문서 — 모델 지시·숫자·문체·그림·출처 | 완료 |
 | 10 | Solar Pro 4 로 보고서 생성 | 남음 |
 
 **지금까지 나온 중심 결과.** 공통 노드가 1개라도 있는 쌍은 유전자 층에서 160쌍(3.6%),
-질환 층에서 587쌍(13.2%)이다. 그리고 공통 유전자는 거의 전부 **약동학**이다
+**경로 층에서 413쌍(9.3%)**, 질환 층에서 587쌍(13.2%)이다. 허브 24개를 빼도 순서는
+같다(3.6% → 4.9% → 6.9%). 그리고 공통 유전자는 거의 전부 **약동학**이다
 (CYP3A4 128쌍 / 약력학은 KCNH2 4쌍뿐). 오피오이드는 OPRM1, 벤조디아제핀은 GABRA1 에
 작용하므로, 서로 다른 수용체를 거쳐 같은 결과로 수렴하는 조합은 **유전자 층에 공통
 노드를 남길 수 없다.** 근거망은 약동학적 경쟁을 유전자 층에서, 약력학적 수렴을
@@ -86,7 +88,8 @@ experiment/                   계산한 것 (DB에 적혀 있지 않은 값)
   build_pharmacogenomics.py   가산점 ② 개인별 부작용 차이 (ClinPGx)
   build_evidence_table.py     최종 근거표 (행마다 출처·원문·PMID·수집일)
   check_direction.py          공통 유전자의 방향 판정 (기질 / 조절자)
-  attempt_log.md              시도·실수·배운 점·개선 기록 (47항목)
+  build_pathway_layer.py      세 번째 층위 (KEGG 경로) + 수용체 분리 확인
+  attempt_log.md              시도·실수·배운 점·개선 기록 (50항목)
 skill/                        보고서를 쓸 모델이 읽는 지시 (영문)
   SKILL.md                    진입점 — 모델·구조·단어 예산·금지 규칙
   FINDINGS.md                 숫자와 결론 C1–C9 (재현성의 기준)
@@ -125,7 +128,9 @@ python experiment/build_grid_figures.py        # 7c 약 30초
 python experiment/build_psychiatric.py         # 8a 약 20초
 python experiment/build_pharmacogenomics.py    # 8b 약 20초
 python experiment/build_evidence_table.py      # 9a 약 20초 (최종 근거표 230행)
-python experiment/check_direction.py           # 9b 약 20초 (공통 유전자 방향 판정)
+python experiment/check_direction.py           # 9a 약 20초 (공통 유전자 방향 판정)
+python data/coverage/fetch_kegg_pathways.py    # 9b 약 10초 (KEGG 사람 경로 지도, 호출 2회)
+python experiment/build_pathway_layer.py       # 9c 약 30초 (세 번째 층위 + 수용체)
 ```
 
 4a→4b→4c 순서를 지켜야 한다. 역검증 없이 추출하면 약어 충돌로 거짓 연결

@@ -1,0 +1,16 @@
+﻿family,gene_id,gene_symbol,n_opioid,n_sedative,shared
+오피오이드 수용체,4985,OPRD1,2,0,0
+오피오이드 수용체,4986,OPRK1,2,0,0
+오피오이드 수용체,4987,OPRL1,1,0,0
+오피오이드 수용체,4988,OPRM1,7,0,0
+GABA 수용체,2554,GABRA1,0,4,0
+GABA 수용체,2555,GABRA2,0,1,0
+GABA 수용체,2559,GABRA6,0,1,0
+GABA 수용체,2560,GABRB1,0,1,0
+GABA 수용체,2561,GABRB2,0,2,0
+GABA 수용체,2562,GABRB3,0,3,0
+GABA 수용체,2566,GABRG2,0,4,0
+GABA 수용체,2569,GABRR1,0,1,0
+세로토닌 수용체,3359,HTR3A,4,0,0
+도파민 수용체,1813,DRD2,1,0,0
+신경전달물질 수송체,28968,SLC6A16,0,1,0

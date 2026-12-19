@@ -30,7 +30,7 @@ shallow. Set it.
 | | |
 |---|---|
 | Language | **English only.** Every other file in this repository may be Korean; the report may not be. |
-| Length | **14 pages target, 20 pages absolute maximum.** Shorter scores higher. |
+| Length | **15 pages target, 20 pages absolute maximum.** Shorter scores higher. |
 | Format | DOCX or PDF, free layout |
 | Figures | Use the PNG files already in `experiment/`. Do not generate new ones. |
 
@@ -65,6 +65,7 @@ write the whole report from this folder alone — about 12,000 tokens of input.
 | `README.md` | Pipeline and labelling rules. Korean. |
 | `experiment/grid_axes.csv` | The axis roster, one compound per line (7 KB). |
 | `experiment/table_controls.csv` | The three reference pairs (1 KB). |
+| `experiment/table_receptors.csv` | The 15 receptor genes behind Figure 6 (1 KB). Already summarised in `FINDINGS.md` §5b. |
 
 ### Do not open these
 
@@ -74,6 +75,9 @@ write the whole report from this folder alone — about 12,000 tokens of input.
 | `experiment/table_psychiatric_pairs.csv` | 172 KB | Summarised in §7. |
 | `experiment/table_final_evidence.csv` | 106 KB | All 230 rows. The five records the report quotes are in §6 and `SOURCES.md` §4. |
 | `experiment/table_coverage.csv` | 127 KB | Summarised in §2. |
+| `experiment/table_pathway_pairs.csv` | 231 KB | All 4,453 rows at the pathway level. Summarised in §5b. |
+| `experiment/table_pathway_nodes.csv` | 16 KB | All 373 KEGG pathways. The ones the report names are in §5b. |
+| `data/coverage/kegg_gene_pathway.csv` | 601 KB | The raw KEGG map, 40,087 links. A lookup table. |
 | `data/coverage/ctd_disease_tree.csv` | 976 KB | A lookup table, not prose material. |
 | `data/coverage/clinpgx_annotations.csv` | 422 KB | Summarised in §8. |
 | `data/coverage/query_log.tsv` | 499 KB | One row per API call. |
@@ -102,6 +106,11 @@ Two drugs that converge on one outcome through different receptors **cannot leav
 a shared gene node**, no matter how well studied they are. What the gene layer does
 show is pharmacokinetic competition — the same metabolising enzyme.
 
+And this is not an argument from textbook pharmacology: both receptors are in the
+collected records, on their own sides, with **zero overlap** (Figure 6). Counting
+the same pairs one level up, on KEGG pathways, lifts 3.6% to 9.3% — the structural
+blind spot has a measurable size, and a level at which it closes.
+
 ---
 
 ## 5. What the report must contain (required by the assignment)
@@ -127,15 +136,15 @@ difference the grader has to account for. Write them as `## 1. Summary` and so o
 | § | Heading — copy verbatim | Words | Figures / tables |
 |---|---|---:|---|
 | 1 | Summary | 300 | — |
-| 2 | Databases and what was extracted | 620 | Fig. 1, Fig. 2, Table 1 |
-| 3 | How records from different databases were joined | 470 | **Fig. 3**, Table 2 |
-| 4 | What the network covers, and where it is empty | 380 | Fig. 4 |
-| 5 | The grid: 4,453 pairs at two levels | 650 | Fig. 5, Fig. 6, Fig. 7 |
-| 6 | The selected combination and its evidence | 650 | Fig. 8, Table 3, Table 4 |
-| 7 | Psychiatric association | 350 | Fig. 9 |
-| 8 | Individual variation in adverse effects | 350 | Fig. 10 |
-| 9 | Limits, errors, and how to reproduce this | 450 | Table 5 |
-| | **Total** | **≈ 4,220** | 10 figures, 5 tables |
+| 2 | Databases and what was extracted | 560 | Fig. 1, Fig. 2, Table 1 |
+| 3 | How records from different databases were joined | 450 | **Fig. 3**, Table 2 |
+| 4 | What the network covers, and where it is empty | 330 | Fig. 4 |
+| 5 | The grid: 4,453 pairs at three levels | 780 | Fig. 5, Fig. 6, Fig. 7, Fig. 8, Table 3 |
+| 6 | The selected combination and its evidence | 620 | Fig. 9, Fig. 10, Table 4, Table 5 |
+| 7 | Psychiatric association | 330 | Fig. 11 |
+| 8 | Individual variation in adverse effects | 340 | Fig. 12 |
+| 9 | Limits, errors, and how to reproduce this | 430 | Table 6 |
+| | **Total** | **≈ 4,140** | 12 figures, 6 tables |
 
 **The title is fixed too**, so that two runs can be laid side by side:
 
@@ -159,10 +168,18 @@ No table of contents — at this length it wastes a page. The safety note from
 
 ### What each section argues
 
-**§1 Summary.** The thesis sentence, the three numbers that carry it (3.6% at the
-gene level, 13.2% at the outcome level, CYP3A4 shared by 128 pairs against a single
-pharmacodynamic gene in 4), the named combination, and one sentence on what the
+**§1 Summary.** The thesis sentence; the numbers that carry it (**3.6% gene, 9.3%
+pathway, 13.2% outcome**, and CYP3A4 shared by 128 pairs against a single
+pharmacodynamic gene in 4); the named combination; and one sentence on what the
 method cannot do.
+
+State the scope in one sentence, because a reader who misses it will misread the
+whole report: **this is a study of what joined public records can and cannot show
+about a combination whose hazard is already established.** The opioid–sedative
+class is used because a regulator has already ruled on it, which is what makes the
+method measurable; the individual pair is selected by the declared rule, for which
+no external answer exists. The report does not claim to have discovered that this
+drug class combination is dangerous.
 
 **§2 Databases.** Ten databases, what each one was asked for, and what came back.
 Lead with the coverage table. Say plainly that four of the labels mean different
@@ -182,13 +199,34 @@ State that four compounds appear in no database at all. Keep this section about
 *breadth*; the quality statistics (16.3% of CTD rows human, 5.4% binding) belong in
 §2, where the extraction is described, or in §9 among the limits — not here.
 
-**§5 The grid.** The pre-registration first — the rule was fixed before the numbers
-existed, and git history shows the order. Then the two levels, then the controls,
-which invert cleanly and were chosen before any result was seen.
+**§5 The grid.** The longest section, and the one that carries the thesis. Order:
 
-**§6 The combination.** Why fentanyl and midazolam, under the declared rule. The
-CYP3A4 mechanism, with the evidence table. Then the ABCB1 asymmetry — state it;
-do not bury it.
+1. The pre-registration — the rule was fixed before the numbers existed, and git
+   history shows the order.
+2. **Figure 5 and Table 3: the three levels.** 3.6% gene, 9.3% pathway, 13.2%
+   outcome, and the same order after hub removal. This answers the question the
+   two-level result provokes — *where between them does convergence appear?*
+3. **Figure 6: why.** The receptors are in the collected data and never co-occur:
+   four opioid receptors for opioids only, eight GABA-A subunits for sedatives
+   only, overlap zero. Make clear this is **counted, not assumed** — it is the one
+   place the report's central claim stops being background pharmacology and
+   becomes a result.
+4. The controls (Figure 7), which invert cleanly and were chosen before any result
+   was seen, and the grid itself (Figure 8).
+
+Two honesty requirements, both graded:
+
+- **The pathway layer is derived from the gene layer**, so it is a coarser
+  projection of the same records, not independent evidence. One sentence, not
+  buried.
+- **KEGG's own drug pathways were rejected as circular** — fentanyl's are "Opioid
+  analgesics" and "Opioid receptor agonists", which are classification, not
+  biology. Say this; it is a methodological decision the grader can check.
+
+**§6 The combination.** Open with **Figure 9**: across the whole grid, what the
+gene level does catch is metabolic, not neural. That sets up everything after it.
+Then why fentanyl and midazolam under the declared rule, the CYP3A4 mechanism with
+the evidence table, and the ABCB1 asymmetry — state it; do not bury it.
 
 Two things in this section are easy to get wrong, and both are graded:
 
@@ -210,7 +248,14 @@ the gene where interactions converge is a gene whose activity differs between
 people, and the gene with the most pharmacogenomic annotation is one the method
 structurally cannot see.
 
-**§9 Limits.** Table 5 from `FINDINGS.md`, then the attempts-and-mistakes material
+Close §8 by naming what this is *for*. The course materials ask for hypotheses
+about detoxification **or** prevention of adverse interactions; this project
+answers the prevention side only, and it should say so in one sentence: the
+output is which pairs converge, on what, and which patients carry variants in the
+converging enzyme. It proposes no antidote and no dose, and the safety note in §1
+already rules that out.
+
+**§9 Limits.** Table 6 from `FINDINGS.md`, then the attempts-and-mistakes material
 from `FINDINGS.md` §10 — pick four or five, not all ten, and favour the ones where
 the project caught itself. Close with reproduction in three sentences: the
 repository holds every script, `README.md` lists them in order with timings, and
@@ -229,8 +274,8 @@ tables well.* So:
   gradient — say what it means that the gradient exists.
 - Every figure here came from a matplotlib script in `experiment/`, and the
   subtitle line under the title says so. Do not repeat it per figure.
-- If a paragraph could be a table, make it a table. Five tables is the floor, not
-  the ceiling; a sixth small table that replaces prose is an improvement.
+- If a paragraph could be a table, make it a table. Six tables is the floor, not
+  the ceiling; a seventh small table that replaces prose is an improvement.
 
 ---
 
@@ -244,8 +289,10 @@ tables well.* So:
    neurological. The ABCB1 direction is discordant. These belong in the report.
 3. **Do not present the combination as a clinical finding.** It is what the
    databases record. Keep the safety statement.
-4. **Do not merge the two levels.** Gene-level and outcome-level counts are never
-   summed. Neither are MeSH trees F03 and C10, which overlap in 18 nodes.
+4. **Do not merge the levels.** Gene, pathway and outcome counts are never summed,
+   and the pathway layer is **never** called independent confirmation of the gene
+   layer — it is computed from it. Neither are MeSH trees F03 and C10 summed; they
+   overlap in 18 nodes.
 5. **Do not describe this as a prediction model.** It counts recorded facts.
 6. **Cite CTD.** Its terms require it. See `skill/SOURCES.md`.
 
@@ -278,7 +325,7 @@ is what makes the reproducibility claim checkable at all.
 | Rule | Form |
 |---|---|
 | Title | a single `# ` line, first line of the file |
-| Sections | exactly nine, `## 1. Summary` … `## 9. Limits, errors, and reproduction` — the number, a full stop, then the title |
+| Sections | exactly nine, `## 1. Summary` … `## 9. Limits, errors, and how to reproduce this` — the number, a full stop, then the title. The headings are the ones in the §6 table, copied exactly. |
 | Figures | `![Figure N. Caption text](../experiment/fig_name.png)` — caption inside the link text, copied from `FIGURES.md` |
 | Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above |
 | References | a final `## References` section, numbered, after section 9 |
