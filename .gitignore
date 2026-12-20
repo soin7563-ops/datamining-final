@@ -11,5 +11,9 @@ data/coverage/ctd_chem_disease.csv
 # 실패한 1차 시도의 부분 산출물 (내용은 experiment/attempt_log.md 에 요약)
 data/coverage/_attempt1_partial/
 
+# build_report.py 가 변환 직전에 쓰는 임시 원고 (그림 폭을 지정한 사본).
+# 정상 종료하면 지워지지만 pandoc 이 죽으면 남는다. 원고가 아니라 중간물이다.
+report/.report.sized.md
+
 __pycache__/
 *.pyc

@@ -278,8 +278,12 @@ states only what the comparison has to carry.
 Then, in order:
 
 1. The pre-registration — the rule was written down and committed before the
-   grid that chose with it was built. Say it as a sequence of acts, not as
-   repository detail.
+   grid that chose with it was built.
+
+   > 이 지시는 한국어로 적는다. 영어로 적어 두면 모델이 그대로 본문에 옮겨 적는
+   > 일이 실제로 있었다 ("Report this as a sequence of acts." 가 6절에 그대로
+   > 남았다). **순서를 행위로 적는다** — 무엇을 먼저 정했고, 그 다음에 무엇을
+   > 계산했는가. 커밋 식별자나 저장소 구조는 적지 않는다. 영어 문장은 직접 짓는다.
 2. **Figure 5 and Table 3: the three levels.** 3.6% gene, 9.3% pathway, 13.2%
    outcome, and the same order after hub removal. This answers the question the
    two-level result provokes — *where between them does convergence appear?*
@@ -374,10 +378,14 @@ tables well.* So:
   continue, or it says which part of the figure is the point. A sentence that
   does neither is a caption written twice. Before keeping a sentence next to a
   figure, ask which of the two it is; if the answer is neither, cut it.
-- **Keep the counts where their evidence is.** A number stated in a section that
-  does not also show how it was arrived at makes the reader hold it without
-  being able to use it. Three or four figures in a paragraph is the point at
-  which the paragraph should have been a figure.
+- 숫자는 그 근거가 있는 절에 둔다. 근거를 보여 주지 않는 절에 숫자만 적으면
+  독자는 그것을 들고만 있게 된다. 한 문단에 숫자가 서넛이면 그 문단은 원래
+  그림이었어야 한다.
+
+  > **이 규칙을 보고서 안에서 설명하지 않는다.** 지켜서 보이는 것이지, 적어서
+  > 알리는 것이 아니다. 실제로 "This section is about breadth. The quality
+  > statistics … belong to §2" 라는 문장이 4절에 남은 적이 있다. 보고서가 자기
+  > 구성을 해설하기 시작하면 독자는 내용 대신 목차를 읽게 된다.
 
 ---
 
@@ -478,14 +486,21 @@ not.
 
 | Rule | Form |
 |---|---|
-| Title | a single `# ` line, first line of the file |
+| Title | **one** `# ` line, the first line of the file. A long title stays on that one line; it is never split across two `# ` lines. Two of them are not a title and a subtitle — they are two top-level headings, and the document opens looking broken. |
 | Sections | exactly nine, `## 1. Summary` … `## 9. Limits, errors, and how to reproduce this` — the number, a full stop, then the title. The headings are the ones in the §6 table, copied exactly. |
 | Figures | `![Figure N. Caption text](../experiment/fig_name.png)` — caption inside the link text, copied from `FIGURES.md` |
-| Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above |
+| Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above. **The dash row must have exactly as many cells as the header row.** Count them. |
 | References | a final `## References` section, numbered, after section 9 |
 | Safety note | the verbatim block from `SOURCES.md` §5, in section 1 or as the last block before References |
 
 Nothing else. No YAML front matter, no HTML, no table of contents.
+
+**Why the shape is strict: pandoc fails quietly.** A table whose dash row has one
+cell too many is not an error — it is simply not a table, and its pipe characters
+are printed into the PDF as a paragraph of `| ChEMBL | 251 | 78.4 |`. That is what
+happened to Table 1 in an earlier run, and nothing said so until the DOCX was
+taken apart. Two `# ` lines fail the same way: no error, a document that opens
+with two competing titles. `check_report.py` now tests both, so run it.
 
 The checker prints each section's word count against its budget, every banned
 construction with a line number, and whether each of the nine conclusions C1–C9

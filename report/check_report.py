@@ -94,6 +94,46 @@ if re.search(r"^---\s*$", text[:200], re.M) or text.lstrip().startswith("---"):
 if "<" in text and re.search(r"<(div|span|table|img|br|p)\b", text, re.I):
     fault("HTML 태그가 섞여 있다 — Markdown 만 쓴다")
 
+# ---- 1b. 변환기가 조용히 망가뜨리는 것 ---------------------------------------------
+# 여기 두 가지는 눈으로는 멀쩡해 보이는데 PDF 에서 깨진다. 실제로 깨진 적이 있다.
+#   · 제목을 '# ' 두 줄로 나누면 제목 하나가 아니라 큰 제목 두 개가 된다.
+#   · 표의 머리글 칸 수와 구분선 칸 수가 다르면 pandoc 이 표로 보지 않는다.
+#     그러면 파이프 문자가 그대로 한 문단으로 찍힌다. Table 1 이 그렇게 날아갔다.
+print("\n=== 1b. 변환에서 깨지는 구조 ===")
+h1 = [(i + 1, ln) for i, ln in enumerate(lines) if ln.startswith("# ")]
+if len(h1) == 1:
+    print(f"  OK    제목 '# ' 1줄")
+else:
+    print(f"  FAIL  제목 '# ' 이 {len(h1)}줄 — " + ", ".join(f"{n}행" for n, _ in h1))
+    fault(f"'# ' 로 시작하는 줄이 {len(h1)}개 — 제목은 한 줄이다. "
+          "길면 부제는 제목 줄 아래 보통 문단으로 둔다")
+
+
+def cells(row):
+    """파이프 표 한 줄의 칸 수. 양끝 파이프는 테두리이므로 센 뒤 뺀다."""
+    return len(row.strip().strip("|").split("|"))
+
+
+tbl_bad = []
+for i in range(len(lines) - 1):
+    head, sep = lines[i].strip(), lines[i + 1].strip()
+    if not (head.startswith("|") and re.match(r"^\|[\s:|-]*\|?$", sep)
+            and "-" in sep):
+        continue
+    if cells(head) != cells(sep):
+        tbl_bad.append((i + 1, cells(head), cells(sep), head[:52]))
+if tbl_bad:
+    for n, h, s, pre in tbl_bad:
+        print(f"  FAIL  {n}행: 머리글 {h}칸 / 구분선 {s}칸 — {pre}…")
+    fault(f"표 {len(tbl_bad)}개의 머리글과 구분선 칸 수가 다르다 — "
+          "pandoc 이 표로 읽지 못하고 파이프 문자를 그대로 찍는다")
+else:
+    n_tbl = sum(1 for i in range(len(lines) - 1)
+                if lines[i].strip().startswith("|")
+                and re.match(r"^\|[\s:|-]*\|?$", lines[i + 1].strip())
+                and "-" in lines[i + 1])
+    print(f"  OK    표 {n_tbl}개 — 머리글과 구분선 칸 수가 모두 일치")
+
 # ---- 2. 절별 단어 수 ------------------------------------------------------------
 print("\n=== 2. 절별 단어 수 (예산 대비) ===")
 bounds = [h[0] for h in heads] + [len(lines) + 1]
@@ -188,6 +228,40 @@ if len(nums) > 5:
     fault(f"§1 숫자 {len(nums)}개 — 상한 5개. 세 백분율은 §5 에 둔다")
 else:
     print(f"  OK    §1 숫자 {len(nums)}개 / 상한 5개")
+
+# ---- 3d. 스킬의 말투가 보고서에 새어 나왔는가 -------------------------------------
+# 스킬은 작성자에게 명령하고, 보고서는 독자에게 설명한다. 명령문이 보고서에 남아
+# 있으면 모델이 지시를 서술로 착각한 것이다. 실제로 "Report this as a sequence of
+# acts." 가 §6 본문에 그대로 남았다 — SKILL.md 의 "Say it as a sequence of acts" 다.
+# n-gram 겹침으로는 못 잡는다. 절 제목부터 스킬에 지정돼 있어 겹침이 200건을 넘는다.
+# 잡히는 것은 어휘가 아니라 말투다.
+print("\n=== 3d. 지시문 말투가 남아 있는가 ===")
+prose = []
+for ln in lines:
+    s = ln.strip()
+    if not s or s.startswith(("#", "|", ">", "![", "*")) or re.match(r"^\d+\.\s", s):
+        continue
+    prose.append(s)
+sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", " ".join(prose)) if s.strip()]
+
+# 'Name' 은 뺀다 — "Name matching failed…" 처럼 명사로 시작하는 문장이 있다.
+IMPER = (r"^(Report|Say|Write|Keep|Use|Treat|Delete|Cite|Put|Give|Make|Read|"
+         r"Avoid|Prefer|Choose|Do not|Never|Always|Remember)\b")
+META = [r"this section is about", r"belongs? to\s*§", r"this report (will|should|must)",
+        r"as (described|stated) (above|below) in\s*§", r"the section that follows",
+        r"\bwe (will|shall) (now|next)\b"]
+voice = [("명령문", s) for s in sentences if re.match(IMPER, s)]
+voice += [("자기 구조 해설", s) for s in sentences
+          if any(re.search(p, s, re.I) for p in META)]
+if voice:
+    for kind, s in voice[:10]:
+        print(f"  FAIL  {kind}: {s[:92]}")
+    if len(voice) > 10:
+        print(f"  … 외 {len(voice) - 10}건")
+    fault(f"지시문 말투 {len(voice)}건 — 스킬이 작성자에게 한 말이 본문에 남았다. "
+          "고칠 곳은 보고서가 아니라 그 지시를 담은 skill/ 쪽 문장이다")
+else:
+    print(f"  OK    본문 {len(sentences)}문장 — 명령문·자기 해설 0건")
 
 # ---- 4. 그림 -------------------------------------------------------------------
 print("\n=== 4. 그림 ===")
