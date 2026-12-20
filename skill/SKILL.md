@@ -457,6 +457,14 @@ optional.
 model cannot emit them, and it does not need to: step 3 produces both. Where Word
 is unavailable the script stops at the DOCX, which the project accepts on its own.
 
+**Do not build the PDF any other way** — not with `reportlab`, not with
+`python-docx`, not with a LaTeX engine, not by installing a package. `reportlab`
+in particular is installed on some machines and will cheerfully produce a document
+with no figures, no tables and broken fonts. Step 3 is the only supported path:
+pandoc renders the Markdown with its images into DOCX, and Word exports that to
+PDF. If step 3 fails, report what it printed and stop; do not substitute a
+different tool.
+
 **Do not edit `report/report.md` after step 2 to make the writing read better.**
 Step 3 changes no words, so running it leaves the report yours; rewriting the prose
 by hand does not. If the prose is wrong, change the file in `skill/` that governs

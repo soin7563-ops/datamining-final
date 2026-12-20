@@ -47,6 +47,11 @@ converted is not delivered. You cannot write a PDF — it is binary — but you 
 run the script that makes one, and that is the last step of the task. Where Word
 is unavailable the script stops at the DOCX, which is accepted on its own.
 
+**Build the PDF only with that script.** Not `reportlab`, not a LaTeX engine, not
+a package you install. The script's path — pandoc for the Markdown and its
+figures, Word for the export — is the one that carries the images and the tables
+through. If it fails, say what it printed; do not substitute another tool.
+
 ## What this repository is
 
 An evidence network over INCB-controlled substances, built by joining records from
