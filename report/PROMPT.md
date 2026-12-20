@@ -71,8 +71,12 @@ SOURCES.md 도 함께 읽어. SKILL.md 3절에 "열지 말 파일" 목록이 있
 
 ```bash
 python report/check_report.py      # 스킬을 지켰는지 검사
-python report/build_report.py      # report.md -> report.docx
+python report/build_report.py      # report.md -> report.docx -> report.pdf (+ 쪽수)
 ```
+
+변환은 AI 크레딧을 쓰지 않는다. `build_report.py` 가 Word 로 PDF 를 만들고
+쪽수를 세어 20쪽 상한을 넘었는지 알려 준다. 넘었으면 보고서 본문이 아니라
+`skill/` 의 분량 지시를 고친 뒤 다시 생성한다 (배점 4).
 
 ---
 

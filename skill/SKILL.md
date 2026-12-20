@@ -336,12 +336,12 @@ reproducibility is a graded criterion.
 
 ## 9. What to write out, and in what shape
 
-**Write one file: `report/report.md`.** Do not write the DOCX yourself. The
-repository converts it:
+**Write one file: `report/report.md`.** Do not write the DOCX or the PDF
+yourself. The repository converts it and counts the pages:
 
 ```bash
 python report/check_report.py      # budgets, banned constructions, pinned conclusions
-python report/build_report.py      # report.md -> report/report.docx
+python report/build_report.py      # report.md -> report.docx -> report.pdf (+ page count)
 ```
 
 Markdown is the source of truth because a diff between two runs is readable, which
