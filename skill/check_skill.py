@@ -238,6 +238,22 @@ for name in sorted(text) + ["AGENTS.md"]:
 check("스킬·AGENTS 에 절대경로 없음", not abs_hits,
       ", ".join(abs_hits) if abs_hits else "0건 — 전부 저장소 상대경로")
 
+# 스킬만 보면 놓친다. data/ 와 experiment/ 의 파이썬도 남의 기계에서 돌아야 한다.
+# 실제로 data/coverage/fetch_ctd.py 에 캐시 경로가 절대경로로 박혀 있었고,
+# 스킬만 훑던 위 검사는 그것을 보지 못했다. 검사 범위가 결함이었던 것이다.
+code_hits = []
+for sub in ("data", "experiment", "report"):
+    d = ROOT / sub
+    if not d.is_dir():
+        continue
+    for py in sorted(d.rglob("*.py")):
+        for i, ln in enumerate(py.read_text(encoding="utf-8").splitlines(), 1):
+            if ABS.search(ln):
+                code_hits.append(f"{py.relative_to(ROOT).as_posix()}:{i}")
+check("data·experiment·report 의 파이썬에 절대경로 없음", not code_hits,
+      ", ".join(code_hits) if code_hits
+      else "0건 — 전부 __file__ 기준 상대경로")
+
 print("\n" + ("=" * 56))
 print(f"결과: {'PASS — 모든 검사 통과' if not fail else 'FAIL ' + str(len(fail)) + '건 — ' + ', '.join(fail)}")
 sys.exit(1 if fail else 0)

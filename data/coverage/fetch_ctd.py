@@ -7,7 +7,9 @@ import hashlib, pathlib, sys, time, urllib.request
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-CACHE = pathlib.Path(r"C:\Users\csb75\datamining_final\.cache\ctd")
+# 저장소 루트 기준으로 잡는다. 절대경로는 한 대의 컴퓨터에만 맞고,
+# 저장소를 받아 다시 돌리는 쪽에서는 틀린 경로가 된다.
+CACHE = pathlib.Path(__file__).resolve().parents[2] / ".cache" / "ctd"
 CACHE.mkdir(parents=True, exist_ok=True)
 BASE = "https://ctdbase.org/reports/"
 UA = {"User-Agent": "coursework-data-collection/1.0"}
