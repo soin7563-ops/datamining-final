@@ -24,6 +24,28 @@ INCB 통제 물질을 대상으로, 여러 공개 데이터베이스의 기록�
 재현성 기준: 두 번 돌리면 **표현은 달라져도 `FINDINGS.md` 의 C1–C9 는 달라지면 안 된다.**
 어긋나면 파일이 아니라 그 실행이 틀린 것이다.
 
+### 재현하려면 — 이 한 줄이면 된다
+
+저장소 루트에서 **`solar-pro-4` · `reasoning_effort: high`** 로 실행한 뒤:
+
+```
+skill 을 읽고 보고서를 작성해줘.
+```
+
+지시는 전부 [`skill/SKILL.md`](skill/SKILL.md) 안에 있다. 읽을 파일도, 열지 말
+파일도, 결과를 어디에 쓸지도 그 안에 적혀 있으므로 프롬프트에 더 적을 것이 없다.
+루트의 [`AGENTS.md`](AGENTS.md) 가 같은 내용을 한 번 더 가리킨다.
+
+**프롬프트에 적고 싶어지는 지시가 있다면 그건 스킬의 결함이다.** 프롬프트는 재현
+시점에 존재하지 않는다.
+
+생성 뒤:
+
+```bash
+python report/check_report.py      # 구조·분량·금지 표현·결론 C1–C9
+python report/build_report.py      # report.md -> report.docx -> report.pdf (+ 쪽수)
+```
+
 ---
 
 ## 지금 어디까지 왔나

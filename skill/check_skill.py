@@ -212,6 +212,32 @@ check("CTD 인용 의무", "ctdbase.org" in text["SOURCES.md"])
 check("외부 출처 3건", all(k in text["SOURCES.md"] for k in ("[S1]", "[S2]", "[S3]")))
 check("결론 C1–C9 고정", all(f"**[C{i}]**" in F for i in range(1, 10)))
 
+# 재현하는 쪽은 "스킬 사용해서 보고서 써줘" 한 줄만 던진다. 그 한 줄이 통하려면
+# 모델이 skill/SKILL.md 를 스스로 찾아야 하고, 스킬 안에 절대경로가 없어야 한다.
+print("\n=== 5. 한 줄 지시로 스킬에 도달하는가 ===")
+agents = ROOT / "AGENTS.md"
+check("루트에 AGENTS.md", agents.exists())
+if agents.exists():
+    A = agents.read_text(encoding="utf-8")
+    check("AGENTS.md 가 skill/SKILL.md 를 가리킨다", "skill/SKILL.md" in A)
+    check("AGENTS.md 에 모델·추론 수준",
+          "solar-pro-4" in A and "reasoning_effort: high" in A)
+check("README 가 skill/SKILL.md 를 가리킨다",
+      "skill/SKILL.md" in (ROOT / "README.md").read_text(encoding="utf-8"))
+check("SKILL.md 에 스킬 머리말(name/description)",
+      S.startswith("---") and "\nname:" in S[:400] and "\ndescription:" in S[:400])
+
+# 절대경로가 하나라도 박혀 있으면 다른 기계에서 그대로 깨진다.
+ABS = re.compile(r"[A-Za-z]:\\\\|[A-Za-z]:[\\/]Users|(?<![\w.])/home/|(?<![\w.])/Users/")
+abs_hits = []
+for name in sorted(text) + ["AGENTS.md"]:
+    body = text[name] if name in text else A
+    for i, ln in enumerate(body.splitlines(), 1):
+        if ABS.search(ln):
+            abs_hits.append(f"{name}:{i}")
+check("스킬·AGENTS 에 절대경로 없음", not abs_hits,
+      ", ".join(abs_hits) if abs_hits else "0건 — 전부 저장소 상대경로")
+
 print("\n" + ("=" * 56))
 print(f"결과: {'PASS — 모든 검사 통과' if not fail else 'FAIL ' + str(len(fail)) + '건 — ' + ', '.join(fail)}")
 sys.exit(1 if fail else 0)

@@ -1,7 +1,16 @@
+---
+name: mixed-neurotoxicity-report
+description: Write the final English report for this data-mining project — an evidence network over INCB-controlled substances, built by joining public databases on identifiers. Use when asked to write, generate or reproduce the report, including when the only instruction is "use the skill".
+---
+
 # SKILL — Write the final report for this project
 
 You are writing the final report for a data-mining course project. Everything you
 need is in this repository. Read this file first, then follow it exactly.
+
+**If this is all you were told — "use the skill and write the report" — you have
+enough.** This file names every other file you need, the order to read them in, the
+shape of the output, and where to write it. Nothing is waiting for you in a prompt.
 
 ---
 
@@ -42,6 +51,11 @@ restates a number that is already in a table or a figure, delete the sentence.
 ---
 
 ## 3. Read these files, in this order
+
+**Every path in this skill is relative to the repository root** — the folder that
+holds `skill/`, `data/`, `experiment/` and `report/`. Change to it before you
+start. An absolute path belongs to one machine and will be wrong on the next one,
+which is the whole point of reproducing from a repository.
 
 **First, the anchors in this folder.** These are not background; they fix what the
 report says.
