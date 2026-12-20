@@ -1,9 +1,16 @@
 # AGENTS.md — for any agent asked to work in this repository
 
-If you were asked to **write the report** — or told only to "use the skill" —
-this file is the whole answer. Read it, then go to `skill/SKILL.md`.
+**First decide whether you were asked for the report.** This file describes one
+job — writing the report — and that job costs real API credit every time it runs.
+Start it only if the instruction you were given asks you to write, generate or
+reproduce the report, or tells you to "use the skill". Then this file is the whole
+answer: read it, then go to `skill/SKILL.md`.
 
-## The task
+Anything else — a question, a greeting, a one-word message, a fix to a script, a
+request to look something up — is not that job. Answer what was actually asked and
+stop. Describing the task is not assigning it.
+
+## The task — when you were asked for it
 
 Write the final report for this data-mining course project.
 
