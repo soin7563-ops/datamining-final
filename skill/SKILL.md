@@ -154,27 +154,11 @@ difference the grader has to account for. Write them as `## 1. Summary` and so o
 | 3 | How records from different databases were joined | 450 | **Fig. 3**, Table 2 |
 | 4 | What the network covers, and where it is empty | 330 | Fig. 4 |
 | 5 | The grid: 4,453 pairs at three levels | 780 | Fig. 5, Fig. 6, Fig. 7, Fig. 8, Table 3 |
-| 6 | The selected combination and its evidence | 620 | Fig. 9, Fig. 10, Table 4, Table 5, Table 6, Table 7 |
+| 6 | The selected combination and its evidence | 620 | Fig. 9, Fig. 10, Table 4, Table 5 |
 | 7 | Psychiatric association | 330 | Fig. 11 |
 | 8 | Individual variation in adverse effects | 340 | Fig. 12 |
-| 9 | Limits, errors, and how to reproduce this | 430 | Table 8 |
-| | **Total** | **≈ 4,140** | 12 figures, 8 tables |
-
-**The eight tables and what each holds.** Write every one of them, in this order,
-each with its caption line directly above it. Do not fold two into one, and do not
-turn one into a paragraph: four of these are comparisons of three or more parallel
-values, which is exactly what a table is for and what a sentence is worst at.
-
-| Table | Caption line — copy verbatim | What goes in it |
-|---|---|---|
-| 1 | `**Table 1. Ten databases and their coverage of the 320 compounds.**` | one row per database, compounds with a record, % |
-| 2 | `**Table 2. Each join, the identifier that carried it, and the result.**` | one row per join |
-| 3 | `**Table 3. The three levels, with and without the hub filter.**` | gene / pathway / outcome; four named columns, no blank header |
-| 4 | `**Table 4. The C1–C4 funnel.**` | all pairs, then C1, C2, C3, C4 |
-| 5 | `**Table 5. The selected pair's node counts.**` | fentanyl, midazolam, shared — genes, diseases, non-hub, PubMed-supported |
-| 6 | `**Table 6. The two higher-scoring pairs the rule excluded, and the filter that excluded each.**` | pethidine × midazolam, morphine × diazepam, and the selected pair for comparison |
-| 7 | `**Table 7. The mechanism records for CYP3A4 and ABCB1, with PMIDs.**` | one row per record, with its PMID count |
-| 8 | `**Table 8. Limits and their magnitudes.**` | one row per limit, with its number |
+| 9 | Limits, errors, and how to reproduce this | 430 | Table 6 |
+| | **Total** | **≈ 4,140** | 12 figures, 6 tables |
 
 **The title is fixed too**, so that two runs can be laid side by side:
 
@@ -504,8 +488,8 @@ not.
 |---|---|
 | Title | **one** `# ` line, the first line of the file. A long title stays on that one line; it is never split across two `# ` lines. Two of them are not a title and a subtitle — they are two top-level headings, and the document opens looking broken. |
 | Sections | exactly nine, `## 1. Summary` … `## 9. Limits, errors, and how to reproduce this` — the number, a full stop, then the title. The headings are the ones in the §6 table, copied exactly. |
-| Figures | `![Figure N. Caption text](../experiment/fig_name.png)` — caption inside the link text, copied from `FIGURES.md`. **The caption lives there and nowhere else.** Never put a bold `**Figure N. …**` line above or below the image: the caption then prints twice, once as a stray paragraph and once under the picture. Tables take a caption line above them; figures do not. |
-| Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above — **every table, numbered 1, 2, 3 … with no gaps.** A table left without a caption shifts every number after it, and the text's "Table 5" then points at the wrong table. **The dash row must have exactly as many cells as the header row.** Count them. No header cell is left empty; Markdown has no merged cells. |
+| Figures | `![Figure N. Caption text](../experiment/fig_name.png)` — caption inside the link text, copied from `FIGURES.md` |
+| Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above. **The dash row must have exactly as many cells as the header row.** Count them. |
 | References | a final `## References` section, numbered, after section 9 |
 | Safety note | the verbatim block from `SOURCES.md` §5, in section 1 or as the last block before References |
 
