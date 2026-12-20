@@ -56,6 +56,51 @@ used = {f.split("/")[-1] for f in figs}
 print(f"        저장소에 {len(have)}장, 스킬이 쓰는 것 {len(used)}장, "
       f"쓰지 않는 것: {', '.join(sorted(have - used)) or '없음'}")
 
+# 보고서 본문은 영문 전용이므로 그림 안의 글자도 영문이어야 한다 (공지 배점 3).
+# PNG 안의 글자는 읽을 수 없으니, 그림을 그리는 스크립트에서 "화면에 찍히는 문자열"만
+# 골라 한글이 남아 있는지 본다. 주석과 docstring, print() 인자는 국문이어도 된다
+# (공지: 보고서 외 자료는 국문 가능).
+import ast
+
+DRAW = {"text", "annotate", "set_title", "set_xlabel", "set_ylabel", "suptitle",
+        "set_xticklabels", "set_yticklabels", "legend", "bar_label", "set_label"}
+HANGUL = re.compile(r"[가-힣]")
+
+
+def drawn_strings(tree):
+    """그리기 호출의 인자, 그리고 그 인자로 넘어가는 모듈 수준 dict 의 값."""
+    out = []
+    passed = set()          # 그리기 호출에 이름으로 넘어간 변수들
+    for n in ast.walk(tree):
+        if not (isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
+                and n.func.attr in DRAW):
+            continue
+        for a in list(n.args) + [k.value for k in n.keywords]:
+            for s in ast.walk(a):
+                if isinstance(s, ast.Constant) and isinstance(s.value, str):
+                    out.append(s.value)
+                elif isinstance(s, ast.Name):
+                    passed.add(s.id)
+    # MARK, DISP_O 처럼 라벨을 담아 두는 dict 는 호출 밖에 있으므로 따로 집는다.
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Assign) and any(
+                isinstance(t, ast.Name) and t.id in passed for t in n.targets):
+            for s in ast.walk(n.value):
+                if isinstance(s, ast.Constant) and isinstance(s.value, str):
+                    out.append(s.value)
+    return out
+
+
+ko_in_fig = []
+for src in sorted((ROOT / "experiment").glob("build_*.py")):
+    # 일부 스크립트는 BOM 으로 저장돼 있다. utf-8 로 읽으면 ast 가 U+FEFF 에서 터진다.
+    tree = ast.parse(src.read_text(encoding="utf-8-sig"))
+    bad = sorted({s for s in drawn_strings(tree) if HANGUL.search(s)})
+    if bad:
+        ko_in_fig.append(f"{src.name}: " + " / ".join(b[:40] for b in bad[:3]))
+check("그림에 찍히는 글자는 전부 영문", not ko_in_fig,
+      "; ".join(ko_in_fig) if ko_in_fig else "한글 라벨 0건")
+
 print("\n=== 3. FINDINGS.md 의 숫자가 산출물과 맞는가 ===")
 F = text["FINDINGS.md"]
 pairs = read(ROOT / "experiment" / "table_grid_pairs.csv")

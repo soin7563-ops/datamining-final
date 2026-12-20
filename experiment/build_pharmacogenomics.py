@@ -205,11 +205,11 @@ ys = range(len(top))
 for y, (sym, n_c) in zip(ys, top):
     ingrid = grid_share.get(sym, 0)
     ax.barh(y, n_c, height=0.62, color=ORANGE if ingrid else BLUE, zorder=2)
-    tail = f"   격자 공통 {ingrid}쌍" if ingrid else ""
+    tail = f"   shared by {ingrid} grid pairs" if ingrid else ""
     ax.text(n_c + 0.4, y, f"{n_c}{tail}", va="center", fontsize=8.5, color=INK)
 ax.set_yticks(list(ys)); ax.set_yticklabels([s for s, _ in top], fontsize=9)
 ax.invert_yaxis()
-ax.set_xlabel("이 유전자에 변이 주석이 있는 축 물질의 수 (ClinPGx)")
+ax.set_xlabel("Axis compounds with a variant annotation on this gene (ClinPGx)")
 ax.set_xlim(0, max(n for _, n in top) * 1.75)
 ax.grid(True, axis="x", zorder=0); ax.set_axisbelow(True)
 for s in ("top", "right", "bottom"):
@@ -217,16 +217,17 @@ for s in ("top", "right", "bottom"):
 ax.tick_params(axis="y", length=0)
 ax.legend(handles=[
     Line2D([], [], marker="s", linestyle="", markersize=9, markerfacecolor=ORANGE,
-           markeredgecolor="none", label="격자에서 공통 노드로도 나온 유전자 (약동학)"),
+           markeredgecolor="none",
+           label="Also a shared node in the grid (pharmacokinetic)"),
     Line2D([], [], marker="s", linestyle="", markersize=9, markerfacecolor=BLUE,
-           markeredgecolor="none", label="격자에서는 공통 노드가 아닌 유전자")],
+           markeredgecolor="none", label="Never a shared node in the grid")],
     frameon=False, fontsize=9, labelcolor=INK2, loc="lower right")
-ax.text(0, 1.125, "개인차가 가장 큰 유전자는 격자가 볼 수 없는 유전자다",
+ax.text(0, 1.125, "The gene with the most pharmacogenomic evidence is one the grid cannot see",
         transform=ax.transAxes, fontsize=12.5, color=INK, fontweight="semibold")
-ax.text(0, 1.072, "OPRM1 은 변이 주석이 가장 많은 유전자인데(11종) 격자의 공통 노드로는 "
-                  "한 번도 나오지 않는다. 오피오이드만 가진 유전자이기 때문이다.\n"
-                  "주 분석이 유전자 층에서 약동학만 본 이유를, 독립된 DB 가 같은 방식으로 "
-                  "다시 보여 준다 (연결은 NCBI GeneID 로, 73종 전부 ID 검산)",
+ax.text(0, 1.072, "OPRM1 carries variant annotations for more axis compounds (11) than "
+                  "any other gene, and never appears as a shared node,\nbecause only "
+                  "opioids act on it. An independent database reproduces the structural "
+                  "limit found in the grid. Joined on NCBI GeneID",
         transform=ax.transAxes, fontsize=9, color=INK2, va="top", linespacing=1.5)
 fig.savefig(EXP / "fig_pharmacogenomics.png")
 plt.close(fig)

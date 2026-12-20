@@ -176,8 +176,15 @@ with io.open(EXP / "table_grid_compounds.csv", "w", encoding="utf-8-sig", newlin
 # ---- 쌍 전수 ------------------------------------------------------------------
 PK_PREFIX = ("CYP", "UGT", "SULT", "NAT", "GST", "FMO", "CES", "ABC", "SLCO", "SLC22")
 PK_EXACT = {"POR", "ALDH2", "ADH1B", "ADH1C", "EPHX1", "NQO1"}
-PD_PREFIX = ("OPR", "GABR", "GABBR", "HTR", "DRD", "ADRA", "ADRB", "CHRM", "CHRNA",
-             "CHRNB", "GRIN", "GRIA", "GRM", "SCN", "CACNA", "KCN", "SLC6A", "SLC18A")
+#   `HTR` 은 세로토닌 수용체 접두사지만 HTRA1(세린 단백질분해효소)도 함께
+#   잡는다. 수용체가 아닌 유전자가 약력학으로 분류되면 C4 관문을 잘못 통과시킬
+#   수 있으므로 번호까지 붙여 고정한다. 같은 종류의 약어 충돌로 이 저장소는
+#   이미 두 번 손해를 봤다 (거짓 유전자 17,489행, 그리고 수용체 집계의 HTRA1).
+#   사후 점검 결과 격자의 공통 유전자 36개 중 HTRA* 는 하나도 없어 이 충돌이
+#   실제로 발동한 적은 없다. 결과는 바뀌지 않는다. 그래도 고쳐 둔다.
+PD_PREFIX = ("OPR", "GABR", "GABBR", "DRD", "ADRA", "ADRB", "CHRM", "CHRNA",
+             "CHRNB", "GRIN", "GRIA", "GRM", "SCN", "CACNA", "KCN", "SLC6A",
+             "SLC18A") + tuple(f"HTR{i}" for i in range(1, 8))
 PD_EXACT = {"TAAR1", "SIGMAR1", "CNR1", "CNR2"}
 
 

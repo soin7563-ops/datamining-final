@@ -670,18 +670,18 @@ BRORPHINE,MECLOQUALONE,5,0,0,0,0.0,0,0,0,
 BRORPHINE,MEPROBAMATE,5,6,0,0,0.0,0,0,0,
 BRORPHINE,METHAQUALONE,5,0,0,0,0.0,0,0,0,
 BRORPHINE,METHYPRYLON,5,0,0,0,0.0,0,0,0,
-BUPRENORPHINE,ALPRAZOLAM,158,81,54,31,0.2919,1,1,15,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Autophagy - animal;Cellular senescence;Choline metabolism in cancer;Colorectal cancer;Efferocytosis;GnRH secretion;GnRH signaling pathway;Hepatitis C;Hormone signaling
+BUPRENORPHINE,ALPRAZOLAM,158,81,54,32,0.2919,1,1,15,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Autophagy - animal;Cellular senescence;Choline metabolism in cancer;Colorectal cancer;Efferocytosis;GnRH secretion;GnRH signaling pathway;Hepatitis C;Hormone signaling
 BUPRENORPHINE,BROMAZEPAM,158,7,5,2,0.0312,0,0,1,Arachidonic acid metabolism;Chemical carcinogenesis - reactive oxygen species
 BUPRENORPHINE,BROTIZOLAM,158,10,10,0,0.0633,0,1,0,
 BUPRENORPHINE,CAMAZEPAM,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,CHLORDIAZEPOXIDE,158,4,2,1,0.0125,0,0,7,Endocrine resistance
 BUPRENORPHINE,CLOBAZAM,158,15,10,4,0.0613,1,0,2,Coronavirus disease;Phospholipase D signaling pathway;Platelet activation;Regulation of actin cytoskeleton
-BUPRENORPHINE,CLONAZEPAM,158,33,23,14,0.1369,0,0,8,Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;NOD-like receptor signaling pathway;Pertussis;Phospholipase D signaling pathway;Salmonella infection;Shigellosis;Toll-like receptor signaling pathway
+BUPRENORPHINE,CLONAZEPAM,158,33,23,15,0.1369,0,0,8,Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Influenza A;NOD-like receptor signaling pathway;Pertussis;Phospholipase D signaling pathway;Salmonella infection;Shigellosis
 BUPRENORPHINE,clonazolam,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,CLOTIAZEPAM,158,0,0,0,0.0,0,0,1,
 BUPRENORPHINE,CLOXAZOLAM,158,10,7,2,0.0435,0,0,0,Arachidonic acid metabolism;Chemical carcinogenesis - reactive oxygen species
 BUPRENORPHINE,DELORAZEPAM,158,0,0,0,0.0,0,0,1,
-BUPRENORPHINE,DIAZEPAM,158,151,102,78,0.4928,1,1,20,Acute myeloid leukemia;Adherens junction;Alzheimer disease;Apelin signaling pathway;Apoptosis;Arachidonic acid metabolism;B cell receptor signaling pathway;Bladder cancer;Breast cancer;C-type lectin receptor signaling pathway;Cadherin signaling;Cellular senescence
+BUPRENORPHINE,DIAZEPAM,158,151,102,79,0.4928,1,1,20,Acute myeloid leukemia;Adherens junction;Alzheimer disease;Apelin signaling pathway;Apoptosis;Arachidonic acid metabolism;B cell receptor signaling pathway;Bladder cancer;Breast cancer;C-type lectin receptor signaling pathway;Cadherin signaling;Cellular senescence
 BUPRENORPHINE,"diclazepam, chlorodiazepam",158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,ESTAZOLAM,158,15,13,2,0.0813,0,1,0,Arachidonic acid metabolism;Chemical carcinogenesis - reactive oxygen species
 BUPRENORPHINE,ETHYL LOFLAZEPATE,158,0,0,0,0.0,0,0,0,
@@ -689,7 +689,7 @@ BUPRENORPHINE,ETIZOLAM,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,flualprazolam,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,flubromazolam,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,FLUDIAZEPAM,158,0,0,0,0.0,0,0,0,
-BUPRENORPHINE,FLUNITRAZEPAM,158,91,66,42,0.3607,1,2,5,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Arachidonic acid metabolism;Ascorbate and aldarate metabolism;Biosynthesis of cofactors;Bladder cancer;Cadherin signaling;Cellular senescence;Chagas disease;Chemical carcinogenesis - reactive oxygen species;Chemokine signaling pathway
+BUPRENORPHINE,FLUNITRAZEPAM,158,91,66,43,0.3607,1,2,5,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Arachidonic acid metabolism;Ascorbate and aldarate metabolism;Biosynthesis of cofactors;Bladder cancer;Cadherin signaling;Cellular senescence;Chagas disease;Chemical carcinogenesis - reactive oxygen species;Chemokine signaling pathway
 BUPRENORPHINE,FLURAZEPAM,158,0,0,0,0.0,0,0,3,
 BUPRENORPHINE,HALAZEPAM,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,HALOXAZOLAM,158,0,0,0,0.0,0,0,0,
@@ -699,8 +699,8 @@ BUPRENORPHINE,LORAZEPAM,158,0,0,0,0.0,0,0,9,
 BUPRENORPHINE,LORMETAZEPAM,158,0,0,0,0.0,0,0,1,
 BUPRENORPHINE,MEDAZEPAM,158,16,13,2,0.0807,0,1,0,Arachidonic acid metabolism;Chemical carcinogenesis - reactive oxygen species
 BUPRENORPHINE,MIDAZOLAM,158,31,23,9,0.1386,1,1,12,Arachidonic acid metabolism;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Morphine addiction;Retrograde endocannabinoid signaling;Tryptophan metabolism
-BUPRENORPHINE,NIMETAZEPAM,158,57,43,22,0.25,0,1,0,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Choline metabolism in cancer;Colorectal cancer;Efferocytosis;Hepatitis C;Human immunodeficiency virus 1 infection;Human papillomavirus infection;MAPK signaling pathway;Measles;MicroRNAs in cancer
-BUPRENORPHINE,NITRAZEPAM,158,69,51,29,0.2898,0,1,3,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Arachidonic acid metabolism;Breast cancer;Chemical carcinogenesis - reactive oxygen species;Colorectal cancer;Efferocytosis;Endocrine resistance;Estrogen signaling pathway;Hepatitis C;Hormone signaling
+BUPRENORPHINE,NIMETAZEPAM,158,57,43,23,0.25,0,1,0,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Choline metabolism in cancer;Colorectal cancer;Efferocytosis;Hepatitis C;Human immunodeficiency virus 1 infection;Human papillomavirus infection;Influenza A;MAPK signaling pathway;Measles
+BUPRENORPHINE,NITRAZEPAM,158,69,51,30,0.2898,0,1,3,Alzheimer disease;Amyotrophic lateral sclerosis;Apoptosis;Arachidonic acid metabolism;Breast cancer;Chemical carcinogenesis - reactive oxygen species;Colorectal cancer;Efferocytosis;Endocrine resistance;Estrogen signaling pathway;Hepatitis C;Hormone signaling
 BUPRENORPHINE,NORDAZEPAM,158,10,10,0,0.0633,0,1,0,
 BUPRENORPHINE,OXAZEPAM,158,13,13,4,0.0823,0,0,3,Ascorbate and aldarate metabolism;Biosynthesis of cofactors;Pentose and glucuronate interconversions;Porphyrin metabolism
 BUPRENORPHINE,OXAZOLAM,158,0,0,0,0.0,0,0,0,
@@ -717,9 +717,9 @@ BUPRENORPHINE,BUTALBITAL,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,butobarbital,158,0,0,0,0.0,0,0,1,
 BUPRENORPHINE,CYCLOBARBITAL,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,METHYLPHENOBARBITAL,158,6,6,1,0.038,0,0,1,Arachidonic acid metabolism
-BUPRENORPHINE,PHENOBARBITAL,158,349,157,133,0.4486,1,7,21,Acute myeloid leukemia;Adherens junction;Adrenergic signaling in cardiomyocytes;Alcoholism;Aldosterone-regulated sodium reabsorption;Allograft rejection;Alzheimer disease;Amyotrophic lateral sclerosis;Apelin signaling pathway;Apoptosis;Arachidonic acid metabolism;Ascorbate and aldarate metabolism
+BUPRENORPHINE,PHENOBARBITAL,158,349,157,134,0.4486,1,7,21,Acute myeloid leukemia;Adherens junction;Adrenergic signaling in cardiomyocytes;Alcoholism;Aldosterone-regulated sodium reabsorption;Allograft rejection;Alzheimer disease;Amyotrophic lateral sclerosis;Apelin signaling pathway;Apoptosis;Arachidonic acid metabolism;Ascorbate and aldarate metabolism
 BUPRENORPHINE,SECBUTABARBITAL,158,0,0,0,0.0,0,0,0,
-BUPRENORPHINE,SECOBARBITAL,158,153,135,113,0.767,0,3,1,Acute myeloid leukemia;Adherens junction;Adrenergic signaling in cardiomyocytes;Alcoholism;Aldosterone-regulated sodium reabsorption;Alzheimer disease;Amyotrophic lateral sclerosis;Apelin signaling pathway;Apoptosis;Autophagy - animal;Axon guidance;B cell receptor signaling pathway
+BUPRENORPHINE,SECOBARBITAL,158,153,135,114,0.767,0,3,1,Acute myeloid leukemia;Adherens junction;Adrenergic signaling in cardiomyocytes;Alcoholism;Aldosterone-regulated sodium reabsorption;Alzheimer disease;Amyotrophic lateral sclerosis;Apelin signaling pathway;Apoptosis;Autophagy - animal;Axon guidance;B cell receptor signaling pathway
 BUPRENORPHINE,VINYLBITAL,158,0,0,0,0.0,0,0,0,
 BUPRENORPHINE,ZOLPIDEM,158,24,21,7,0.1304,1,1,3,Cadherin signaling;Choline metabolism in cancer;Cytokine-cytokine receptor interaction;JAK-STAT signaling pathway;Morphine addiction;Retrograde endocannabinoid signaling;Viral protein interaction with cytokine and cytokine receptor
 BUPRENORPHINE,CARISOPRODOL,158,15,12,4,0.0745,1,0,0,Arachidonic acid metabolism;Cadherin signaling;Morphine addiction;Retrograde endocannabinoid signaling
@@ -853,13 +853,13 @@ CARFENTANIL,MECLOQUALONE,18,0,0,0,0.0,0,0,0,
 CARFENTANIL,MEPROBAMATE,18,6,6,1,0.3333,0,0,0,Arachidonic acid metabolism
 CARFENTANIL,METHAQUALONE,18,0,0,0,0.0,0,0,0,
 CARFENTANIL,METHYPRYLON,18,0,0,0,0.0,0,0,0,
-CODEINE,ALPRAZOLAM,50,81,35,14,0.3646,0,1,14,Alcoholic liver disease;Amoebiasis;Cellular senescence;Cytosolic DNA-sensing pathway;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Legionellosis;NF-kappa B signaling pathway;NOD-like receptor signaling pathway;Non-alcoholic fatty liver disease;Pertussis;Prion disease
+CODEINE,ALPRAZOLAM,50,81,35,14,0.3646,0,1,14,Alcoholic liver disease;Amoebiasis;Cellular senescence;Cytosolic DNA-sensing pathway;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Influenza A;Legionellosis;NF-kappa B signaling pathway;NOD-like receptor signaling pathway;Pertussis;Prion disease
 CODEINE,BROMAZEPAM,50,7,2,0,0.0364,0,0,6,
 CODEINE,BROTIZOLAM,50,10,10,0,0.2,0,1,0,
 CODEINE,CAMAZEPAM,50,0,0,0,0.0,0,0,0,
 CODEINE,CHLORDIAZEPOXIDE,50,4,2,1,0.0385,0,0,8,Endocrine resistance
 CODEINE,CLOBAZAM,50,15,9,4,0.1607,0,0,1,Coronavirus disease;Fluid shear stress and atherosclerosis;Malaria;Phospholipase D signaling pathway
-CODEINE,CLONAZEPAM,50,33,33,24,0.66,0,1,7,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Legionellosis;Malaria;NF-kappa B signaling pathway
+CODEINE,CLONAZEPAM,50,33,33,24,0.66,0,1,7,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Influenza A;Legionellosis;Malaria
 CODEINE,clonazolam,50,0,0,0,0.0,0,0,0,
 CODEINE,CLOTIAZEPAM,50,0,0,0,0.0,0,0,0,
 CODEINE,CLOXAZOLAM,50,10,4,0,0.0714,0,0,0,
@@ -872,7 +872,7 @@ CODEINE,ETIZOLAM,50,0,0,0,0.0,0,0,0,
 CODEINE,flualprazolam,50,0,0,0,0.0,0,0,0,
 CODEINE,flubromazolam,50,0,0,0,0.0,0,0,0,
 CODEINE,FLUDIAZEPAM,50,0,0,0,0.0,0,0,0,
-CODEINE,FLUNITRAZEPAM,50,91,48,27,0.5161,0,2,6,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Cytosolic DNA-sensing pathway;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Legionellosis
+CODEINE,FLUNITRAZEPAM,50,91,48,27,0.5161,0,2,6,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Cytosolic DNA-sensing pathway;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Influenza A
 CODEINE,FLURAZEPAM,50,0,0,0,0.0,0,1,4,
 CODEINE,HALAZEPAM,50,0,0,0,0.0,0,0,0,
 CODEINE,HALOXAZOLAM,50,0,0,0,0.0,0,0,0,
@@ -881,9 +881,9 @@ CODEINE,LOPRAZOLAM,50,0,0,0,0.0,0,0,0,
 CODEINE,LORAZEPAM,50,0,0,0,0.0,0,0,12,
 CODEINE,LORMETAZEPAM,50,0,0,0,0.0,0,0,0,
 CODEINE,MEDAZEPAM,50,16,10,0,0.1786,0,1,0,
-CODEINE,MIDAZOLAM,50,31,14,3,0.209,0,1,18,Alcoholic liver disease;Endocrine resistance;Non-alcoholic fatty liver disease
-CODEINE,NIMETAZEPAM,50,57,31,10,0.4079,0,1,0,Alcoholic liver disease;Amoebiasis;Cytosolic DNA-sensing pathway;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Legionellosis;Non-alcoholic fatty liver disease;Pertussis;Prion disease;Salmonella infection
-CODEINE,NITRAZEPAM,50,69,32,11,0.3678,0,1,4,Alcoholic liver disease;Amoebiasis;Cytosolic DNA-sensing pathway;Endocrine resistance;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Legionellosis;Non-alcoholic fatty liver disease;Pertussis;Prion disease;Salmonella infection
+CODEINE,MIDAZOLAM,50,31,14,2,0.209,0,1,18,Alcoholic liver disease;Endocrine resistance
+CODEINE,NIMETAZEPAM,50,57,31,10,0.4079,0,1,0,Alcoholic liver disease;Amoebiasis;Cytosolic DNA-sensing pathway;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Influenza A;Legionellosis;Pertussis;Prion disease;Salmonella infection
+CODEINE,NITRAZEPAM,50,69,32,11,0.3678,0,1,4,Alcoholic liver disease;Amoebiasis;Cytosolic DNA-sensing pathway;Endocrine resistance;Epithelial cell signaling in Helicobacter pylori infection;Herpes simplex virus 1 infection;Influenza A;Legionellosis;Pertussis;Prion disease;Salmonella infection
 CODEINE,NORDAZEPAM,50,10,10,0,0.2,0,1,1,
 CODEINE,OXAZEPAM,50,13,9,0,0.1667,0,0,4,
 CODEINE,OXAZOLAM,50,0,0,0,0.0,0,0,0,
@@ -902,7 +902,7 @@ CODEINE,CYCLOBARBITAL,50,0,0,0,0.0,0,0,0,
 CODEINE,METHYLPHENOBARBITAL,50,6,5,0,0.098,0,0,1,
 CODEINE,PHENOBARBITAL,50,349,50,29,0.1433,0,4,18,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Cytosolic DNA-sensing pathway;Endocrine resistance;Epithelial cell signaling in Helicobacter pylori infection;Fluid shear stress and atherosclerosis
 CODEINE,SECBUTABARBITAL,50,0,0,0,0.0,0,0,0,
-CODEINE,SECOBARBITAL,50,153,39,18,0.2378,0,1,1,Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Endocrine resistance;Epithelial cell signaling in Helicobacter pylori infection;Fluid shear stress and atherosclerosis;NOD-like receptor signaling pathway;Non-alcoholic fatty liver disease;Pertussis;Phospholipase D signaling pathway
+CODEINE,SECOBARBITAL,50,153,39,18,0.2378,0,1,1,Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Endocrine resistance;Epithelial cell signaling in Helicobacter pylori infection;Fluid shear stress and atherosclerosis;Influenza A;NOD-like receptor signaling pathway;Pertussis;Phospholipase D signaling pathway
 CODEINE,VINYLBITAL,50,0,0,0,0.0,0,0,0,
 CODEINE,ZOLPIDEM,50,24,13,2,0.2131,0,1,6,Cytokine-cytokine receptor interaction;Viral protein interaction with cytokine and cytokine receptor
 CODEINE,CARISOPRODOL,50,15,5,0,0.0833,0,0,2,
@@ -2018,7 +2018,7 @@ FENTANYL,BROTIZOLAM,178,10,10,0,0.0562,0,1,0,
 FENTANYL,CAMAZEPAM,178,0,0,0,0.0,0,0,0,
 FENTANYL,CHLORDIAZEPOXIDE,178,4,3,2,0.0168,0,0,12,ABC transporters;Endocrine resistance
 FENTANYL,CLOBAZAM,178,15,13,7,0.0722,1,0,2,African trypanosomiasis;Coronavirus disease;Fluid shear stress and atherosclerosis;Malaria;Phospholipase D signaling pathway;Platelet activation;Regulation of actin cytoskeleton
-FENTANYL,CLONAZEPAM,178,33,32,23,0.1788,0,0,9,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Legionellosis;Malaria;NF-kappa B signaling pathway
+FENTANYL,CLONAZEPAM,178,33,32,23,0.1788,0,0,9,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Influenza A;Legionellosis;Malaria
 FENTANYL,clonazolam,178,0,0,0,0.0,0,0,0,
 FENTANYL,CLOTIAZEPAM,178,0,0,0,0.0,0,0,0,
 FENTANYL,CLOXAZOLAM,178,10,6,1,0.033,0,0,0,Chemical carcinogenesis - reactive oxygen species
@@ -2040,7 +2040,7 @@ FENTANYL,LOPRAZOLAM,178,0,0,0,0.0,0,0,0,
 FENTANYL,LORAZEPAM,178,0,0,0,0.0,0,0,19,
 FENTANYL,LORMETAZEPAM,178,0,0,0,0.0,0,0,0,
 FENTANYL,MEDAZEPAM,178,16,12,1,0.0659,0,1,0,Chemical carcinogenesis - reactive oxygen species
-FENTANYL,MIDAZOLAM,178,31,24,10,0.1297,1,2,37,ABC transporters;Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Morphine addiction;Non-alcoholic fatty liver disease;Retrograde endocannabinoid signaling
+FENTANYL,MIDAZOLAM,178,31,24,9,0.1297,1,2,37,ABC transporters;Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Morphine addiction;Retrograde endocannabinoid signaling
 FENTANYL,NIMETAZEPAM,178,57,51,30,0.2772,0,1,0,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Apoptosis;Choline metabolism in cancer;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Epithelial cell signaling in Helicobacter pylori infection;Epstein-Barr virus infection;Hepatitis C;Herpes simplex virus 1 infection
 FENTANYL,NITRAZEPAM,178,69,58,36,0.3069,0,1,8,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Apoptosis;Breast cancer;Chemical carcinogenesis - reactive oxygen species;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Endocrine resistance;Epithelial cell signaling in Helicobacter pylori infection;Epstein-Barr virus infection
 FENTANYL,NORDAZEPAM,178,10,10,0,0.0562,0,1,1,
@@ -2140,7 +2140,7 @@ HEROIN,BROTIZOLAM,122,10,2,0,0.0154,0,0,0,
 HEROIN,CAMAZEPAM,122,0,0,0,0.0,0,0,0,
 HEROIN,CHLORDIAZEPOXIDE,122,4,0,0,0.0,0,0,12,
 HEROIN,CLOBAZAM,122,15,10,4,0.0787,1,0,1,African trypanosomiasis;Coronavirus disease;Fluid shear stress and atherosclerosis;Malaria
-HEROIN,CLONAZEPAM,122,33,27,18,0.2109,0,0,11,Alcoholic liver disease;Amoebiasis;Chagas disease;Coronavirus disease;Cytokine-cytokine receptor interaction;Legionellosis;Malaria;NF-kappa B signaling pathway;NOD-like receptor signaling pathway;Non-alcoholic fatty liver disease;Pertussis;RIG-I-like receptor signaling pathway
+HEROIN,CLONAZEPAM,122,33,27,18,0.2109,0,0,11,Alcoholic liver disease;Amoebiasis;Chagas disease;Coronavirus disease;Cytokine-cytokine receptor interaction;Influenza A;Legionellosis;Malaria;NF-kappa B signaling pathway;NOD-like receptor signaling pathway;Pertussis;RIG-I-like receptor signaling pathway
 HEROIN,clonazolam,122,0,0,0,0.0,0,0,0,
 HEROIN,CLOTIAZEPAM,122,0,0,0,0.0,0,0,1,
 HEROIN,CLOXAZOLAM,122,10,2,0,0.0154,0,0,0,
@@ -2162,7 +2162,7 @@ HEROIN,LOPRAZOLAM,122,0,0,0,0.0,0,0,0,
 HEROIN,LORAZEPAM,122,0,0,0,0.0,0,0,16,
 HEROIN,LORMETAZEPAM,122,0,0,0,0.0,0,0,0,
 HEROIN,MEDAZEPAM,122,16,3,0,0.0222,0,0,0,
-HEROIN,MIDAZOLAM,122,31,8,2,0.0552,1,0,19,Alcoholic liver disease;Non-alcoholic fatty liver disease
+HEROIN,MIDAZOLAM,122,31,8,1,0.0552,1,0,19,Alcoholic liver disease
 HEROIN,NIMETAZEPAM,122,57,41,28,0.2971,0,0,0,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Efferocytosis;Epstein-Barr virus infection;Hepatitis C;Herpes simplex virus 1 infection;Human immunodeficiency virus 1 infection;Human papillomavirus infection
 HEROIN,NITRAZEPAM,122,69,43,29,0.2905,0,0,8,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Efferocytosis;Epstein-Barr virus infection;Hepatitis C;Herpes simplex virus 1 infection;Hormone signaling;Human immunodeficiency virus 1 infection
 HEROIN,NORDAZEPAM,122,10,2,0,0.0154,0,0,1,
@@ -2750,7 +2750,7 @@ METHADONE,BROTIZOLAM,184,10,10,0,0.0543,0,1,0,
 METHADONE,CAMAZEPAM,184,0,0,0,0.0,0,0,0,
 METHADONE,CHLORDIAZEPOXIDE,184,4,3,2,0.0162,0,0,10,ABC transporters;Endocrine resistance
 METHADONE,CLOBAZAM,184,15,11,5,0.0585,1,0,3,Coronavirus disease;Malaria;Phospholipase D signaling pathway;Platelet activation;Regulation of actin cytoskeleton
-METHADONE,CLONAZEPAM,184,33,33,24,0.1793,0,0,17,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Legionellosis;Malaria;NF-kappa B signaling pathway
+METHADONE,CLONAZEPAM,184,33,33,24,0.1793,0,0,17,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Influenza A;Legionellosis;Malaria
 METHADONE,clonazolam,184,0,0,0,0.0,0,0,0,
 METHADONE,CLOTIAZEPAM,184,0,0,0,0.0,0,0,0,
 METHADONE,CLOXAZOLAM,184,10,7,2,0.0374,0,0,0,Chemical carcinogenesis - reactive oxygen species;Ovarian steroidogenesis
@@ -2772,7 +2772,7 @@ METHADONE,LOPRAZOLAM,184,0,0,0,0.0,0,0,0,
 METHADONE,LORAZEPAM,184,0,0,0,0.0,0,0,23,
 METHADONE,LORMETAZEPAM,184,0,0,0,0.0,0,0,2,
 METHADONE,MEDAZEPAM,184,16,13,2,0.0695,0,1,2,Chemical carcinogenesis - reactive oxygen species;Ovarian steroidogenesis
-METHADONE,MIDAZOLAM,184,31,23,10,0.1198,1,2,31,ABC transporters;Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Non-alcoholic fatty liver disease;Ovarian steroidogenesis;Retrograde endocannabinoid signaling
+METHADONE,MIDAZOLAM,184,31,23,9,0.1198,1,2,31,ABC transporters;Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Ovarian steroidogenesis;Retrograde endocannabinoid signaling
 METHADONE,NIMETAZEPAM,184,57,57,36,0.3098,0,1,0,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Choline metabolism in cancer;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Epithelial cell signaling in Helicobacter pylori infection;Epstein-Barr virus infection
 METHADONE,NITRAZEPAM,184,69,65,43,0.3457,0,1,12,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Breast cancer;Chemical carcinogenesis - reactive oxygen species;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Endocrine resistance
 METHADONE,NORDAZEPAM,184,10,10,0,0.0543,0,1,1,
@@ -2933,7 +2933,7 @@ MORPHINE,BROTIZOLAM,221,10,9,0,0.0405,0,0,0,
 MORPHINE,CAMAZEPAM,221,0,0,0,0.0,0,0,0,
 MORPHINE,CHLORDIAZEPOXIDE,221,4,4,3,0.0181,0,0,23,ABC transporters;Cholesterol metabolism;Endocrine resistance
 MORPHINE,CLOBAZAM,221,15,14,8,0.0631,1,0,3,African trypanosomiasis;Complement and coagulation cascades;Coronavirus disease;Fluid shear stress and atherosclerosis;Malaria;Phospholipase D signaling pathway;Platelet activation;Regulation of actin cytoskeleton
-MORPHINE,CLONAZEPAM,221,33,33,24,0.1493,0,1,21,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Legionellosis;Malaria;NF-kappa B signaling pathway
+MORPHINE,CLONAZEPAM,221,33,33,24,0.1493,0,1,21,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Influenza A;Legionellosis;Malaria
 MORPHINE,clonazolam,221,0,0,0,0.0,0,0,0,
 MORPHINE,CLOTIAZEPAM,221,0,0,0,0.0,0,0,1,
 MORPHINE,CLOXAZOLAM,221,10,6,1,0.0267,0,0,0,Chemical carcinogenesis - reactive oxygen species
@@ -2955,7 +2955,7 @@ MORPHINE,LOPRAZOLAM,221,0,0,0,0.0,0,0,0,
 MORPHINE,LORAZEPAM,221,0,0,0,0.0,0,0,31,
 MORPHINE,LORMETAZEPAM,221,0,0,0,0.0,0,0,3,
 MORPHINE,MEDAZEPAM,221,16,11,1,0.0487,0,0,1,Chemical carcinogenesis - reactive oxygen species
-MORPHINE,MIDAZOLAM,221,31,24,11,0.1053,1,1,48,ABC transporters;Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Cholesterol metabolism;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Morphine addiction;Non-alcoholic fatty liver disease;Retrograde endocannabinoid signaling
+MORPHINE,MIDAZOLAM,221,31,24,10,0.1053,1,1,48,ABC transporters;Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Cholesterol metabolism;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Morphine addiction;Retrograde endocannabinoid signaling
 MORPHINE,NIMETAZEPAM,221,57,56,36,0.2523,0,1,0,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Choline metabolism in cancer;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Epithelial cell signaling in Helicobacter pylori infection;Epstein-Barr virus infection
 MORPHINE,NITRAZEPAM,221,69,63,42,0.2775,0,1,17,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Breast cancer;Chemical carcinogenesis - reactive oxygen species;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Endocrine resistance
 MORPHINE,NORDAZEPAM,221,10,9,0,0.0405,0,0,1,
@@ -3543,7 +3543,7 @@ OXYCODONE,BROTIZOLAM,144,10,10,0,0.0694,0,1,0,
 OXYCODONE,CAMAZEPAM,144,0,0,0,0.0,0,0,0,
 OXYCODONE,CHLORDIAZEPOXIDE,144,4,2,1,0.0137,0,0,10,Endocrine resistance
 OXYCODONE,CLOBAZAM,144,15,10,5,0.0671,0,0,2,African trypanosomiasis;Coronavirus disease;Fluid shear stress and atherosclerosis;Malaria;Phospholipase D signaling pathway
-OXYCODONE,CLONAZEPAM,144,33,33,24,0.2292,0,1,5,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Legionellosis;Malaria;NF-kappa B signaling pathway
+OXYCODONE,CLONAZEPAM,144,33,33,24,0.2292,0,1,5,Alcoholic liver disease;Amoebiasis;Bladder cancer;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Influenza A;Legionellosis;Malaria
 OXYCODONE,clonazolam,144,0,0,0,0.0,0,0,0,
 OXYCODONE,CLOTIAZEPAM,144,0,0,0,0.0,0,0,0,
 OXYCODONE,CLOXAZOLAM,144,10,5,0,0.0336,0,0,0,
@@ -3565,7 +3565,7 @@ OXYCODONE,LOPRAZOLAM,144,0,0,0,0.0,0,0,0,
 OXYCODONE,LORAZEPAM,144,0,0,0,0.0,0,0,13,
 OXYCODONE,LORMETAZEPAM,144,0,0,0,0.0,0,0,1,
 OXYCODONE,MEDAZEPAM,144,16,11,0,0.0738,0,1,1,
-OXYCODONE,MIDAZOLAM,144,31,16,4,0.1006,0,1,18,Alcoholic liver disease;Endocrine resistance;MicroRNAs in cancer;Non-alcoholic fatty liver disease
+OXYCODONE,MIDAZOLAM,144,31,16,3,0.1006,0,1,18,Alcoholic liver disease;Endocrine resistance;MicroRNAs in cancer
 OXYCODONE,NIMETAZEPAM,144,57,51,30,0.34,0,1,0,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Cytosolic DNA-sensing pathway;Efferocytosis;Epithelial cell signaling in Helicobacter pylori infection;Epstein-Barr virus infection;Hepatitis C;Herpes simplex virus 1 infection;Human immunodeficiency virus 1 infection
 OXYCODONE,NITRAZEPAM,144,69,54,32,0.3396,0,1,7,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Cytosolic DNA-sensing pathway;Efferocytosis;Endocrine resistance;Epithelial cell signaling in Helicobacter pylori infection;Epstein-Barr virus infection;Estrogen signaling pathway;Hepatitis C
 OXYCODONE,NORDAZEPAM,144,10,10,0,0.0694,0,1,1,
@@ -4275,7 +4275,7 @@ SUFENTANIL,BROTIZOLAM,141,10,2,0,0.0134,0,0,0,
 SUFENTANIL,CAMAZEPAM,141,0,0,0,0.0,0,0,0,
 SUFENTANIL,CHLORDIAZEPOXIDE,141,4,1,1,0.0069,0,0,7,Endocrine resistance
 SUFENTANIL,CLOBAZAM,141,15,10,4,0.0685,1,0,1,African trypanosomiasis;Coronavirus disease;Fluid shear stress and atherosclerosis;Malaria
-SUFENTANIL,CLONAZEPAM,141,33,31,22,0.2168,0,0,5,Alcoholic liver disease;Amoebiasis;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Legionellosis;Malaria;NF-kappa B signaling pathway;NOD-like receptor signaling pathway
+SUFENTANIL,CLONAZEPAM,141,33,31,22,0.2168,0,0,5,Alcoholic liver disease;Amoebiasis;Cellular senescence;Chagas disease;Chemokine signaling pathway;Coronavirus disease;Cytokine-cytokine receptor interaction;Epithelial cell signaling in Helicobacter pylori infection;Influenza A;Legionellosis;Malaria;NF-kappa B signaling pathway
 SUFENTANIL,clonazolam,141,0,0,0,0.0,0,0,0,
 SUFENTANIL,CLOTIAZEPAM,141,0,0,0,0.0,0,0,0,
 SUFENTANIL,CLOXAZOLAM,141,10,3,1,0.0203,0,0,0,Chemical carcinogenesis - reactive oxygen species
@@ -4297,7 +4297,7 @@ SUFENTANIL,LOPRAZOLAM,141,0,0,0,0.0,0,0,0,
 SUFENTANIL,LORAZEPAM,141,0,0,0,0.0,0,0,8,
 SUFENTANIL,LORMETAZEPAM,141,0,0,0,0.0,0,0,0,
 SUFENTANIL,MEDAZEPAM,141,16,4,1,0.0261,0,0,0,Chemical carcinogenesis - reactive oxygen species
-SUFENTANIL,MIDAZOLAM,141,31,14,8,0.0886,1,0,17,Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Non-alcoholic fatty liver disease;Taste transduction
+SUFENTANIL,MIDAZOLAM,141,31,14,7,0.0886,1,0,17,Alcoholic liver disease;Cadherin signaling;Chemical carcinogenesis - reactive oxygen species;Endocrine resistance;Gastric cancer;MicroRNAs in cancer;Taste transduction
 SUFENTANIL,NIMETAZEPAM,141,57,48,35,0.32,0,1,0,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Epithelial cell signaling in Helicobacter pylori infection;Epstein-Barr virus infection;Hepatitis C
 SUFENTANIL,NITRAZEPAM,141,69,55,41,0.3548,0,1,2,Alcoholic liver disease;Alzheimer disease;Amoebiasis;Amyotrophic lateral sclerosis;Apoptosis;Apoptosis - multiple species;Breast cancer;Chemical carcinogenesis - reactive oxygen species;Colorectal cancer;Cytosolic DNA-sensing pathway;Efferocytosis;Endocrine resistance
 SUFENTANIL,NORDAZEPAM,141,10,2,0,0.0134,0,0,1,

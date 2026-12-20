@@ -533,7 +533,7 @@ covers exactly these genes — CYP2D6, OPRM1 and COMT — for opioid therapy.
 
 ## 10. Attempts and mistakes, for section 9
 
-The full record is 50 numbered entries in `experiment/attempt_log.md`. These are the
+The full record is 51 numbered entries in `experiment/attempt_log.md`. These are the
 ones the report uses. **Do not read the log file for this; the table is enough.**
 Pick four or five rows, not all of them, and favour the ones where the project
 caught itself.
@@ -553,6 +553,7 @@ caught itself.
 | The declared rule excludes the purest case of our own thesis | Morphine × diazepam shares 68 outcome nodes against the selected pair's 37, and fails C4 alone | Rule and selected pair left unchanged; recorded as conclusion C5b — C1–C4 select the strongest pair *visible at both levels*, which is the thesis appearing inside the selection step |
 | KEGG assigns pathways to drugs directly, and they are a classification | Fentanyl's KEGG pathways are "Opioid analgesics" and "Opioid receptor agonists" — counting those would prove only that opioids are opioids | Routed through genes instead: compound → human CTD gene → KEGG human pathway. The circular route is named in the report as a rejected option |
 | Selecting a gene family by name prefix — the same acronym mistake, a second time | Filtering on `HTR` pulled in HTRA1, a serine protease, as a "serotonin receptor" | Prefixes pinned to the numbered symbols (`HTR1`–`HTR7`, `DRD1`–`DRD5`, nine GABA receptor families). The earlier 17,489-row incident is cited in the code comment |
+| Two output tables changed between runs with no change to the inputs | The pathway hub cut used `Counter.most_common(24)`, whose tie order follows set iteration and therefore the run's string hash seed; the counts were identical and only the example pathway names moved | Ranking pinned to count descending, then pathway ID. The whole pipeline was then run twice and all 18 output CSVs were byte-identical |
 
 The order of the commits is itself part of the record: the selection rule was
 committed before the grid that chose with it.

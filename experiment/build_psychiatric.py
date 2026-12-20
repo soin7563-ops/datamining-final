@@ -150,7 +150,7 @@ ax.set_yticks(list(ys))
 ax.set_yticklabels([r["DiseaseName"] + ("  ◆" if r["also_C10"] else "") for r in top],
                    fontsize=8.5)
 ax.invert_yaxis()
-ax.set_xlabel("이 정신질환 노드를 직접근거로 가진 물질 수")
+ax.set_xlabel("Compounds with direct evidence for this psychiatric node")
 ax.set_xlim(0, max(max(r["n_opioid"], r["n_sedative"]) for r in top) * 1.18)
 ax.grid(True, axis="x", zorder=0); ax.set_axisbelow(True)
 for s in ("top", "right", "bottom"):
@@ -158,15 +158,16 @@ for s in ("top", "right", "bottom"):
 ax.tick_params(axis="y", length=0)
 ax.legend(handles=[
     Line2D([], [], marker="s", linestyle="", markersize=9, markerfacecolor=BLUE,
-           markeredgecolor="none", label="오피오이드 73종 중"),
+           markeredgecolor="none", label="of 73 opioids"),
     Line2D([], [], marker="s", linestyle="", markersize=9, markerfacecolor=ORANGE,
-           markeredgecolor="none", label="진정제 61종 중")],
+           markeredgecolor="none", label="of 61 sedatives")],
     frameon=False, fontsize=9, labelcolor=INK2, loc="lower right")
-ax.text(0, 1.125, "정신질환 결과는 두 약물군에 모두 기록되어 있다",
+ax.text(0, 1.125, "Psychiatric outcomes are recorded for both drug classes",
         transform=ax.transAxes, fontsize=12.5, color=INK, fontweight="semibold")
-ax.text(0, 1.072, f"MeSH 트리 F03 으로 판정한 노드 {len(rows)}개 중 양쪽 군에 모두 기록된 "
-                  f"{len(both)}개의 상위 {len(top)}개.\n◆ 는 C10(신경계질환) 에도 속하는 "
-                  f"노드로, 두 트리를 합산하면 중복으로 세게 된다",
+ax.text(0, 1.072, f"The top {len(top)} of the {len(both)} nodes recorded for both "
+                  f"classes, out of {len(rows)} assigned to MeSH tree F03.\n"
+                  f"◆ marks a node that also belongs to C10 (nervous-system "
+                  f"disease), which is why the two trees are never summed",
         transform=ax.transAxes, fontsize=9, color=INK2, va="top", linespacing=1.5)
 fig.savefig(EXP / "fig_psychiatric.png")
 plt.close(fig)

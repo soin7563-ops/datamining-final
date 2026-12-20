@@ -128,12 +128,17 @@ pcount = collections.Counter()
 for c, ps in pset.items():
     for p in ps:
         pcount[p] += 1
-hub_p = {p for p, _ in pcount.most_common(N_HUB_PATH)}
+# 동점 처리를 못박는다. most_common() 의 동점 순서는 pcount 에 키가 들어간 순서를
+# 따르고, 그 순서는 set 을 돌며 세기 때문에 파이썬의 문자열 해시 무작위화에 따라
+# 실행마다 달라진다. 24위 경계에서 동점이 생기면 허브 목록이 실행마다 바뀌고,
+# 산출 CSV 도 따라 바뀐다 (재현성 결함). 횟수 내림차순 · 경로 ID 오름차순으로 고정한다.
+rank_p = sorted(pcount.items(), key=lambda kv: (-kv[1], kv[0]))
+hub_p = {p for p, _ in rank_p[:N_HUB_PATH]}
 with io.open(EXP / "table_pathway_nodes.csv", "w", encoding="utf-8-sig", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["pathway_id", "pathway_name", "n_compounds",
                                       "n_opioid", "n_sedative", "is_hub"])
     w.writeheader()
-    for p, n in pcount.most_common():
+    for p, n in rank_p:
         w.writerow({"pathway_id": p, "pathway_name": pname.get(p, "?"),
                     "n_compounds": n,
                     "n_opioid": sum(1 for c in OP if p in pset.get(c, ())),
@@ -181,7 +186,7 @@ print(f"  → 경로 층위가 유전자 층위보다 더 보는 양")
 print(f"hsa04080 Neuroactive ligand-receptor interaction 을 공유하는 쌍: {n_04080}쌍")
 
 print(f"\n=== 축 물질이 가장 많이 닿는 경로 상위 12 ===")
-for p, n in pcount.most_common(12):
+for p, n in rank_p[:12]:
     o = sum(1 for c in OP if p in pset.get(c, ()))
     d = sum(1 for c in SE if p in pset.get(c, ()))
     print(f"  {p}  {pname.get(p,'?')[:46]:<46} 물질 {n:>2} (오피오이드 {o}, 진정제 {d})")
@@ -192,10 +197,12 @@ top = sorted([r for r in rec if r["n_opioid"] or r["n_sedative"]],
 top = sorted(top, key=lambda r: (r["n_sedative"] - r["n_opioid"]))
 fig, ax = plt.subplots(figsize=(9.6, 6.4))
 y = range(len(top))
+#   보고서 본문은 영문 전용이다. 그림 안의 글자도 영문이어야 한 그림 안에서
+#   언어가 갈리지 않는다. 주석과 print 는 한국어로 둔다 — 그건 보고서가 아니다.
 ax.barh(list(y), [-r["n_opioid"] for r in top], color=BLUE, height=0.62,
-        label="오피오이드")
+        label="Opioids")
 ax.barh(list(y), [r["n_sedative"] for r in top], color=ORANGE, height=0.62,
-        label="진정제")
+        label="Sedatives")
 for i, r in enumerate(top):
     if r["n_opioid"]:
         ax.text(-r["n_opioid"] - 0.18, i, str(r["n_opioid"]), ha="right",
@@ -215,15 +222,16 @@ ax.legend(frameon=False, fontsize=9, labelcolor=INK2, loc="lower right",
           ncol=2, bbox_to_anchor=(1.0, -0.085))
 # 가운데 선이 경계다. 어느 막대도 선을 넘지 않는다는 것이 이 그림의 전부이므로
 # 양쪽에 직접 이름을 붙여 범례를 보지 않고도 읽히게 한다.
-ax.text(-mx * 0.52, len(top) - 0.25, "오피오이드에만 기록됨", ha="center",
+ax.text(-mx * 0.52, len(top) - 0.25, "Recorded for opioids only", ha="center",
         fontsize=9.2, color=BLUE, fontweight="semibold")
-ax.text(mx * 0.52, len(top) - 0.25, "진정제에만 기록됨", ha="center",
+ax.text(mx * 0.52, len(top) - 0.25, "Recorded for sedatives only", ha="center",
         fontsize=9.2, color=ORANGE, fontweight="semibold")
-ax.text(0, 1.165, "수용체는 자료에 있다 — 한 번도 겹치지 않을 뿐이다",
+ax.text(0, 1.165, "The receptors are in the data — they are never shared",
         transform=ax.transAxes, fontsize=12.5, color=INK, fontweight="semibold")
 ax.text(0, 1.108,
-        "축 물질 134종에 기록된 수용체·수송체 유전자. 막대 길이는 그 유전자를 가진 물질 수다.\n"
-        "오피오이드 수용체는 오피오이드에만, GABA 수용체는 진정제에만 나타난다. 교집합은 비어 있다.",
+        "Receptor and transporter genes recorded for the 134 axis compounds. Bar length is the number of\n"
+        "compounds carrying that gene. Opioid receptors appear only for opioids, GABA receptors only for\n"
+        "sedatives, and the overlap is empty.",
         transform=ax.transAxes, fontsize=9, color=INK2, va="top", linespacing=1.5)
 fig.savefig(EXP / "fig_receptor_split.png", dpi=200, bbox_inches="tight",
             facecolor="white")
@@ -231,12 +239,13 @@ plt.close(fig)
 
 # ---- 그림 2. 세 층위 ---------------------------------------------------------------
 fig, ax = plt.subplots(figsize=(9.6, 5.4))
-labs = ["유전자\n(같은 유전자)", "경로\n(같은 KEGG 경로)", "결과\n(같은 질환·사건)"]
+labs = ["Gene\n(same gene)", "Pathway\n(same KEGG pathway)",
+        "Outcome\n(same disease or event)"]
 vals = [n_gene / N * 100, n_path / N * 100, n_dis / N * 100]
 cols = [BLUE, AQUA, ORANGE]
 bars = ax.bar(labs, vals, color=cols, width=0.52)
 for b, v, n in zip(bars, vals, [n_gene, n_path, n_dis]):
-    ax.text(b.get_x() + b.get_width() / 2, v + 1.1, f"{v:.1f}%\n{n:,}쌍",
+    ax.text(b.get_x() + b.get_width() / 2, v + 1.1, f"{v:.1f}%\n{n:,} pairs",
             ha="center", fontsize=10, color=INK, linespacing=1.35,
             fontweight="semibold")
 
@@ -251,21 +260,23 @@ for b, v in list(zip(bars, nh_vals))[1:]:    # 유전자 막대는 값이 같아
     ax.text(b.get_x() + b.get_width() / 2, v - 0.62, f"{v:.1f}%", ha="center",
             va="top", fontsize=8.4, color="white", fontweight="semibold",
             zorder=4)
-ax.plot([], [], color=INK2, lw=1.8, label="허브 상위 24개를 뺀 값")
+ax.plot([], [], color=INK2, lw=1.8,
+        label="After removing the 24 most frequent nodes")
 ax.legend(frameon=False, fontsize=8.8, labelcolor=INK2, loc="upper left")
 ax.set_ylim(0, max(vals) * 1.34)
 print(f"  허브 제외 기울기: 유전자 {nh_vals[0]:.1f}% → 경로 {nh_vals[1]:.1f}% "
       f"→ 결과 {nh_vals[2]:.1f}%  (유전자 층위에는 허브를 정의하지 않았다)")
-ax.set_ylabel("공통 노드가 1개 이상인 쌍의 비율", fontsize=9.5)
+ax.set_ylabel("Share of pairs with at least one shared node", fontsize=9.5)
 ax.grid(axis="y", alpha=0.65); ax.set_axisbelow(True)
 for s in ("top", "right"):
     ax.spines[s].set_visible(False)
 ax.tick_params(axis="x", length=0, labelsize=9.5, colors=INK)
-ax.text(0, 1.17, "수렴은 어디서부터 보이는가", transform=ax.transAxes,
+ax.text(0, 1.17, "Where convergence becomes visible", transform=ax.transAxes,
         fontsize=12.5, color=INK, fontweight="semibold")
 ax.text(0, 1.108,
-        f"오피오이드 73종 × 진정제 61종 = {N:,}쌍을 같은 규칙으로 세 번 셌다. 경로 층위는 유전자 층위에서 유도한 것이므로\n"
-        f"독립된 관측이 아니라 같은 근거를 더 거친 지도에 다시 올린 것이다. 공통 유전자가 없는데 공통 경로가 있는 쌍이 {n_path_no_gene:,}쌍이다.",
+        f"73 opioids × 61 sedatives = {N:,} pairs, counted three times under the same rule. The pathway level is derived\n"
+        f"from the gene level, so it is the same records on a coarser map rather than an independent observation.\n"
+        f"{n_path_no_gene:,} pairs share a pathway while sharing no gene.",
         transform=ax.transAxes, fontsize=9, color=INK2, va="top", linespacing=1.5)
 fig.savefig(EXP / "fig_three_levels.png", dpi=200, bbox_inches="tight",
             facecolor="white")
