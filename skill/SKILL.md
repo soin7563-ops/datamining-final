@@ -18,7 +18,7 @@ shape of the output, and where to write it. Nothing is waiting for you in a prom
 
 | | |
 |---|---|
-| **Model** | `solar-pro-4` |
+| **Model** | `solar-pro-4` — some gateways still list it under its earlier name, `solar-pro4`. That is the same model. |
 | **Reasoning** | `reasoning_effort: high` |
 | **Context** | Use the maximum available (512K). |
 
