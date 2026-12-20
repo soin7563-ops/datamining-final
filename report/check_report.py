@@ -134,6 +134,79 @@ else:
                 and "-" in lines[i + 1])
     print(f"  OK    표 {n_tbl}개 — 머리글과 구분선 칸 수가 모두 일치")
 
+# ---- 1c. 표 번호와 참조 ---------------------------------------------------------
+# 1b 가 통과해도 표가 어긋날 수 있다. 실제로 두 번 연속 이렇게 나왔다.
+#   · 표 8개에 캡션 6개. 캡션 없는 표 뒤로 번호가 밀린다.
+#   · 그래서 본문의 "(Table 5)" 가 세 쪽 뒤 엉뚱한 표를 가리켰다.
+#   · 머리글에 빈 칸을 두면 변환 뒤 제목 없는 열이 생긴다.
+# 캡션이 가리키는 대상이 맞는지는 기계가 볼 수 없다. 번호가 존재하는지,
+# 캡션 없는 표가 있는지, 빈 머리글이 있는지까지가 여기서 볼 수 있는 것이다.
+print("\n=== 1c. 표 번호와 참조 ===")
+
+tbl_head = [i for i in range(len(lines) - 1)
+            if lines[i].strip().startswith("|")
+            and re.match(r"^\|[\s:|-]*\|?$", lines[i + 1].strip())
+            and "-" in lines[i + 1]]
+
+# 빈 줄만 사이에 둔 연속한 표는 한 덩어리로 본다. 캡션 하나가 둘을 묶어도 된다.
+blocks = []
+for i in tbl_head:
+    if blocks and all(not lines[j].strip() or lines[j].strip().startswith("|")
+                      for j in range(blocks[-1][-1], i)):
+        blocks[-1].append(i)
+    else:
+        blocks.append([i])
+
+CAP = re.compile(r"^\*\*Table\s+(\d+)\.")
+caps = [(i + 1, int(m.group(1)))
+        for i, ln in enumerate(lines) for m in [CAP.match(ln.strip())] if m]
+
+uncaptioned = []
+for blk in blocks:
+    top = blk[0]
+    if not any(CAP.match(lines[j].strip())
+               for j in range(max(0, top - 3), top)):
+        uncaptioned.append(top + 1)
+if uncaptioned:
+    print("  FAIL  캡션 없는 표: " + ", ".join(f"{n}행" for n in uncaptioned))
+    fault(f"표 {len(uncaptioned)}개에 '**Table N.' 캡션이 없다 — 번호가 밀려서 "
+          "본문의 'Table N' 이 다른 표를 가리키게 된다")
+else:
+    print(f"  OK    표 덩어리 {len(blocks)}개 — 전부 캡션이 붙어 있다")
+
+cap_nums = [n for _, n in caps]
+if cap_nums != list(range(1, len(cap_nums) + 1)):
+    print(f"  FAIL  캡션 번호 {cap_nums}")
+    fault(f"표 캡션 번호가 1부터 차례가 아니다: {cap_nums}")
+else:
+    print(f"  OK    캡션 번호 1–{len(cap_nums)} 차례대로")
+
+# 본문이 부르는 번호가 실재하는가
+fig_n = {int(m.group(1)) for m in re.finditer(r"!\[Figure\s+(\d+)\.", text)}
+miss = []
+for kind, have in (("Table", set(cap_nums)), ("Figure", fig_n)):
+    for m in re.finditer(rf"\b{kind}\s+(\d+)\b", text):
+        if int(m.group(1)) not in have:
+            miss.append(f"{kind} {m.group(1)}")
+if miss:
+    print("  FAIL  없는 번호를 부른다: " + ", ".join(sorted(set(miss))))
+    fault("본문이 존재하지 않는 " + ", ".join(sorted(set(miss))) + " 을 가리킨다")
+else:
+    print("  OK    본문이 부르는 표·그림 번호가 전부 실재한다")
+
+# 맨 앞 칸이 빈 것은 행 제목 열이다 ("| | Fentanyl | Midazolam |"). 정상이므로 뺀다.
+# 문제는 그 뒤가 비는 경우다. 두 열을 한 제목으로 묶으려고 빈 칸을 넣은 것인데,
+# 마크다운에는 칸 합치기가 없어서 변환하면 제목 없는 열로 남는다.
+empty_hdr = [i + 1 for i in tbl_head
+             if any(c.strip() == ""
+                    for c in lines[i].strip().strip("|").split("|")[1:])]
+if empty_hdr:
+    print("  FAIL  빈 머리글 칸: " + ", ".join(f"{n}행" for n in empty_hdr))
+    fault(f"표 {len(empty_hdr)}개의 머리글에 이름 없는 열이 있다 — 마크다운에는 "
+          "칸 합치기가 없다. 열마다 이름을 붙이거나 표를 둘로 나눈다")
+else:
+    print("  OK    머리글에 이름 없는 열 없음 (맨 앞 칸은 행 제목으로 허용)")
+
 # ---- 2. 절별 단어 수 ------------------------------------------------------------
 print("\n=== 2. 절별 단어 수 (예산 대비) ===")
 bounds = [h[0] for h in heads] + [len(lines) + 1]
@@ -249,7 +322,11 @@ IMPER = (r"^(Report|Say|Write|Keep|Use|Treat|Delete|Cite|Put|Give|Make|Read|"
          r"Avoid|Prefer|Choose|Do not|Never|Always|Remember)\b")
 META = [r"this section is about", r"belongs? to\s*§", r"this report (will|should|must)",
         r"as (described|stated) (above|below) in\s*§", r"the section that follows",
-        r"\bwe (will|shall) (now|next)\b"]
+        r"\bwe (will|shall) (now|next)\b",
+        # 보고서가 자기 편집 방침을 설명하는 문장. 스킬의 지시가 서술로 바뀐 것이다.
+        # 실제로 남았던 것: "the report states the order, not the commit identifiers."
+        r"\bthe report (states|gives|names|lists|reports|does not)\b",
+        r"\bis (reported|stated|named) (here|in this report)\b"]
 voice = [("명령문", s) for s in sentences if re.match(IMPER, s)]
 voice += [("자기 구조 해설", s) for s in sentences
           if any(re.search(p, s, re.I) for p in META)]

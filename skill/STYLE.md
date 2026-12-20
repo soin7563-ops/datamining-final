@@ -90,6 +90,7 @@ Delete these on sight. They inflate length and say nothing.
 | Em-dash sentence after em-dash sentence | Vary the punctuation. |
 | A bulleted list of one item | Make it a sentence. |
 | Rhetorical questions as section openers | Answer, do not ask. |
+| "multiple PMIDs", "several PMIDs", "many papers", "numerous records" | `FINDINGS.md` gives the count. Print it: "19 PMIDs". A vague quantifier where a number exists is a downgrade of the evidence. |
 
 ---
 
@@ -119,6 +120,24 @@ Delete these on sight. They inflate length and say nothing.
 - A caption is one or two sentences and states what the reader should see,
   not what the axes are.
 - No figure appears without a sentence in the body that uses it.
+
+**Every table carries its own `**Table N.** …` caption line directly above it.**
+A table you mention in the prose but leave uncaptioned does not simply lose a
+label — it shifts every later number, so "(Table 5)" then lands on a different
+table three pages away. Two tables that belong together may share one caption
+only when nothing separates them but a blank line and the caption speaks for
+both.
+
+> 아래 세 줄은 한국어로 적는다. 영어로 적어 두면 모델이 그대로 본문에 옮겨 적는
+> 일이 실제로 있었다. 영어 문장은 직접 짓는다.
+>
+> **번호로 가리킬 때는 그 번호의 표·그림이 정말 그것을 보여주는지 확인한다.**
+> 한 번 어긋난 적이 있다 — 네 가지 조회 결과 라벨을 설명하면서 `(Table 2)` 를
+> 달았는데, 그 라벨을 보여주는 것은 Table 2 가 아니라 Figure 2 였다.
+>
+> **표 머리글의 칸을 비워 두지 않는다.** 두 열을 하나의 제목으로 묶고 싶어
+> 빈 칸을 넣으면, 변환 뒤에는 제목 없는 열이 남는다. 마크다운 표에는 칸 합치기가
+> 없다. 열마다 이름을 붙이거나 표를 둘로 나눈다.
 
 ---
 

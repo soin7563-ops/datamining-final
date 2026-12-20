@@ -489,7 +489,7 @@ not.
 | Title | **one** `# ` line, the first line of the file. A long title stays on that one line; it is never split across two `# ` lines. Two of them are not a title and a subtitle — they are two top-level headings, and the document opens looking broken. |
 | Sections | exactly nine, `## 1. Summary` … `## 9. Limits, errors, and how to reproduce this` — the number, a full stop, then the title. The headings are the ones in the §6 table, copied exactly. |
 | Figures | `![Figure N. Caption text](../experiment/fig_name.png)` — caption inside the link text, copied from `FIGURES.md` |
-| Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above. **The dash row must have exactly as many cells as the header row.** Count them. |
+| Tables | GitHub-flavoured Markdown pipe tables, with a bold caption line `**Table N.** …` directly above — **every table, numbered 1, 2, 3 … with no gaps.** A table left without a caption shifts every number after it, and the text's "Table 5" then points at the wrong table. **The dash row must have exactly as many cells as the header row.** Count them. No header cell is left empty; Markdown has no merged cells. |
 | References | a final `## References` section, numbered, after section 9 |
 | Safety note | the verbatim block from `SOURCES.md` §5, in section 1 or as the last block before References |
 
