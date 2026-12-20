@@ -174,6 +174,30 @@ if uncaptioned:
 else:
     print(f"  OK    표 덩어리 {len(blocks)}개 — 전부 캡션이 붙어 있다")
 
+# 그림 캡션은 이미지 링크 안에만 있다. 표 규칙을 그림에 옮겨 적으면
+# 굵은 캡션 한 줄 + 그림 아래 같은 문장, 이렇게 두 번 찍힌다. 실제로 4장이 그랬다.
+dup_fig = [i + 1 for i, ln in enumerate(lines)
+           if re.match(r"^\*\*Figure\s+\d", ln.strip())]
+if dup_fig:
+    print("  FAIL  굵은 그림 캡션 줄: " + ", ".join(f"{n}행" for n in dup_fig))
+    fault(f"그림 캡션이 {len(dup_fig)}번 본문에 따로 적혔다 — 캡션은 "
+          "`![Figure N. …](…)` 안에만 둔다. 그렇지 않으면 같은 문장이 두 번 찍힌다")
+else:
+    print("  OK    그림 캡션이 본문에 중복으로 적히지 않았다")
+
+# 스킬이 못박은 여덟 개의 표가 전부 있는가. 캡션과 내용이 어긋나지 않게 하려면
+# 캡션 자체를 고정하는 편이 확실하다 (결론 C1–C9 를 고정한 것과 같은 이유).
+want = re.findall(r"`(\*\*Table \d+\.[^`]+\*\*)`", skill)
+if want:
+    missing = [w for w in want if w not in text]
+    if missing:
+        print(f"  FAIL  빠진 표 {len(missing)}개: "
+              + "; ".join(w[:46] + "…" for w in missing))
+        fault(f"스킬이 못박은 표 {len(missing)}개가 없다 — 표로 적을 것을 "
+              "줄글로 바꾸지 않는다. 셋 이상 나란한 값은 표가 읽기 쉽다")
+    else:
+        print(f"  OK    스킬이 못박은 표 {len(want)}개 전부 있음")
+
 cap_nums = [n for _, n in caps]
 if cap_nums != list(range(1, len(cap_nums) + 1)):
     print(f"  FAIL  캡션 번호 {cap_nums}")
