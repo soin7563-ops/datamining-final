@@ -12,7 +12,8 @@ Write the final report for this data-mining course project.
 | **Instructions** | [`skill/SKILL.md`](skill/SKILL.md) — read it in full before drafting a sentence. It names the other four files to read and the order to read them in. |
 | **Model** | `solar-pro-4` |
 | **Reasoning** | `reasoning_effort: high` |
-| **Output** | one file, `report/report.md` |
+| **You write** | one file, `report/report.md` |
+| **Deliverable** | `report/report.pdf`, which the repository builds from it — see below |
 
 Everything the report may say is already decided and written down. You are not
 researching; you are writing up a finished analysis. Do not recompute the
@@ -34,14 +35,17 @@ wrong, the skill is wrong. Change the file in `skill/` that governs it — the t
 at the end of `report/PROMPT.md` says which one — and generate again. This is a
 grading condition for the project, not a preference.
 
-## After writing
+## After writing — both of these, not just the first
 
 ```bash
 python report/check_report.py      # structure, word budgets, banned constructions, conclusions C1-C9
 python report/build_report.py      # report.md -> report.docx -> report.pdf, and the page count
 ```
 
-A report that fails `check_report.py` is not finished.
+A report that fails `check_report.py` is not finished, and a report that was never
+converted is not delivered. You cannot write a PDF — it is binary — but you can
+run the script that makes one, and that is the last step of the task. Where Word
+is unavailable the script stops at the DOCX, which is accepted on its own.
 
 ## What this repository is
 

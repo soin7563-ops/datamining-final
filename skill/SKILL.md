@@ -442,16 +442,29 @@ reproducibility is a graded criterion.
 
 ## 9. What to write out, and in what shape
 
-**Write one file: `report/report.md`.** Do not write the DOCX or the PDF
-yourself. The repository converts it and counts the pages:
+**You write one file and then run two scripts.** The deliverable is
+`report/report.pdf`, but you do not author the PDF — you write the Markdown and
+let the repository convert it. All three steps are yours; the last one is not
+optional.
 
-```bash
-python report/check_report.py      # budgets, banned constructions, pinned conclusions
-python report/build_report.py      # report.md -> report.docx -> report.pdf (+ page count)
-```
+| Step | Command | What it does |
+|---|---|---|
+| 1 | — | Write `report/report.md` |
+| 2 | `python report/check_report.py` | Structure, word budgets, banned constructions, conclusions C1–C9. Fix what it reports, then run it again. |
+| 3 | `python report/build_report.py` | `report.md` → `report.docx` → `report.pdf`, and prints the page count against the 20-page cap |
 
-Markdown is the source of truth because a diff between two runs is readable, which
-is what makes the reproducibility claim checkable at all.
+**Do not hand-write the DOCX or the PDF.** They are binary formats, a language
+model cannot emit them, and it does not need to: step 3 produces both. Where Word
+is unavailable the script stops at the DOCX, which the project accepts on its own.
+
+**Do not edit `report/report.md` after step 2 to make the writing read better.**
+Step 3 changes no words, so running it leaves the report yours; rewriting the prose
+by hand does not. If the prose is wrong, change the file in `skill/` that governs
+it and generate again.
+
+Markdown is the intermediate because a diff between two runs is readable, which is
+what makes the reproducibility claim checkable at all. A diff between two PDFs is
+not.
 
 **The checker parses your file, so its shape is not optional.**
 
@@ -466,10 +479,10 @@ is what makes the reproducibility claim checkable at all.
 
 Nothing else. No YAML front matter, no HTML, no table of contents.
 
-Run `python report/check_report.py` and fix what it reports **before** returning.
-It prints each section's word count against its budget, every banned construction
-it found with a line number, and whether each of the nine conclusions C1–C9 is
-still traceable in the text. A report that fails the checker is not finished.
+The checker prints each section's word count against its budget, every banned
+construction with a line number, and whether each of the nine conclusions C1–C9
+is still traceable in the text. **A report that fails it is not finished**, and a
+report that was never converted is not delivered.
 
 ---
 
