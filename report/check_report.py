@@ -101,10 +101,12 @@ ref_at = next((i + 1 for i, ln in enumerate(lines) if ln.startswith("## Referenc
 if ref_at:
     bounds[-1] = ref_at
 total = 0
+sec = {}                      # 절 번호 -> 본문. 아래 3c 등에서 다시 쓴다
 for k, (ln_no, n, title) in enumerate(heads):
     body = "\n".join(lines[ln_no:bounds[k + 1] - 1])
     body = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", body)      # 그림 캡션은 세지 않는다
     body = re.sub(r"^\|.*\|$", "", body, flags=re.M)      # 표 안의 값도 세지 않는다
+    sec[int(n)] = body                                    # 아래 3c 등에서 다시 쓴다
     w = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’%.\-]*", body))
     total += w
     exp = budget.get(int(n))
@@ -148,6 +150,44 @@ if hits:
     fault(f"금지 표현 {len(hits)}건 — STYLE.md 를 고쳐 다시 생성한다")
 else:
     print("  OK    없음")
+
+# ---- 3b. 기계적 세부와 과제 언급 ----------------------------------------------------
+# 읽는 사람이 커밋 해시를 색상 코드로 오해한 적이 있다. 보고서는 행위를 적는 자리다.
+# 그리고 보고서는 스스로 서야 하므로 과제·교안·채점자를 가리키지 않는다 (SKILL §7-8,9).
+print("\n=== 3b. 기계적 세부 · 과제 언급 ===")
+mech = []
+for i, ln in enumerate(lines, 1):
+    if ln.lstrip().startswith(("|", ">")) or "](" in ln:
+        continue                       # 표·인용·링크는 따로 본다
+    for m in re.finditer(r"`([0-9a-f]{7,40})`", ln):
+        mech.append((i, f"커밋 해시로 보이는 것 `{m.group(1)}`"))
+    for m in re.finditer(r"`([A-Za-z_][A-Za-z0-9_]*\.(?:py|csv|md))`", ln):
+        mech.append((i, f"본문 속 파일 이름 `{m.group(1)}`"))
+BRIEF = ["course material", "the course", "the assignment", "the brief",
+         "the rubric", "the grader", "marking criteri", "the syllabus"]
+for i, ln in enumerate(lines, 1):
+    for w in BRIEF:
+        if w in ln.lower():
+            mech.append((i, f'과제를 가리키는 말 "{w}"'))
+if mech:
+    for i, why in mech[:12]:
+        print(f"  FAIL  {i}행: {why}")
+    if len(mech) > 12:
+        print(f"  … 외 {len(mech) - 12}건")
+    fault(f"기계적 세부·과제 언급 {len(mech)}건 — SKILL.md §7 규칙 8·9")
+else:
+    print("  OK    없음")
+
+# ---- 3c. 요약은 숫자로 시작하지 않는다 ------------------------------------------------
+# §1 이 수치표처럼 읽히면 건너뛴다. 숫자는 근거가 있는 본문에서 밝힌다 (SKILL §1).
+print("\n=== 3c. 요약의 숫자 밀도 ===")
+s1 = sec.get(1, "")
+nums = re.findall(r"(?<![\w.])\d[\d,.]*%?", s1)
+if len(nums) > 5:
+    print(f"  FAIL  §1 에 숫자 {len(nums)}개: {', '.join(nums[:8])}")
+    fault(f"§1 숫자 {len(nums)}개 — 상한 5개. 세 백분율은 §5 에 둔다")
+else:
+    print(f"  OK    §1 숫자 {len(nums)}개 / 상한 5개")
 
 # ---- 4. 그림 -------------------------------------------------------------------
 print("\n=== 4. 그림 ===")

@@ -306,8 +306,11 @@ chosen and is reported as analysis, not as part of the selection.
 
 ## 6. The selected combination (Table 4, Table 5)
 
-The rule was written and committed **before** the grid was computed; git history
-shows the order (`adf6e01` and `4824186` precede `3966f89`).
+The rule was written down and committed **before** the grid that chose with it
+was built, and the order of the commits records that. Report this as a sequence
+of acts. **Do not quote the commit identifiers in the report** — a reader cannot
+tell one from a colour code, and the claim is about the order of the work, not
+about the repository.
 
 | Filter | Pairs remaining |
 |---|---:|

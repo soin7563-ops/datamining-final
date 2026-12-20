@@ -195,18 +195,31 @@ Two concrete requirements, because "flow" is otherwise unenforceable:
 
 ### What each section argues
 
-**§1 Summary.** The thesis sentence; the numbers that carry it (**3.6% gene, 9.3%
-pathway, 13.2% outcome**, and CYP3A4 shared by 128 pairs against a single
-pharmacodynamic gene in 4); the named combination; and one sentence on what the
-method cannot do.
+**§1 Summary.** Four steps, in this order, one short paragraph each. A summary
+earns its place by being followed, not by being complete.
 
-State the scope in one sentence, because a reader who misses it will misread the
-whole report: **this is a study of what joined public records can and cannot show
-about a combination whose hazard is already established.** The opioid–sedative
-class is used because a regulator has already ruled on it, which is what makes the
-method measurable; the individual pair is selected by the declared rule, for which
-no external answer exists. The report does not claim to have discovered that this
-drug class combination is dangerous.
+| | What the paragraph does | Hard limit |
+|---|---|---|
+| 1 | **The question.** What was being asked of the data, in words a reader meets for the first time. No counts. | no numerals |
+| 2 | **The scope.** Which substances, and why this class: a regulator has already ruled on opioids with sedatives, so whether the method hits can be *measured*. | at most one numeral |
+| 3 | **What was done, and what came back.** Joined on identifiers, counted what two substances have in common, and found that the answer depends entirely on *what kind* of thing is being counted. | at most two numerals |
+| 4 | **The combination.** The named pair and the one-line reason it is plausible. | at most one numeral |
+
+**Keep §1 under five numerals in total.** Every figure quoted here is quoted
+again in the body with its evidence; a summary that front-loads them reads as a
+results table and is skipped. The three percentages belong to §5, not here.
+
+Then one aside, set off so the reader sees it is an aside and not the argument —
+its own short paragraph, opening with a phrase that marks it as a point being
+noted rather than a finding being reported:
+
+**The scope, which a reader who misses it will misread the whole report by.**
+This is a study of what joined public records can and cannot show about a
+combination whose hazard is already established. The class was chosen because a
+regulator has already ruled on it; the individual pair was chosen by a rule
+declared in advance, and for that pair no external answer exists. **The report
+does not claim to have discovered that this drug class combination is
+dangerous.**
 
 **§2 Databases.** Ten databases, what each one was asked for, and what came back.
 Lead with the coverage table. Say plainly that four of the labels mean different
@@ -214,8 +227,18 @@ things — a record, a confirmed absence, an unresolved identifier, and a failed
 request — and that collapsing them would have produced false conclusions.
 
 **§3 Linking.** One of the two highest-weighted criteria. **Figure 3 carries it** —
-the diagram states the method faster than prose can, so use the words for what the
-diagram cannot show: why identifiers rather than names; what each of the three
+the diagram states the method faster than prose can.
+
+Open by making the problem concrete rather than abstract. *Each database labels
+the same substance differently* tells a reader nothing; **one substance written
+out in four of its labels** tells them everything, and they then understand
+every arrow in the figure. Use fentanyl, which the repository records as
+PubChem CID 3345, CAS 437-38-7, ChEMBL CHEMBL596 and KEGG DRUG D00320 — and
+which has no KEGG COMPOUND record at all, so even the count of its names is not
+fixed. Until those are joined, the ten databases hold ten strangers.
+
+Then use the words for what the diagram cannot show: why identifiers rather
+than names; what each of the three
 name-matching failures cost; the counter-example where name lookup beat identifier
 lookup because iLINCS had left its identifier fields empty; and the ClinPGx-to-CTD
 bridge, including the honest finding that it confirmed the symbol match rather than
@@ -226,10 +249,23 @@ State that four compounds appear in no database at all. Keep this section about
 *breadth*; the quality statistics (16.3% of CTD rows human, 5.4% binding) belong in
 §2, where the extraction is described, or in §9 among the limits — not here.
 
-**§5 The grid.** The longest section, and the one that carries the thesis. Order:
+**§5 The grid.** The longest section, and the one that carries the thesis.
 
-1. The pre-registration — the rule was fixed before the numbers existed, and git
-   history shows the order.
+Before the numbers, **one everyday comparison, in two or three sentences of your
+own**, that makes the three levels intuitive. Do not reuse the wording below; it
+states only what the comparison has to carry.
+
+> 세 층위를 일상적인 비유 하나로 먼저 세운다. 비유가 반드시 담아야 하는 대응은
+> 이것이다 — **두 대상이 서로 다른 경로를 거쳐 같은 지점에 도달한다.** 경로를
+> 비교하면 겹치는 것이 없고, 도달 지점을 비교하면 같다. 그 중간에 두 경로가
+> 같은 구역을 지난다는 사실이 보인다. 비유는 여기까지만 하고, 이후에는 쓰지
+> 않는다. 비유가 논증을 대신하면 안 된다.
+
+Then, in order:
+
+1. The pre-registration — the rule was written down and committed before the
+   grid that chose with it was built. Say it as a sequence of acts, not as
+   repository detail.
 2. **Figure 5 and Table 3: the three levels.** 3.6% gene, 9.3% pathway, 13.2%
    outcome, and the same order after hub removal. This answers the question the
    two-level result provokes — *where between them does convergence appear?*
@@ -275,19 +311,35 @@ the gene where interactions converge is a gene whose activity differs between
 people, and the gene with the most pharmacogenomic annotation is one the method
 structurally cannot see.
 
-Close §8 by naming what this is *for*. The course materials ask for hypotheses
-about detoxification **or** prevention of adverse interactions; this project
-answers the prevention side only, and it should say so in one sentence: the
-output is which pairs converge, on what, and which patients carry variants in the
-converging enzyme. It proposes no antidote and no dose, and the safety note in §1
-already rules that out.
+Close §8 by naming what this is *for*, in one sentence and without referring to
+any assignment: work of this kind can point towards either treating a poisoning
+or preventing an interaction, and **this one answers prevention only**. What it
+yields is which pairs converge, on what, and which patients carry variants in
+the converging enzyme. It proposes no antidote and no dose, and the safety note
+in §1 already rules that out.
 
-**§9 Limits.** Table 6 from `FINDINGS.md`, then the attempts-and-mistakes material
-from `FINDINGS.md` §10 — pick four or five, not all ten, and favour the ones where
-the project caught itself. Close with reproduction in three sentences: the
-repository holds every script, `README.md` lists them in order with timings, and
-`skill/FINDINGS.md` pins the conclusions a regenerated report must still reach.
-You do not need to read `README.md` to write that.
+**§9 Limits.** Table 6 from `FINDINGS.md`, then the attempts-and-mistakes
+material from `FINDINGS.md` §10.
+
+Collecting the mistakes here rather than scattering them is deliberate: dropped
+into each section they interrupt the result, and repeated often enough they
+become tiresome. Gathering them costs something, though — by §9 the reader has
+left those sections behind. So choose on this test, and pick **four or five**,
+never all of them:
+
+1. Does it attach to something the reader has already been shown, so they can
+   place it without being re-told the context?
+2. Does it answer a doubt that section probably raised? *Why trust a count built
+   on name matching?* *Why is the hub filter not just tuned to taste?*
+3. Did it change what the project then did? An error that changed nothing is
+   housekeeping, not a finding.
+
+Favour the ones where the project caught itself, and write each as rule 11 of §7
+requires: the weight at the end, on what the mistake bought.
+
+Close with reproduction in three sentences: the repository holds every script,
+its README lists them in order with timings, and the conclusions a regenerated
+report must still reach are pinned in the repository, not left to the writer.
 
 ### Prose is the thing to cut, not figures
 
@@ -303,6 +355,15 @@ tables well.* So:
   subtitle line under the title says so. Do not repeat it per figure.
 - If a paragraph could be a table, make it a table. Six tables is the floor, not
   the ceiling; a seventh small table that replaces prose is an improvement.
+- **The prose beside a figure earns its place in one of two ways and no other.**
+  Either it supplies something the figure cannot show and the argument needs to
+  continue, or it says which part of the figure is the point. A sentence that
+  does neither is a caption written twice. Before keeping a sentence next to a
+  figure, ask which of the two it is; if the answer is neither, cut it.
+- **Keep the counts where their evidence is.** A number stated in a section that
+  does not also show how it was arrived at makes the reader hold it without
+  being able to use it. Three or four figures in a paragraph is the point at
+  which the paragraph should have been a figure.
 
 ---
 
@@ -322,6 +383,37 @@ tables well.* So:
    overlap in 18 nodes.
 5. **Do not describe this as a prediction model.** It counts recorded facts.
 6. **Cite CTD.** Its terms require it. See `skill/SOURCES.md`.
+7. **Do not borrow the project's working vocabulary without defining it.** The
+   words below were convenient while building and mean nothing to a first-time
+   reader. Each may be used only after one plain sentence says what it is, and
+   that sentence appears at the word's **first** use and nowhere else.
+
+   | Working word | Define it as | First used in |
+   |---|---|---|
+   | node | a gene, a biological pathway, or a disease — the things two substances can have in common | §3 |
+   | the grid | all 4,453 opioid-with-sedative combinations, each one examined | §5 |
+   | level | which *kind* of node is being counted; the three kinds answer different questions | §5 |
+   | hub | a node so common across substances that sharing it says little | §5 |
+
+8. **Do not quote machine detail where the act is the point.** No commit hashes,
+   no file names in the running text, no function or column names. Say what was
+   done and in what order: *the selection rule was written down and committed
+   before the grid that chose with it was built*. Identifiers belong in the
+   repository, which §9 points to once. A reader who cannot tell a commit hash
+   from a colour code has been given the wrong thing to read.
+9. **Do not refer to the assignment, the brief, the course or the grader.** The
+   report stands on its own as a piece of work. Write *this report answers
+   prevention rather than treatment*, never *the course materials asked for*.
+10. **An aside must look like an aside.** Scope notes, definitions and caveats are
+    worth keeping, and they read as non-sequiturs when they arrive mid-argument.
+    Give each its own short paragraph, opening with a phrase that marks it —
+    *one thing to settle first*, *it is worth stating plainly that*, *a limit of
+    this method is* — so the reader knows the argument has paused rather than
+    turned.
+11. **A mistake is reported for what it bought.** Never stop at what went wrong.
+    The sentence carries its weight at the end: *the first attempt matched eight
+    compounds instead of 165, **which is how the pharmacopoeia tag was found and
+    stripped***. If a mistake bought nothing, leave it out.
 
 ---
 
